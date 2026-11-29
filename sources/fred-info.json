@@ -2,7 +2,7 @@
  "source": "fred-info",
  "nom": "FRED (transfrontalier)",
  "pays": "DE",
- "lu_le": "2026-11-28",
+ "lu_le": "2026-11-29",
  "pages": [
   "https://fred.info/fr/evenements/"
  ],
@@ -61,15 +61,28 @@
    "pays": "DE"
   },
   {
-   "titre": "King Henry et son groupe de jazz universitaire - Concert à domicile",
-   "date_debut": "2026-11-28",
+   "titre": "Marché de Noël de Bad Bellingen",
+   "date_debut": "2026-11-29",
    "date_fin": null,
-   "horaires": "20:00",
-   "lieu": "klag-Bühne Gaggenau",
-   "commune": "Gaggenau",
+   "horaires": "11:00 - 18:00",
+   "lieu": "Kurpark und Kurhaus Bad Bellingen",
+   "commune": "Bad Bellingen",
    "categorie": null,
    "prix": null,
-   "url": "https://fred.info/fr/events/king-henry-et-son-groupe-de-jazz-universitaire-concert-a-domicile/",
+   "url": "https://fred.info/fr/events/marche-de-noel-de-bad-bellingen/",
+   "description": null,
+   "pays": "DE"
+  },
+  {
+   "titre": "Festival des saveurs de Baiersbronn",
+   "date_debut": "2026-11-30",
+   "date_fin": "2026-12-06",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Baiersbronn",
+   "categorie": null,
+   "prix": null,
+   "url": "https://fred.info/fr/events/festival-des-saveurs-de-baiersbronn/",
    "description": null,
    "pays": "DE"
   }

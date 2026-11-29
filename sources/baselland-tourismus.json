@@ -2,22 +2,46 @@
  "source": "baselland-tourismus",
  "nom": "Baselland Tourismus",
  "pays": "CH",
- "lu_le": "2026-11-28",
+ "lu_le": "2026-11-29",
  "pages": [
   "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements (page 1 sur 5, 2713 manifestations)"
  ],
  "note": "Format des pages suivantes inconnu : seule la page 1 est lue.",
  "events": [
   {
-   "titre": "Weihnachtsprogramm 2026",
-   "date_debut": "2026-11-28",
-   "date_fin": null,
+   "titre": "Harry P.Otter und die Zauberprüfung",
+   "date_debut": "2026-11-29",
+   "date_fin": "2026-12-31",
    "horaires": null,
-   "lieu": "Freizeithaus Allschwil",
+   "lieu": "St. Johanns-Park, Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/harry-p.otter-und-die-zauberprüfung-eve_uv7_heibdghgidcbiddacei-hbabjbhfhdejbefgdcg-vbsjqas",
+   "description": null
+  },
+  {
+   "titre": "L’art au petit déjeuner avec Visite guidée de l’exposition «Ruth Asawa» (en allemand)",
+   "date_debut": "2026-11-29",
+   "date_fin": "2026-12-13",
+   "horaires": null,
+   "lieu": "Fondation Beyeler, Riehen / Basel",
+   "commune": "Riehen",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/kunstfrühstück-mit-ausstellungsrundgang-ruth-asawa--eve_wt1_bdcejefjce",
+   "description": null
+  },
+  {
+   "titre": "MiniMove Allschwil",
+   "date_debut": "2026-11-29",
+   "date_fin": "2027-04-11",
+   "horaires": null,
+   "lieu": "Schulhaus Neuallschwil, Allschwil",
    "commune": "Allschwil",
    "categorie": null,
    "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/weihnachtsprogramm-2026-eve_wt1_bdddbedfhh",
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/minimove-allschwil-eve_wt1_bcjabgajee",
    "description": null
   },
   {
@@ -42,18 +66,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/wunschbaum-eve_wt1_bddfdhcdjj",
-   "description": null
-  },
-  {
-   "titre": "Daymé Arocena",
-   "date_debut": "2026-11-28",
-   "date_fin": "2026-11-28",
-   "horaires": null,
-   "lieu": "Daymé Arocena the bird's eye jazz club",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/daymé-arocena-eve_wt1_bdcgedcfea",
    "description": null
   },
   {
@@ -174,30 +186,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/fix-it-vom-glück-des-reparierens-eve_wt1_bbcaeebajh",
-   "description": null
-  },
-  {
-   "titre": "Harry P.Otter und die Zauberprüfung",
-   "date_debut": "2026-11-24",
-   "date_fin": "2026-12-31",
-   "horaires": null,
-   "lieu": "St. Johanns-Park",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/harry-p.otter-und-die-zauberprüfung-eve_uv7_heibdghgidcbiddacei-hbabjbhfhdejbefgdcg",
-   "description": null
-  },
-  {
-   "titre": "MiniMove Allschwil",
-   "date_debut": "2026-11-22",
-   "date_fin": "2027-04-11",
-   "horaires": null,
-   "lieu": "Schulhaus Neuallschwil",
-   "commune": "Allschwil",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/minimove-allschwil-eve_wt1_bcjabgajee",
    "description": null
   },
   {
