@@ -2,7 +2,7 @@
  "source": "bs-ch-grands",
  "nom": "Bâle – grands événements",
  "pays": "CH",
- "lu_le": "2026-11-29",
+ "lu_le": "2026-11-30",
  "pages": [
   "https://www.bs.ch/fr/schwerpunkte/portrait/evenements-bale"
  ],
@@ -32,18 +32,6 @@
    "description": "Le théâtre de variétés et le cirque de Noël offrent un divertissement de premier ordre sur la Rosentalanlage."
   },
   {
-   "titre": "Exposition « Van Gogh, Hodler et un cabriolet »",
-   "date_debut": "2026-09-19",
-   "date_fin": "2027-02-07",
-   "horaires": null,
-   "lieu": "Kunstmuseum Basel",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.bs.ch/fr/evenements/exposition-van-gogh-hodler-et-un-cabriolet",
-   "description": null
-  },
-  {
    "titre": "Vogel Gryff",
    "date_debut": "2027-01-20",
    "date_fin": null,
@@ -56,6 +44,18 @@
    "description": "Les trois sociétés d’honneur du Petit-Bâle célèbrent le «Vogel Gryff» avec un cortège et des danses traditionnelles."
   },
   {
+   "titre": "Exposition « Van Gogh, Hodler et un cabriolet »",
+   "date_debut": "2026-09-19",
+   "date_fin": "2027-02-07",
+   "horaires": null,
+   "lieu": "Kunstmuseum Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.bs.ch/fr/evenements/exposition-van-gogh-hodler-et-un-cabriolet",
+   "description": "Le Kunstmuseum Basel consacre pour la première fois une exposition temporaire complète à l’éminente collectionneuse suisse Gertrud Dübi-Müller."
+  },
+  {
    "titre": "Fondation Beyeler: Exposition Frida Kahlo",
    "date_debut": "2027-01-31",
    "date_fin": "2027-05-17",
@@ -65,7 +65,7 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/fr/evenements/fondation-beyeler-exposition-frida-kahlo",
-   "description": null
+   "description": "La Fondation Beyeler consacre à l’artiste Frida Kahlo (1907–1954) une grande exposition monographique entièrement centrée sur son œuvre."
   }
  ]
 }

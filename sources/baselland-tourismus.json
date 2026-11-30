@@ -2,12 +2,60 @@
  "source": "baselland-tourismus",
  "nom": "Baselland Tourismus",
  "pays": "CH",
- "lu_le": "2026-11-29",
+ "lu_le": "2026-11-30",
  "pages": [
   "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements (page 1 sur 5, 2713 manifestations)"
  ],
  "note": "Format des pages suivantes inconnu : seule la page 1 est lue.",
  "events": [
+  {
+   "titre": "Adväntsgass",
+   "date_debut": "2026-11-30",
+   "date_fin": "2026-12-23",
+   "horaires": null,
+   "lieu": "Adväntsgass",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/adväntsgass-eve_wt1_bddfffcaih",
+   "description": null
+  },
+  {
+   "titre": "Arbre à souhaits",
+   "date_debut": "2026-11-30",
+   "date_fin": "2026-12-23",
+   "horaires": null,
+   "lieu": "Wunschbaum",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/wunschbaum-eve_wt1_bddfdhcdjj",
+   "description": null
+  },
+  {
+   "titre": "Dreck",
+   "date_debut": "2026-11-30",
+   "date_fin": "2027-11-22",
+   "horaires": null,
+   "lieu": "MUKS - Museum Kultur & Spiel",
+   "commune": "Riehen",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/dreck-eve_wt1_bddedfbacg",
+   "description": null
+  },
+  {
+   "titre": "Festival du film FRAUENSTARK 2026",
+   "date_debut": "2026-11-30",
+   "date_fin": "2026-12-02",
+   "horaires": null,
+   "lieu": "neues kino Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/filmfestival-frauenstark-2026-eve_wt1_bddffdgdea",
+   "description": null
+  },
   {
    "titre": "Harry P.Otter und die Zauberprüfung",
    "date_debut": "2026-11-29",
@@ -42,54 +90,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/minimove-allschwil-eve_wt1_bcjabgajee",
-   "description": null
-  },
-  {
-   "titre": "Adväntsgass",
-   "date_debut": "2026-11-28",
-   "date_fin": "2026-12-23",
-   "horaires": null,
-   "lieu": "Adväntsgass",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/adväntsgass-eve_wt1_bddfffcaih",
-   "description": null
-  },
-  {
-   "titre": "Arbre à souhaits",
-   "date_debut": "2026-11-28",
-   "date_fin": "2026-12-23",
-   "horaires": null,
-   "lieu": "Wunschbaum",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/wunschbaum-eve_wt1_bddfdhcdjj",
-   "description": null
-  },
-  {
-   "titre": "Dreck",
-   "date_debut": "2026-11-28",
-   "date_fin": "2027-11-22",
-   "horaires": null,
-   "lieu": "MUKS - Museum Kultur & Spiel",
-   "commune": "Riehen",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/dreck-eve_wt1_bddedfbacg",
-   "description": null
-  },
-  {
-   "titre": "Festival du film FRAUENSTARK 2026",
-   "date_debut": "2026-11-28",
-   "date_fin": "2026-12-02",
-   "horaires": null,
-   "lieu": "neues kino Basel",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/filmfestival-frauenstark-2026-eve_wt1_bddffdgdea",
    "description": null
   },
   {

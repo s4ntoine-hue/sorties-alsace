@@ -2,7 +2,7 @@
  "source": "foretnoire-magique",
  "nom": "Forêt-Noire magique",
  "pays": "DE",
- "lu_le": "2026-11-29",
+ "lu_le": "2026-11-30",
  "pages": [
   "https://www.foretnoire-magique.fr/lexperience/evenements"
  ],
@@ -18,19 +18,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://weihnachtsmarkt.freiburg.de/fr/",
-   "description": null,
-   "pays": "DE"
-  },
-  {
-   "titre": "51. Bad Dürrheimer Christkindle-markt",
-   "date_debut": "2026-11-28",
-   "date_fin": "2026-11-29",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bad Dürrheim",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.schwarzwald-tourismus.info/veranstaltungen/51.-bad-duerrheimer-christkindlemarkt-d1de014244",
    "description": null,
    "pays": "DE"
   },
