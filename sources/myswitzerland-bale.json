@@ -2,142 +2,22 @@
  "source": "myswitzerland-bale",
  "nom": "MySwitzerland (Bâle)",
  "pays": "CH",
- "lu_le": "2026-11-30",
+ "lu_le": "2026-12-01",
  "pages": [
   "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/manifestations-rechercher/-/bale/ (page 1 sur 12, puis ?p=N)"
  ],
  "note": "Expositions permanentes des musées écartées.",
  "events": [
   {
-   "titre": "Arbre à souhaits",
-   "date_debut": "2026-11-26",
-   "date_fin": "2026-12-23",
-   "horaires": null,
-   "lieu": "Rümelinsplatz",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/arbre-a-souhaits/",
-   "description": "Sur l'arbre à souhaits de la Rümelinsplatz, vous pouvez noter vos vœux de Noël."
-  },
-  {
-   "titre": "Wildlife Photographer of the Year",
-   "date_debut": "2026-11-20",
-   "date_fin": "2027-06-27",
-   "horaires": null,
-   "lieu": "Musée d'histoire naturelle de Bâle",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/wildlife-photographer-of-the-year/",
-   "description": "Découvrez 100 photographies naturalistes primées au Musée d'histoire naturelle de Bâle, offrant un regard fascinant sur le monde animal et la nature."
-  },
-  {
-   "titre": "Schneewittchen",
-   "date_debut": "2026-11-25",
-   "date_fin": "2027-02-28",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/schneewittchen/",
-   "description": "À l'approche de Noël, ce conte classique revisité en dialecte suisse vous enchantera : Blanche-Neige et les sept nains – un plaisir féérique pour petits et grands, à partir de 4 ans !"
-  },
-  {
-   "titre": "Exhibition 'Barbara Yelin'",
-   "date_debut": "2026-11-28",
-   "date_fin": "2027-03-07",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/exhibition-barbara-yelin/",
-   "description": null
-  },
-  {
-   "titre": "LEGO® at Manabar: Adults Welcome",
-   "date_debut": "2026-11-29",
-   "date_fin": "2026-12-13",
-   "horaires": null,
-   "lieu": "Manabar",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/lego-at-manabar-adults-welcome/",
-   "description": "Grab a drink, pick a set, and build at your own pace at Manabar!"
-  },
-  {
-   "titre": "À LA MAISON - EN VOYAGE - LA VIE À BORD",
-   "date_debut": "2026-10-22",
-   "date_fin": "2027-02-21",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/a-la-maison-en-voyage-la-vie-a-bord/",
-   "description": "Le bateau est à la fois un lieu de travail, un foyer et un espace de vie."
-  },
-  {
-   "titre": "Adväntsgass",
-   "date_debut": "2026-11-26",
-   "date_fin": "2026-12-23",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/advaentsgass/",
-   "description": null
-  },
-  {
-   "titre": "BMT - Dr Zauberer vo Oz",
-   "date_debut": "2026-11-21",
-   "date_fin": "2026-12-13",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bmt-dr-zauberer-vo-oz/",
-   "description": null
-  },
-  {
-   "titre": "Altstadt Basel – historische Stadtführung zu den Sehenswürdigkeiten der Altstadt",
-   "date_debut": "2026-10-18",
-   "date_fin": "2026-12-13",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/altstadt-basel-historische-stadtfuehrung-zu-den-sehenswuerdigkeiten-der-altstadt/",
-   "description": null
-  },
-  {
    "titre": "Le ferry de Noël",
    "date_debut": "2026-11-26",
    "date_fin": "2026-12-23",
    "horaires": null,
-   "lieu": "bac « Vogel Gryff » de Klingental",
+   "lieu": "Klingental",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/le-ferry-de-noel/",
-   "description": "Découvrez Noël à Bâle depuis l'eau et profitez, à bord du bac « Vogel Gryff » de Klingental, décoré pour les fêtes, de la vue sur Bâle illuminée pour Noël."
-  },
-  {
-   "titre": "4-LEFANZ - 20 Jahre 4-lefanz",
-   "date_debut": "2026-11-29",
-   "date_fin": "2026-11-30",
-   "horaires": null,
-   "lieu": "Tabourettli",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/4-lefanz-20-jahre-4-lefanz/",
    "description": null
   },
   {
@@ -145,12 +25,36 @@
    "date_debut": "2026-11-20",
    "date_fin": "2027-01-10",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Palazzo Colombino",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/palazzo-colombino-basel/",
    "description": null
+  },
+  {
+   "titre": "Nicolas Darrot. Fuzzy Logic Museum Tinguely",
+   "date_debut": "2026-03-05",
+   "date_fin": "2027-03-07",
+   "horaires": null,
+   "lieu": "Museum Tinguely",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/nicolas-darrot-fuzzy-logic-museum-tinguely/",
+   "description": null
+  },
+  {
+   "titre": "Zauberhof Kunsthalle - Elfendorf",
+   "date_debut": "2026-11-26",
+   "date_fin": "2026-12-23",
+   "horaires": null,
+   "lieu": "Kunsthalle",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/zauberhof-kunsthalle-elfendorf/",
+   "description": "Dans la cour intérieure de la Kunsthalle, un village des elfes attend les petits visiteurs."
   },
   {
    "titre": "Marché de Noël de Bâle",
@@ -162,42 +66,18 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/marche-de-noel-de-bale/",
-   "description": null
+   "description": "Profiter de l'ambiance de Noël à Bâle."
   },
   {
    "titre": "Basler Wienachtsdorf am Theaterplatz",
    "date_debut": "2026-11-26",
    "date_fin": "2027-01-03",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Theaterplatz",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/basler-wienachtsdorf-am-theaterplatz/",
-   "description": null
-  },
-  {
-   "titre": "Babykonzerte Basel",
-   "date_debut": "2026-11-29",
-   "date_fin": "2027-04-25",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/babykonzerte-basel/",
-   "description": null
-  },
-  {
-   "titre": "Basel auf dem Teller – Kulinarische Stadtgeschichte(n)",
-   "date_debut": "2026-05-23",
-   "date_fin": "2027-03-21",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/basel-auf-dem-teller-kulinarische-stadtgeschichten/",
    "description": null
   },
   {
@@ -213,28 +93,184 @@
    "description": null
   },
   {
-   "titre": "Zauberhof Kunsthalle - Elfendorf",
-   "date_debut": "2026-11-26",
-   "date_fin": "2026-12-23",
+   "titre": "Verner Panton: Form, Colour, Space",
+   "date_debut": "2026-05-23",
+   "date_fin": "2027-05-09",
    "horaires": null,
    "lieu": null,
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/zauberhof-kunsthalle-elfendorf/",
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/verner-panton-form-colour-space/",
+   "description": "L'exposition présente l'œuvre visionnaire de Verner Panton en matière de design, d'architecture et d'installations spatiales."
+  },
+  {
+   "titre": "Frank Stella et les synagogues en bois détruites Exposition temporaire",
+   "date_debut": "2025-11-30",
+   "date_fin": "2027-01-31",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/frank-stella-et-les-synagogues-en-bois-detruites-exposition-temporaire/",
    "description": null
   },
   {
-   "titre": "Zauberhof Haus zum Kirschgarten - Le jardin des contes",
-   "date_debut": "2026-11-28",
+   "titre": "Adväntsgass",
+   "date_debut": "2026-11-26",
    "date_fin": "2026-12-23",
+   "horaires": null,
+   "lieu": "Kleinbasel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/advaentsgass/",
+   "description": null
+  },
+  {
+   "titre": "Adventskalender von Eric Hattan und Dominik Müller",
+   "date_debut": "2026-12-01",
+   "date_fin": "2026-12-25",
+   "horaires": null,
+   "lieu": "Galerie Mueller",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/adventskalender-von-eric-hattan-und-dominik-mueller/",
+   "description": null
+  },
+  {
+   "titre": "À LA MAISON - EN VOYAGE - LA VIE À BORD",
+   "date_debut": "2026-10-22",
+   "date_fin": "2027-02-21",
    "horaires": null,
    "lieu": null,
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/zauberhof-haus-zum-kirschgarten-le-jardin-des-contes/",
-   "description": "Au « Zauberhof Haus zum Kirschgarten », les histoires prennent vie."
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/a-la-maison-en-voyage-la-vie-a-bord/",
+   "description": "Le bateau est à la fois un lieu de travail, un foyer et un espace de vie."
+  },
+  {
+   "titre": "Wenn ich hier bin",
+   "date_debut": "2026-11-28",
+   "date_fin": "2027-03-21",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/offene-beziehung/",
+   "description": null
+  },
+  {
+   "titre": "Porrum Pub Quiz – hosted by Silvan",
+   "date_debut": "2026-12-01",
+   "date_fin": "2026-12-02",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/porrum-pub-quiz-hosted-by-silvan-3/",
+   "description": null
+  },
+  {
+   "titre": "Helga Schneider - Ich weiss",
+   "date_debut": "2026-12-01",
+   "date_fin": "2027-11-12",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/helga-schneider-ich-weiss-19/",
+   "description": null
+  },
+  {
+   "titre": "Wildlife Photographer of the Year",
+   "date_debut": "2026-11-20",
+   "date_fin": "2027-06-27",
+   "horaires": null,
+   "lieu": "Musée d'histoire naturelle de Bâle",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/wildlife-photographer-of-the-year/",
+   "description": null
+  },
+  {
+   "titre": "Arbre à souhaits",
+   "date_debut": "2026-11-26",
+   "date_fin": "2026-12-23",
+   "horaires": null,
+   "lieu": "Rümelinsplatz",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/arbre-a-souhaits/",
+   "description": "Sur l'arbre à souhaits de la Rümelinsplatz, vous pouvez noter vos vœux de Noël."
+  },
+  {
+   "titre": "Vitrinenausstellung - Universitätsbibliothek",
+   "date_debut": "2026-09-15",
+   "date_fin": "2027-03-16",
+   "horaires": null,
+   "lieu": "Universitätsbibliothek",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/vitrinenausstellung-universitaetsbibliothek/",
+   "description": null
+  },
+  {
+   "titre": "Vitrinenausstellung - Basler Papiermühle",
+   "date_debut": "2026-08-28",
+   "date_fin": "2026-12-18",
+   "horaires": null,
+   "lieu": "Basler Papiermühle",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/vitrinenausstellung-basler-papiermuehle/",
+   "description": null
+  },
+  {
+   "titre": "Vitrinenausstellung - Historisches Museum",
+   "date_debut": "2026-10-19",
+   "date_fin": "2027-04-18",
+   "horaires": null,
+   "lieu": "Historisches Museum",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/vitrinenausstellung-historisches-museum/",
+   "description": null
+  },
+  {
+   "titre": "Exhibition 'Barbara Yelin'",
+   "date_debut": "2026-11-28",
+   "date_fin": "2027-03-07",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/exhibition-barbara-yelin/",
+   "description": null
+  },
+  {
+   "titre": "Silvan-Zingg-Trio & Gäste",
+   "date_debut": "2026-12-01",
+   "date_fin": "2026-12-06",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/silvanzinggtrio-gaeste/",
+   "description": null
   },
   {
    "titre": "Kriminelles Basel – Stadtrundgang zu historischen Verbrechen",
@@ -246,6 +282,30 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/kriminelles-basel-stadtrundgang-zu-historischen-verbrechen/",
+   "description": null
+  },
+  {
+   "titre": "Christoph Voy \"My Degeneration\"",
+   "date_debut": "2026-11-14",
+   "date_fin": "2027-01-09",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/christoph-voy-my-degeneration/",
+   "description": "Christoph Voy fotografiert nicht einfach Menschen."
+  },
+  {
+   "titre": "Schneewittchen",
+   "date_debut": "2026-11-25",
+   "date_fin": "2027-02-28",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/schneewittchen/",
    "description": null
   },
   {
@@ -273,6 +333,30 @@
    "description": null
   },
   {
+   "titre": "Basel auf dem Teller – Kulinarische Stadtgeschichte(n)",
+   "date_debut": "2026-05-23",
+   "date_fin": "2027-03-21",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/basel-auf-dem-teller-kulinarische-stadtgeschichten/",
+   "description": null
+  },
+  {
+   "titre": "Zauberhof Haus zum Kirschgarten - Le jardin des contes",
+   "date_debut": "2026-11-28",
+   "date_fin": "2026-12-23",
+   "horaires": null,
+   "lieu": "Haus zum Kirschgarten",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/zauberhof-haus-zum-kirschgarten-le-jardin-des-contes/",
+   "description": "Au « Zauberhof Haus zum Kirschgarten », les histoires prennent vie."
+  },
+  {
    "titre": "Filmfestival FRAUENSTARK 2026 - Apolo",
    "date_debut": "2026-12-02",
    "date_fin": null,
@@ -294,7 +378,19 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/les-temoins-oculistes-der-sehsinn-in-der-kunst/",
-   "description": "Découvrez au Musée Tinguely des œuvres fascinantes, du baroque à nos jours, qui jouent avec la lumière, le mouvement et les illusions d'optique."
+   "description": null
+  },
+  {
+   "titre": "BMT - Dr Zauberer vo Oz",
+   "date_debut": "2026-11-21",
+   "date_fin": "2026-12-13",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bmt-dr-zauberer-vo-oz/",
+   "description": null
   },
   {
    "titre": "Bier Tour Basel",
@@ -319,18 +415,6 @@
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/johannes-r-millius-im-abgang-lebhaft/",
    "description": null
-  },
-  {
-   "titre": "Christoph Voy \"My Degeneration\"",
-   "date_debut": "2026-11-14",
-   "date_fin": "2027-01-09",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/christoph-voy-my-degeneration/",
-   "description": "Christoph Voy fotografiert nicht einfach Menschen."
   },
   {
    "titre": "Fauteuil-Komödie - Heimspiel",
@@ -525,16 +609,40 @@
    "description": null
   },
   {
-   "titre": "Nicolas Darrot. Fuzzy Logic Museum Tinguely",
-   "date_debut": "2026-03-05",
-   "date_fin": "2027-03-07",
+   "titre": "LEGO® at Manabar: Adults Welcome",
+   "date_debut": "2026-11-29",
+   "date_fin": "2026-12-13",
    "horaires": null,
-   "lieu": "Museum Tinguely",
+   "lieu": "Manabar",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/nicolas-darrot-fuzzy-logic-museum-tinguely/",
-   "description": "La logique floue et les personnages de Darrot représentent une pensée humaine floue, pleine de spontanéité et d'imperfections."
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/lego-at-manabar-adults-welcome/",
+   "description": "Grab a drink, pick a set, and build at your own pace at Manabar!"
+  },
+  {
+   "titre": "Altstadt Basel – historische Stadtführung zu den Sehenswürdigkeiten der Altstadt",
+   "date_debut": "2026-10-18",
+   "date_fin": "2026-12-13",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/altstadt-basel-historische-stadtfuehrung-zu-den-sehenswuerdigkeiten-der-altstadt/",
+   "description": null
+  },
+  {
+   "titre": "Babykonzerte Basel",
+   "date_debut": "2026-11-29",
+   "date_fin": "2027-04-25",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/babykonzerte-basel/",
+   "description": null
   },
   {
    "titre": "Basler Daig – Stadtrundgang zu Patriziat, Macht und Tradition",
@@ -585,18 +693,6 @@
    "description": null
   },
   {
-   "titre": "Wenn ich hier bin",
-   "date_debut": "2026-11-28",
-   "date_fin": "2027-03-21",
-   "horaires": null,
-   "lieu": "Sammlung Gegenwart",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/offene-beziehung/",
-   "description": null
-  },
-  {
    "titre": "«Nächstes Jahr in Krakau!» – Vernissage",
    "date_debut": "2026-11-21",
    "date_fin": "2027-01-31",
@@ -618,18 +714,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/flohmarkt-petersplatz/",
-   "description": null
-  },
-  {
-   "titre": "Frank Stella et les synagogues en bois détruites Exposition temporaire",
-   "date_debut": "2025-11-30",
-   "date_fin": "2027-01-31",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": "Exposition temporaire",
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/frank-stella-et-les-synagogues-en-bois-detruites-exposition-temporaire/",
    "description": null
   },
   {
@@ -655,54 +739,6 @@
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/architecture-of-memory-recollecting-spaces/",
    "description": "Près de 100 architectes et artistes se remémorent les lieux marquants de leur enfance."
-  },
-  {
-   "titre": "Verner Panton: Form, Colour, Space",
-   "date_debut": "2026-05-23",
-   "date_fin": "2027-05-09",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/verner-panton-form-colour-space/",
-   "description": null
-  },
-  {
-   "titre": "Vitrinenausstellung - Universitätsbibliothek",
-   "date_debut": "2026-09-15",
-   "date_fin": "2027-03-16",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/vitrinenausstellung-universitaetsbibliothek/",
-   "description": null
-  },
-  {
-   "titre": "Vitrinenausstellung - Historisches Museum",
-   "date_debut": "2026-10-19",
-   "date_fin": "2027-04-18",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/vitrinenausstellung-historisches-museum/",
-   "description": null
-  },
-  {
-   "titre": "Vitrinenausstellung - Basler Papiermühle",
-   "date_debut": "2026-08-28",
-   "date_fin": "2026-12-18",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/vitrinenausstellung-basler-papiermuehle/",
-   "description": null
   },
   {
    "titre": "Schlemmer-Markt",
