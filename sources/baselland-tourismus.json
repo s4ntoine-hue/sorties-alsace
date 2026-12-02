@@ -2,12 +2,84 @@
  "source": "baselland-tourismus",
  "nom": "Baselland Tourismus",
  "pays": "CH",
- "lu_le": "2026-12-01",
+ "lu_le": "2026-12-02",
  "pages": [
   "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements (page 1 sur 5, 2713 manifestations)"
  ],
  "note": "Format des pages suivantes inconnu : seule la page 1 est lue.",
  "events": [
+  {
+   "titre": "Nicola Caminiti Quartet",
+   "date_debut": "2026-12-02",
+   "date_fin": "2026-12-02",
+   "horaires": null,
+   "lieu": "the bird's eye jazz club",
+   "commune": "Bâle",
+   "categorie": "Musik",
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/nicola-caminiti-quartet-eve_wt1_bddcehceaj",
+   "description": null
+  },
+  {
+   "titre": "Basler Stadtmarkt",
+   "date_debut": "2026-12-02",
+   "date_fin": "2027-12-31",
+   "horaires": null,
+   "lieu": "Marktplatz",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/stadtmarkt-eve_wt1_jgdjffggb",
+   "description": null
+  },
+  {
+   "titre": "Vitrinenausstellung - Universitätsbibliothek",
+   "date_debut": "2026-12-02",
+   "date_fin": "2027-03-16",
+   "horaires": null,
+   "lieu": "Universitätsbibliothek (UB)",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/vitrinenausstellung---universitätsbibliothek-eve_wt1_bdcciebegd",
+   "description": null
+  },
+  {
+   "titre": "City Walk Basel by blindekuh Basel",
+   "date_debut": "2026-12-02",
+   "date_fin": "2026-12-23",
+   "horaires": null,
+   "lieu": "Restaurant Blindekuh",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/city-walk-basel-by-blindekuh-basel-eve_uv7_hefieffgbjgffcbijgi-ggcfjbeaabbbjchhdih-jhfdcvb",
+   "description": null
+  },
+  {
+   "titre": "Erzgebirgischer Weihnachtsmarkt",
+   "date_debut": "2026-12-02",
+   "date_fin": "2026-12-20",
+   "horaires": null,
+   "lieu": "Bachlettenstrasse 16",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/erzgebirgischer-weihnachtsmarkt-eve_uv7_hfcgbjdejahcbfbbjfj-hcfjfjeeeejjehecijd-tdadfee",
+   "description": null
+  },
+  {
+   "titre": "Fix it! Vom Glück des Reparierens",
+   "date_debut": "2026-12-02",
+   "date_fin": "2027-01-03",
+   "horaires": null,
+   "lieu": "Museum.BL",
+   "commune": "Liestal",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/fix-it-vom-glück-des-reparierens-eve_wt1_bbcaeebajh",
+   "description": null
+  },
   {
    "titre": "Adväntsgass",
    "date_debut": "2026-11-30",
@@ -93,54 +165,6 @@
    "description": null
   },
   {
-   "titre": "Basler Stadtmarkt",
-   "date_debut": "2026-11-27",
-   "date_fin": "2027-12-31",
-   "horaires": null,
-   "lieu": "Marktplatz",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/stadtmarkt-eve_wt1_jgdjffggb",
-   "description": null
-  },
-  {
-   "titre": "Vitrinenausstellung - Universitätsbibliothek",
-   "date_debut": "2026-11-27",
-   "date_fin": "2027-03-16",
-   "horaires": null,
-   "lieu": "Universitätsbibliothek (UB)",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/vitrinenausstellung---universitätsbibliothek-eve_wt1_bdcciebegd",
-   "description": null
-  },
-  {
-   "titre": "City Walk Basel by blindekuh Basel",
-   "date_debut": "2026-11-27",
-   "date_fin": "2026-12-23",
-   "horaires": null,
-   "lieu": "Restaurant Blindekuh",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/city-walk-basel-by-blindekuh-basel-eve_uv7_hefieffgbjgffcbijgi-ggcfjbeaabbbjchhdih",
-   "description": null
-  },
-  {
-   "titre": "Erzgebirgischer Weihnachtsmarkt",
-   "date_debut": "2026-11-27",
-   "date_fin": "2026-12-20",
-   "horaires": null,
-   "lieu": "Bachlettenstrasse 16",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/erzgebirgischer-weihnachtsmarkt-eve_uv7_hfcgbjdejahcbfbbjfj-hcfjfjeeeejjehecijd",
-   "description": null
-  },
-  {
    "titre": "Die Sammlung: europaweit einzigartig",
    "date_debut": "2026-11-25",
    "date_fin": "2099-12-31",
@@ -174,18 +198,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/schabbes-schnitzel-mehrbettzimmer-eve_wt1_bcebdgjhag",
-   "description": null
-  },
-  {
-   "titre": "Fix it! Vom Glück des Reparierens",
-   "date_debut": "2026-11-24",
-   "date_fin": "2027-01-03",
-   "horaires": null,
-   "lieu": "Museum.BL",
-   "commune": "Liestal",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/fix-it-vom-glück-des-reparierens-eve_wt1_bbcaeebajh",
    "description": null
   },
   {

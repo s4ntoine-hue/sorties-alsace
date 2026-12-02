@@ -2,11 +2,50 @@
  "source": "denkmal-bale",
  "nom": "Denkmal (concerts et soirées à Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-01",
+ "lu_le": "2026-12-02",
  "pages": [
   "https://denkmal.org/fr/basel/<AAAA-MM-JJ> (une page par jour : lire aujourd'hui + 6 jours)"
  ],
  "events": [
+  {
+   "titre": "Dave Douglas Quartet",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": "21 - 23h",
+   "lieu": "Bird's Eye",
+   "commune": "Bâle",
+   "categorie": "jazz",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-08/2886c8d5-277a-4d82-810e-bc901e7ca6fc",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Dimikio: Home for Christmas",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": "12 - 13h",
+   "lieu": "kHaus",
+   "commune": "Bâle",
+   "categorie": "vocal",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-08/550f8b35-1151-46d7-b765-aa34965debce",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Kammermusik Basel: Magdalena Kožená & Malcolm Martineau",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": "20h",
+   "lieu": "Stadtcasino",
+   "commune": "Bâle",
+   "categorie": "klassik",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-08/acd2b5c0-6fbc-41ad-be4f-8cee2f3fe50a",
+   "description": null,
+   "pays": "CH"
+  },
   {
    "titre": "The David Regan Orchestra",
    "date_debut": "2026-12-07",
@@ -771,32 +810,6 @@
    "categorie": "klassik",
    "prix": null,
    "url": "https://denkmal.org/fr/basel/2026-12-02/d3e87601-30a2-44af-b905-ce7299e04f99",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Dimikio: Beau Soir",
-   "date_debut": "2026-12-01",
-   "date_fin": null,
-   "horaires": "12 - 13h",
-   "lieu": "kHaus",
-   "commune": "Bâle",
-   "categorie": "klassik",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-01/49e17df4-bc19-4170-a4cf-81f55aa68649",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Bubble Buster Jam",
-   "date_debut": "2026-12-01",
-   "date_fin": null,
-   "horaires": "19h",
-   "lieu": "Sommercasino Club",
-   "commune": "Bâle",
-   "categorie": "jamsession",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-01/1adc93a6-0883-4afc-a4f3-4ce8bcc552ff",
    "description": null,
    "pays": "CH"
   }

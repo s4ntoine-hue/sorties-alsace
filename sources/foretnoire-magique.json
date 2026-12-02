@@ -2,7 +2,7 @@
  "source": "foretnoire-magique",
  "nom": "Forêt-Noire magique",
  "pays": "DE",
- "lu_le": "2026-12-01",
+ "lu_le": "2026-12-02",
  "pages": [
   "https://www.foretnoire-magique.fr/lexperience/evenements"
  ],
@@ -26,7 +26,7 @@
    "date_debut": "2026-12-11",
    "date_fin": "2026-12-13",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Titisee-Neustadt",
    "commune": "Titisee-Neustadt",
    "categorie": null,
    "prix": null,
