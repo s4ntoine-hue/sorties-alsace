@@ -2,7 +2,7 @@
  "source": "bs-ch",
  "nom": "Canton de Bâle-Ville",
  "pays": "CH",
- "lu_le": "2026-12-02",
+ "lu_le": "2026-12-03",
  "pages": [
   "https://www.bs.ch/veranstaltungen (pages 1 et 2 sur 46)"
  ],
@@ -10,7 +10,7 @@
  "events": [
   {
    "titre": "Palazzo Colombino und Cirque Noël de Bâle",
-   "date_debut": "2026-12-02",
+   "date_debut": "2026-12-03",
    "date_fin": null,
    "horaires": "Ganztags",
    "lieu": "Rosentalanlage",
@@ -22,7 +22,7 @@
   },
   {
    "titre": "Sonderausstellung «Van Gogh, Hodler und ein Cabriolet»",
-   "date_debut": "2026-12-02",
+   "date_debut": "2026-12-03",
    "date_fin": null,
    "horaires": "Ganztags",
    "lieu": "Kunstmuseum",
@@ -34,7 +34,7 @@
   },
   {
    "titre": "Basler Weihnacht",
-   "date_debut": "2026-12-02",
+   "date_debut": "2026-12-03",
    "date_fin": null,
    "horaires": "Ganztags",
    "lieu": "Münsterplatz",
@@ -45,22 +45,10 @@
    "description": null
   },
   {
-   "titre": "August bis November: Ausstellung «Auf immer und ewig» auf dem Wolfgottesacker",
-   "date_debut": "2026-12-02",
-   "date_fin": null,
-   "horaires": "Mi. 7:30 - Mi. 17:30 Uhr",
-   "lieu": "Wolfgottesacker",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.bs.ch/veranstaltungen/httpswwwbschbvdstadtgaertnerei-7",
-   "description": null
-  },
-  {
    "titre": "Basler Stadtmarkt",
-   "date_debut": "2026-12-02",
+   "date_debut": "2026-12-03",
    "date_fin": null,
-   "horaires": "Mi. 8:00 - Do. 14:00 Uhr",
+   "horaires": "Do. 8:00 - Fr. 14:00 Uhr",
    "lieu": "Marktplatz",
    "commune": "Bâle",
    "categorie": null,

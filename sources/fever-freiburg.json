@@ -2,25 +2,12 @@
  "source": "fever-freiburg",
  "nom": "Fever (Fribourg)",
  "pays": "DE",
- "lu_le": "2026-12-02",
+ "lu_le": "2026-12-03",
  "pages": [
   "https://feverup.com/fr/freiburg-im-breisgau"
  ],
  "note": "Gardés : concerts à Fribourg et Colmar, Titanic à Strasbourg. Écartés : excursions, billets de musée, jeux de piste permanents, villes lointaines.",
  "events": [
-  {
-   "titre": "Candlelight : hommage à Phil Collins",
-   "date_debut": "2027-03-19",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": "Historisches Kaufhaus",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Concerts Candlelight",
-   "prix": "À partir de 22,50 €",
-   "url": "https://feverup.com/m/413627/fr",
-   "description": null,
-   "pays": "DE"
-  },
   {
    "titre": "Candlelight : le meilleur des années 80",
    "date_debut": "2027-03-19",
@@ -35,6 +22,19 @@
    "pays": "DE"
   },
   {
+   "titre": "Candlelight : hommage à Phil Collins",
+   "date_debut": "2027-03-19",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": "Historisches Kaufhaus",
+   "commune": "Fribourg-en-Brisgau",
+   "categorie": "Concerts Candlelight",
+   "prix": "À partir de 22,50 €",
+   "url": "https://feverup.com/m/413627/fr",
+   "description": null,
+   "pays": "DE"
+  },
+  {
    "titre": "Candlelight : Les Quatre Saisons de Vivaldi",
    "date_debut": "2026-12-05",
    "date_fin": "2027-01-15",
@@ -42,7 +42,7 @@
    "lieu": null,
    "commune": "Colmar",
    "categorie": "Concerts Candlelight",
-   "prix": "À partir de 22,50 €, 18,00 € après réduction",
+   "prix": "À partir de 22,00 €",
    "url": "https://feverup.com/m/145127",
    "description": null,
    "pays": "FR"
@@ -55,7 +55,7 @@
    "lieu": null,
    "commune": "Colmar",
    "categorie": "Concerts Candlelight",
-   "prix": "À partir de 22,00 €, 13,20 € après réduction",
+   "prix": "À partir de 21,00 €",
    "url": "https://feverup.com/m/147554",
    "description": null,
    "pays": "FR"
@@ -68,7 +68,7 @@
    "lieu": null,
    "commune": "Colmar",
    "categorie": "Concerts Candlelight",
-   "prix": "À partir de 22,50 €, 15,75 € après réduction",
+   "prix": "À partir de 20,00 €",
    "url": "https://feverup.com/m/145123",
    "description": null,
    "pays": "FR"
@@ -81,7 +81,7 @@
    "lieu": null,
    "commune": "Colmar",
    "categorie": "Concerts Candlelight",
-   "prix": "À partir de 25,00 €, 20,00 € après réduction",
+   "prix": "À partir de 24,50 €",
    "url": "https://feverup.com/m/198763",
    "description": null,
    "pays": "FR"
@@ -107,7 +107,7 @@
    "lieu": null,
    "commune": "Colmar",
    "categorie": "Concerts Candlelight",
-   "prix": "À partir de 30,00 €, 24,00 € après réduction",
+   "prix": "À partir de 29,00 €",
    "url": "https://feverup.com/m/733452",
    "description": null,
    "pays": "FR"
@@ -120,7 +120,7 @@
    "lieu": null,
    "commune": "Colmar",
    "categorie": "Concerts Candlelight",
-   "prix": "À partir de 20,50 €, 16,40 € après réduction",
+   "prix": "À partir de 20,00 €",
    "url": "https://feverup.com/m/156247",
    "description": null,
    "pays": "FR"
@@ -158,8 +158,8 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Événements musicaux",
-   "prix": "À partir de 24,00 €, 19,20 € après réduction",
+   "categorie": "Concerts",
+   "prix": "À partir de 23,50 €",
    "url": "https://feverup.com/m/723382",
    "description": null,
    "pays": "FR"
@@ -171,8 +171,8 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Événements musicaux",
-   "prix": "À partir de 24,00 €, 19,20 € après réduction",
+   "categorie": "Concerts",
+   "prix": "À partir de 23,50 €",
    "url": "https://feverup.com/m/573215",
    "description": null,
    "pays": "FR"

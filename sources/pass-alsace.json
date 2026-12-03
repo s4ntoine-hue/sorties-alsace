@@ -1,26 +1,14 @@
 {
  "source": "pass-alsace",
  "nom": "Pass'Alsace",
- "lu_le": "2026-12-02",
+ "lu_le": "2026-12-03",
  "pages": [
   "https://www.pass-alsace.com/agenda-des-evenements (pages 1 à 4)"
  ],
  "note": "12 événements Halloween déjà terminés (fin au 01/11/2026) écartés.",
  "events": [
   {
-   "titre": "L'étrange mécanique",
-   "date_debut": "2026-12-02",
-   "date_fin": null,
-   "horaires": "08:00",
-   "lieu": "Musée Du Jouet De Colmar",
-   "commune": "Colmar",
-   "categorie": "Animation ponctuelle, Autour des animaux, En famille, Pour les enfants",
-   "prix": null,
-   "url": "https://www.pass-alsace.com/fr/evenement/1328-l-etrange-mecanique",
-   "description": null
-  },
-  {
-   "titre": "Conférence – Avant l’horreur : un autre Struthof",
+   "titre": "Conférence – Avant l'horreur : un autre Struthof",
    "date_debut": "2026-12-03",
    "date_fin": null,
    "horaires": "19:00",
@@ -36,7 +24,7 @@
    "date_debut": "2026-12-04",
    "date_fin": null,
    "horaires": "15:30",
-   "lieu": "La Maison du Pain d’Alsace",
+   "lieu": "La Maison du Pain d'Alsace",
    "commune": "Sélestat",
    "categorie": "Festivités de Noël",
    "prix": null,
@@ -116,7 +104,7 @@
    "description": null
   },
   {
-   "titre": "L’arrivée de saint Nicolas",
+   "titre": "L'arrivée de saint Nicolas",
    "date_debut": "2026-12-06",
    "date_fin": null,
    "horaires": "16:30",
@@ -152,7 +140,7 @@
    "description": null
   },
   {
-   "titre": "Visite guidée | Retable d’Issenheim",
+   "titre": "Visite guidée | Retable d'Issenheim",
    "date_debut": "2026-12-21",
    "date_fin": null,
    "horaires": "14:00",
@@ -164,11 +152,11 @@
    "description": null
   },
   {
-   "titre": "Célébration de la mention du sapin et des 25 ans de la Maison du Pain d’Alsace",
+   "titre": "Célébration de la mention du sapin et des 25 ans de la Maison du Pain d'Alsace",
    "date_debut": "2026-12-21",
    "date_fin": null,
    "horaires": "15:21",
-   "lieu": "La Maison du Pain d’Alsace",
+   "lieu": "La Maison du Pain d'Alsace",
    "commune": "Sélestat",
    "categorie": "Festivités de Noël",
    "prix": null,
@@ -216,7 +204,7 @@
    "date_debut": "2026-12-01",
    "date_fin": "2026-12-24",
    "horaires": null,
-   "lieu": "La Maison du Pain d’Alsace",
+   "lieu": "La Maison du Pain d'Alsace",
    "commune": "Sélestat",
    "categorie": "Festivités de Noël",
    "prix": null,
@@ -236,7 +224,7 @@
    "description": null
   },
   {
-   "titre": "Visite guidée | Chefs-d’œuvre",
+   "titre": "Visite guidée | Chefs-d'œuvre",
    "date_debut": "2026-12-27",
    "date_fin": null,
    "horaires": "11:00",
@@ -248,7 +236,7 @@
    "description": null
   },
   {
-   "titre": "Découverte des légendes et contes d’Alsace en musique avec le Trio Jumble",
+   "titre": "Découverte des légendes et contes d'Alsace en musique avec le Trio Jumble",
    "date_debut": "2026-12-27",
    "date_fin": null,
    "horaires": "18:00",
@@ -260,7 +248,7 @@
    "description": null
   },
   {
-   "titre": "Visite guidée « L’Histoire à la lampe torche »",
+   "titre": "Visite guidée « L'Histoire à la lampe torche »",
    "date_debut": "2026-12-29",
    "date_fin": null,
    "horaires": "19:00",
@@ -332,7 +320,7 @@
    "description": null
   },
   {
-   "titre": "L’Écomusée d’Alsace fête Noël",
+   "titre": "L'Écomusée d'Alsace fête Noël",
    "date_debut": "2026-12-04",
    "date_fin": "2027-01-03",
    "horaires": null,
@@ -344,7 +332,7 @@
    "description": null
   },
   {
-   "titre": "L’arrivée des Rois mages",
+   "titre": "L'arrivée des Rois mages",
    "date_debut": "2027-01-03",
    "date_fin": null,
    "horaires": "10:00",
@@ -404,7 +392,7 @@
    "description": null
   },
   {
-   "titre": "L’électricité s’affiche, 150 ans de créations publicitaires",
+   "titre": "L'électricité s'affiche, 150 ans de créations publicitaires",
    "date_debut": "2026-06-25",
    "date_fin": "2027-05-30",
    "horaires": null,
@@ -416,7 +404,7 @@
    "description": null
   },
   {
-   "titre": "Exposition : Avant l’horreur, un autre Struthof",
+   "titre": "Exposition : Avant l'horreur, un autre Struthof",
    "date_debut": "2026-09-18",
    "date_fin": "2027-08-27",
    "horaires": null,
@@ -428,7 +416,7 @@
    "description": null
   },
   {
-   "titre": "Exposition « Dans l’ombre des salles annexées. Cinéma et propagande en Alsace et en Moselle (1940-1945) »",
+   "titre": "Exposition « Dans l'ombre des salles annexées. Cinéma et propagande en Alsace et en Moselle (1940-1945) »",
    "date_debut": "2026-09-19",
    "date_fin": "2027-09-04",
    "horaires": null,
@@ -440,7 +428,7 @@
    "description": null
   },
   {
-   "titre": "Sauver l’Orgue de Notre-Dame de Paris",
+   "titre": "Sauver l'Orgue de Notre-Dame de Paris",
    "date_debut": "2026-06-13",
    "date_fin": "2027-12-31",
    "horaires": null,

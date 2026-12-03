@@ -2,7 +2,7 @@
  "source": "bs-ch-grands",
  "nom": "Bâle – grands événements",
  "pays": "CH",
- "lu_le": "2026-12-02",
+ "lu_le": "2026-12-03",
  "pages": [
   "https://www.bs.ch/fr/schwerpunkte/portrait/evenements-bale"
  ],
@@ -53,6 +53,18 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/fr/evenements/exposition-van-gogh-hodler-et-un-cabriolet",
+   "description": null
+  },
+  {
+   "titre": "Exposition temporaire Frida Kahlo",
+   "date_debut": "2027-01-31",
+   "date_fin": "2027-05-17",
+   "horaires": null,
+   "lieu": "Fondation Beyeler",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.bs.ch/fr/evenements/exposition-temporaire-frida-kahlo",
    "description": null
   },
   {

@@ -2,7 +2,7 @@
  "source": "meer-bale",
  "nom": "Meer (expositions à Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-02",
+ "lu_le": "2026-12-03",
  "pages": [
   "https://www.meer.com/fr/calendar?country_id=50&locality_id=365660"
  ],
@@ -45,6 +45,18 @@
    "description": null
   },
   {
+   "titre": "Rock bottom",
+   "date_debut": "2026-10-30",
+   "date_fin": "2027-01-24",
+   "horaires": null,
+   "lieu": "Kunsthalle Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.meer.com/en/115083-rock-bottom",
+   "description": null
+  },
+  {
    "titre": "Zwischenraum. Hindurchzuschaun",
    "date_debut": "2026-09-23",
    "date_fin": "2027-03-07",
@@ -66,6 +78,18 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.meer.com/en/112377-tony-fretton-practice",
+   "description": null
+  },
+  {
+   "titre": "Sol roto",
+   "date_debut": "2026-09-13",
+   "date_fin": "2027-08-15",
+   "horaires": null,
+   "lieu": "Kunsthalle Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.meer.com/en/115080-sol-roto",
    "description": null
   },
   {
