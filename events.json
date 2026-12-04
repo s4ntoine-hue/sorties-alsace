@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03",
+ "genere_le": "2026-12-04",
  "sources": [
   {
    "source": "baselland-tourismus",
@@ -15,7 +15,7 @@
   {
    "source": "bs-ch-grands",
    "nom": "Bâle – grands événements",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.bs.ch/fr/schwerpunkte/portrait/evenements-bale"
    ],
@@ -26,41 +26,41 @@
   {
    "source": "bs-ch",
    "nom": "Canton de Bâle-Ville",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.bs.ch/veranstaltungen (pages 1 et 2 sur 46)"
    ],
    "note": "Pour les événements « en continu », la date affichée est celle de la lecture.",
    "pays": "CH",
-   "nb": 4
+   "nb": 2
   },
   {
    "source": "coze",
    "nom": "Coze",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.coze.fr/agenda/",
     "https://www.coze.fr/agenda/?paged=2"
    ],
    "note": null,
    "pays": null,
-   "nb": 52
+   "nb": 53
   },
   {
    "source": "denkmal-bale",
    "nom": "Denkmal (concerts et soirées à Bâle)",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://denkmal.org/fr/basel/<AAAA-MM-JJ> (une page par jour : lire aujourd'hui + 6 jours)"
    ],
    "note": null,
    "pays": "CH",
-   "nb": 63
+   "nb": 62
   },
   {
    "source": "dreilaendermuseum",
    "nom": "Dreiländermuseum Lörrach",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.dreilaendermuseum.eu/de/anschauen/veranstaltungen/"
    ],
@@ -71,7 +71,7 @@
   {
    "source": "fever-freiburg",
    "nom": "Fever (Fribourg)",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://feverup.com/fr/freiburg-im-breisgau"
    ],
@@ -82,7 +82,7 @@
   {
    "source": "foretnoire-magique",
    "nom": "Forêt-Noire magique",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.foretnoire-magique.fr/lexperience/evenements"
    ],
@@ -93,7 +93,7 @@
   {
    "source": "fred-info",
    "nom": "FRED (transfrontalier)",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://fred.info/fr/evenements/"
    ],
@@ -104,13 +104,13 @@
   {
    "source": "localcities-bale",
    "nom": "Localcities (Bâle)",
-   "lu_le": "2026-12-01",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.localcities.ch/de/veranstaltungen/basel/3681 (jour même uniquement)"
    ],
    "note": null,
    "pays": "CH",
-   "nb": 19
+   "nb": 17
   },
   {
    "source": "made-in-alsace",
@@ -126,73 +126,73 @@
   {
    "source": "meer-bale",
    "nom": "Meer (expositions à Bâle)",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.meer.com/fr/calendar?country_id=50&locality_id=365660"
    ],
    "note": "Expositions de galeries et musées uniquement.",
    "pays": "CH",
-   "nb": 8
+   "nb": 9
   },
   {
    "source": "myswitzerland-bale",
    "nom": "MySwitzerland (Bâle)",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/manifestations-rechercher/-/bale/ (page 1 sur 12, puis ?p=N)"
    ],
    "note": "Expositions permanentes des musées écartées.",
    "pays": "CH",
-   "nb": 79
+   "nb": 85
   },
   {
    "source": "oazis-freiburg",
    "nom": "Oazis (Fribourg-en-Brisgau)",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://oazis.app/sorties/freiburg-im-breisgau (2 817 à venir ; seuls les premiers sont lus)"
    ],
    "note": "Pas de lien par événement : le lien mène à la liste.",
    "pays": "DE",
-   "nb": 81
+   "nb": 68
   },
   {
    "source": "oazis-lorrach",
    "nom": "Oazis (Lörrach)",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://oazis.app/sorties/lorrach (330 à venir ; aussi /sorties/lorrach/<mois-annee>)"
    ],
    "note": "Les 25 premières entrées lues ; doublons internes regroupés.",
    "pays": "DE",
-   "nb": 65
+   "nb": 68
   },
   {
    "source": "pass-alsace",
    "nom": "Pass'Alsace",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.pass-alsace.com/agenda-des-evenements (pages 1 à 4)"
    ],
    "note": "12 événements Halloween déjà terminés (fin au 01/11/2026) écartés.",
    "pays": null,
-   "nb": 37
+   "nb": 36
   },
   {
    "source": "saintlouis-tourisme",
    "nom": "Saint-Louis Tourisme",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.saintlouis-tourisme.fr/sortir/agenda/ (pages 1 à 3 sur environ 65)"
    ],
    "note": "Couvre Saint-Louis Agglomération (Huningue, Hégenheim, Blotzheim, Kembs…). Le site propose aussi un filtre Bâle, Lörrach, Weil am Rhein.",
    "pays": "FR",
-   "nb": 16
+   "nb": 17
   },
   {
    "source": "songkick-lorrach",
    "nom": "Songkick (Marktplatz Lörrach)",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.songkick.com/fr/venues/886706-marktplatz-lorrach"
    ],
@@ -203,7 +203,7 @@
   {
    "source": "swissactivities-bale",
    "nom": "Swiss Activities (Bâle)",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.swissactivities.com/fr-fr/ville-de-b-le/evenements/ (20 premiers sur 939, bouton « Afficher plus » non lisible)"
    ],
@@ -225,7 +225,7 @@
   {
    "source": "visit-alsace",
    "nom": "Visit Alsace",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.visit.alsace/agenda-sorties-evenements/",
     "…/page/2/",
@@ -233,12 +233,12 @@
    ],
    "note": null,
    "pays": null,
-   "nb": 17
+   "nb": 18
   },
   {
    "source": "visit-freiburg",
    "nom": "Visit Freiburg",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://visit.freiburg.de/fr/evenements/top-10-des-evenements"
    ],
@@ -249,7 +249,7 @@
   {
    "source": "weil-am-rhein",
    "nom": "Ville de Weil am Rhein",
-   "lu_le": "2026-12-03",
+   "lu_le": "2026-12-04",
    "pages": [
     "https://www.weil-am-rhein.de/start/kultur/veranstaltungskalender"
    ],
@@ -351,7 +351,7 @@
    "titre": "Tout est vivant – des mondes plus qu'humains",
    "date_debut": "2023-09-08",
    "date_fin": "2029-01-21",
-   "horaires": "10:00–17:00",
+   "horaires": "10:00-17:00",
    "lieu": "Museum der Kulturen Basel",
    "commune": "Bâle",
    "categorie": null,
@@ -363,6 +363,11 @@
      "source": "baselland-tourismus",
      "nom": "Baselland Tourismus",
      "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/alles-lebt-mehr-als-menschliche-welten-eve_wt1_babidchjch"
+    },
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/3075470"
     },
     {
      "source": "myswitzerland-bale",
@@ -502,7 +507,7 @@
    "titre": "Biodivercité. Les animaux de la ville",
    "date_debut": "2025-09-19",
    "date_fin": "2026-12-31",
-   "horaires": "3 Déc. à 9h00 - 31 Déc. à 18h00",
+   "horaires": "4 Déc. à 9h00 - 31 Déc. à 18h00",
    "lieu": "Musée Zoologique",
    "commune": "Strasbourg",
    "categorie": "Exposition",
@@ -600,7 +605,7 @@
    "titre": "4026 – Des jouets éternels ?",
    "date_debut": "2026-02-01",
    "date_fin": "2027-01-04",
-   "horaires": "3 Déc. à 10h00 - 4 Jan. à 17h00",
+   "horaires": "4 Déc. à 10h00 - 4 Jan. à 17h00",
    "lieu": "Musée du Jouet",
    "commune": "Colmar",
    "categorie": "Exposition",
@@ -786,11 +791,11 @@
    "date_debut": "2026-06-13",
    "date_fin": "2026-12-26",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Papa Joe's Basel BAR",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "description": "BACK TO THE ROOTS au Papa Joe's Bâle - Oldies & Goldies de Funk, Soul, Pop, House & Radio Hits",
+   "description": null,
    "sources": [
     {
      "source": "myswitzerland-bale",
@@ -804,7 +809,7 @@
    "id": "5e5e8ef2bd"
   },
   {
-   "titre": "Sauver l'Orgue de Notre-Dame de Paris",
+   "titre": "Sauver l’Orgue de Notre-Dame de Paris",
    "date_debut": "2026-06-13",
    "date_fin": "2027-12-31",
    "horaires": null,
@@ -823,10 +828,10 @@
    "pays": "FR",
    "theme": "Expos & salons",
    "gratuit": false,
-   "id": "7c74d2316d"
+   "id": "5e154a4f72"
   },
   {
-   "titre": "L'électricité s'affiche, 150 ans de créations publicitaires",
+   "titre": "L’électricité s’affiche, 150 ans de créations publicitaires",
    "date_debut": "2026-06-25",
    "date_fin": "2027-05-30",
    "horaires": null,
@@ -845,32 +850,10 @@
    "pays": "FR",
    "theme": "Expos & salons",
    "gratuit": false,
-   "id": "4405f175b9"
+   "id": "fb092c883a"
   },
   {
-   "titre": "Wanderungen durchs Theaterplatz-Quartier",
-   "date_debut": "2026-07-01",
-   "date_fin": "2026-12-05",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "description": "Découvre des lieux habituellement cachés et obtiens un aperçu exclusif des coulisses des institutions culturelles.",
-   "sources": [
-    {
-     "source": "myswitzerland-bale",
-     "nom": "MySwitzerland (Bâle)",
-     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/wanderungen-durchs-theaterplatz-quartier/"
-    }
-   ],
-   "pays": "CH",
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "53e3c89965"
-  },
-  {
-   "titre": "\"Goht's no? Open Mic\"",
+   "titre": "Goht's no? Open Mic",
    "date_debut": "2026-07-13",
    "date_fin": "2026-12-28",
    "horaires": null,
@@ -878,7 +861,7 @@
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "description": "Goht's No? ist eine Show, in der Komiker*innen ihr Material testen und üben können.",
+   "description": null,
    "sources": [
     {
      "source": "myswitzerland-bale",
@@ -1035,7 +1018,7 @@
    "titre": "Exposition en vitrines : bibliothèque universitaire",
    "date_debut": "2026-09-15",
    "date_fin": "2027-03-16",
-   "horaires": "08:00–20:00",
+   "horaires": "08:00-20:00",
    "lieu": "Universitätsbibliothek (UB), Basel",
    "commune": "Bâle",
    "categorie": null,
@@ -1047,6 +1030,11 @@
      "source": "baselland-tourismus",
      "nom": "Baselland Tourismus",
      "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/vitrinenausstellung---universitätsbibliothek-eve_wt1_bdcciebegd"
+    },
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4875173"
     },
     {
      "source": "myswitzerland-bale",
@@ -1065,7 +1053,7 @@
    "id": "05e38b6e02"
   },
   {
-   "titre": "Exposition : Avant l'horreur, un autre Struthof",
+   "titre": "Exposition : Avant l’horreur, un autre Struthof",
    "date_debut": "2026-09-18",
    "date_fin": "2027-08-27",
    "horaires": null,
@@ -1084,10 +1072,10 @@
    "pays": "FR",
    "theme": "Expos & salons",
    "gratuit": false,
-   "id": "c184bda4f7"
+   "id": "9b45c52ec7"
   },
   {
-   "titre": "Exposition « Dans l'ombre des salles annexées. Cinéma et propagande en Alsace et en Moselle (1940-1945) »",
+   "titre": "Exposition « Dans l’ombre des salles annexées. Cinéma et propagande en Alsace et en Moselle (1940-1945) »",
    "date_debut": "2026-09-19",
    "date_fin": "2027-09-04",
    "horaires": null,
@@ -1106,13 +1094,13 @@
    "pays": "FR",
    "theme": "Spectacles & cinéma",
    "gratuit": false,
-   "id": "e2bcd87be8"
+   "id": "b7c4b383cc"
   },
   {
    "titre": "Exposition « Van Gogh, Hodler et un cabriolet »",
    "date_debut": "2026-09-19",
    "date_fin": "2027-02-07",
-   "horaires": "Ganztags",
+   "horaires": "10:00-18:00",
    "lieu": "Kunstmuseum Basel",
    "commune": "Bâle",
    "categorie": null,
@@ -1125,9 +1113,9 @@
      "url": "https://www.bs.ch/fr/evenements/exposition-van-gogh-hodler-et-un-cabriolet"
     },
     {
-     "source": "bs-ch",
-     "nom": "Canton de Bâle-Ville",
-     "url": "https://www.bs.ch/veranstaltungen/sonderausstellung-van-gogh-hodler-und-ein-cabriolet"
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4594871"
     }
    ],
    "pays": "CH",
@@ -1203,10 +1191,10 @@
    "id": "95eb0d9cb4"
   },
   {
-   "titre": "Toute l'Alsace aime la musique",
+   "titre": "Toute l’Alsace aime la musique",
    "date_debut": "2026-10-01",
    "date_fin": "2026-12-30",
-   "horaires": "3 Déc. à 10h00 - 30 Déc. à 18h00",
+   "horaires": "4 Déc. à 10h00 - 30 Déc. à 18h00",
    "lieu": "La Seigneurie",
    "commune": "Andlau",
    "categorie": "Exposition",
@@ -1227,7 +1215,7 @@
    "pays": "FR",
    "theme": "Concerts & festivals",
    "gratuit": false,
-   "id": "2ce3d4ad33"
+   "id": "cc8035ebbb"
   },
   {
    "titre": "Atelier gin : créer son propre gin à la distillerie",
@@ -1325,14 +1313,19 @@
    "titre": "Exposition en vitrines : Musée historique",
    "date_debut": "2026-10-19",
    "date_fin": "2027-04-18",
-   "horaires": "10:00–17:00",
-   "lieu": "Historisches Museum",
+   "horaires": "10:00-17:00",
+   "lieu": "Historisches Museum Basel: Barfüsserkirche",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
    "description": null,
    "titre_original": "Vitrinenausstellung - Historisches Museum",
    "sources": [
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4875211"
+    },
     {
      "source": "myswitzerland-bale",
      "nom": "MySwitzerland (Bâle)",
@@ -1354,7 +1347,7 @@
    "date_debut": "2026-10-21",
    "date_fin": "2026-12-16",
    "horaires": null,
-   "lieu": "Musée du Jouet",
+   "lieu": "Musée Du Jouet De Colmar",
    "commune": "Colmar",
    "categorie": "Visite guidée",
    "prix": null,
@@ -1375,7 +1368,7 @@
    "titre": "À LA MAISON - EN VOYAGE - LA VIE À BORD",
    "date_debut": "2026-10-22",
    "date_fin": "2027-02-22",
-   "horaires": "10:00–17:00",
+   "horaires": "10:00-17:00",
    "lieu": "Musée portuaire",
    "commune": "Bâle",
    "categorie": null,
@@ -1386,6 +1379,11 @@
      "source": "baselland-tourismus",
      "nom": "Baselland Tourismus",
      "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/zuhause---unterwegs---schifferleben-eve_wt1_bdchecadgd"
+    },
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4892941"
     },
     {
      "source": "myswitzerland-bale",
@@ -1711,7 +1709,7 @@
    "titre": "Harry P.Otter et l'épreuve de magie (jeu de piste)",
    "date_debut": "2026-11-15",
    "date_fin": "2026-12-31",
-   "horaires": "10:00–10:45",
+   "horaires": "10:00-10:45",
    "lieu": "St. Johanns-Park",
    "commune": "Bâle",
    "categorie": "Famille & enfants",
@@ -1724,9 +1722,14 @@
      "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/harry-p.otter-und-die-zauberprüfung-eve_uv7_heibdghgidcbiddacei-hbabjbhfhdejbefgdcg"
     },
     {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4868483"
+    },
+    {
      "source": "swissactivities-bale",
      "nom": "Swiss Activities (Bâle)",
-     "url": "https://www.swissactivities.com/fr-ch/events/basel/spiel-im-spiel-5c25ef/"
+     "url": "https://www.swissactivities.com/fr-ch/events/basel/spiel-im-spiel-7f5a20/"
     }
    ],
    "pays": "CH",
@@ -1749,11 +1752,6 @@
      "source": "coze",
      "nom": "Coze",
      "url": "https://www.coze.fr/agenda/nouvelle-exposition-sur-lhistoire-de-lirlande/"
-    },
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/205090045-nouvelle-exposition-sur-lhistoire-de-lirlande/"
     }
    ],
    "pays": "FR",
@@ -1786,7 +1784,7 @@
    "titre": "ZOOM. VISAGES ET ŒUVRES DE LA COLLECTION WÜRTH",
    "date_debut": "2026-11-15",
    "date_fin": "2027-01-10",
-   "horaires": "3 Déc. à 10h00 - 10 Jan. à 17h00",
+   "horaires": "4 Déc. à 10h00 - 10 Jan. à 17h00",
    "lieu": "Musée Würth",
    "commune": "Erstein",
    "categorie": "Exposition",
@@ -1827,10 +1825,10 @@
    "id": "5b9e156392"
   },
   {
-   "titre": "Àla gloire de l'objet",
+   "titre": "À la gloire de l'objet",
    "date_debut": "2026-11-15",
    "date_fin": "2027-01-20",
-   "horaires": "3 Déc. à 14h00 - 20 Jan. à 18h00",
+   "horaires": "14h00 - 18h00",
    "lieu": "FRAC Alsace",
    "commune": "Sélestat",
    "categorie": "Exposition",
@@ -1846,7 +1844,7 @@
    "pays": "FR",
    "theme": "Expos & salons",
    "gratuit": true,
-   "id": "25f1a5720a"
+   "id": "3c473288b8"
   },
   {
    "titre": "Exposition temporaire : les cures thermales",
@@ -1880,7 +1878,7 @@
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "description": "Die 8. Show-Produktion von Star-Magier «Magrée» live und hautnah am grossen runden Tisch.",
+   "description": null,
    "sources": [
     {
      "source": "myswitzerland-bale",
@@ -2141,7 +2139,7 @@
    "titre": "Noël à Bâle",
    "date_debut": "2026-11-20",
    "date_fin": "2026-12-23",
-   "horaires": "Ganztags",
+   "horaires": null,
    "lieu": "Münsterplatz",
    "commune": "Bâle",
    "categorie": null,
@@ -2152,11 +2150,6 @@
      "source": "bs-ch-grands",
      "nom": "Bâle – grands événements",
      "url": "https://www.bs.ch/fr/evenements/noel-bale"
-    },
-    {
-     "source": "bs-ch",
-     "nom": "Canton de Bâle-Ville",
-     "url": "https://www.bs.ch/veranstaltungen/palazzo-colombino-und-cirque-noel-de-bale"
     },
     {
      "source": "myswitzerland-bale",
@@ -2299,7 +2292,7 @@
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "description": null,
+   "description": "Nach dem Kinderbuch von L. Frank Baum auf Baseldeutsch.",
    "titre_original": "BMT - Dr Zauberer vo Oz",
    "sources": [
     {
@@ -2505,13 +2498,18 @@
    "titre": "Architecture of Memory – Recollecting Spaces",
    "date_debut": "2026-11-26",
    "date_fin": "2027-01-08",
-   "horaires": "10:00–18:00",
+   "horaires": "10:00-18:00",
    "lieu": "Domushaus EG",
    "commune": "Bâle",
    "categorie": null,
    "prix": "Entrée gratuite",
-   "description": "Près de 100 architectes et artistes se remémorent les lieux marquants de leur enfance.",
+   "description": null,
    "sources": [
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4908669"
+    },
     {
      "source": "myswitzerland-bale",
      "nom": "MySwitzerland (Bâle)",
@@ -2533,7 +2531,7 @@
    "date_debut": "2026-11-26",
    "date_fin": "2027-01-03",
    "horaires": "11:00–22:00",
-   "lieu": "Theater Basel",
+   "lieu": "Theaterplatz",
    "commune": "Bâle",
    "categorie": null,
    "prix": "Entrée gratuite",
@@ -2582,7 +2580,7 @@
    "date_debut": "2026-11-26",
    "date_fin": "2026-12-23",
    "horaires": "11:00–17:00",
-   "lieu": "Klingental (bac « Vogel Gryff »)",
+   "lieu": "Klingental",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -2608,7 +2606,7 @@
    "titre": "Marché de la ville de Bâle",
    "date_debut": "2026-11-26",
    "date_fin": "2027-12-31",
-   "horaires": "Do. 8:00 - Fr. 14:00 Uhr",
+   "horaires": "08:00-17:00",
    "lieu": "Marktplatz, Basel, 4001",
    "commune": "Bâle",
    "categorie": null,
@@ -2622,9 +2620,9 @@
      "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/stadtmarkt-eve_wt1_jgdjffggb"
     },
     {
-     "source": "bs-ch",
-     "nom": "Canton de Bâle-Ville",
-     "url": "https://www.bs.ch/veranstaltungen/basler-stadtmarkt"
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/2385816"
     },
     {
      "source": "myswitzerland-bale",
@@ -2703,7 +2701,7 @@
    "date_debut": "2026-11-26",
    "date_fin": "2026-12-23",
    "horaires": "11:00–20:00",
-   "lieu": "Kunsthalle Bâle",
+   "lieu": "Innenhof Kunsthalle Basel",
    "commune": "Bâle",
    "categorie": null,
    "prix": "Entrée gratuite",
@@ -2729,7 +2727,7 @@
    "titre": "10e marché de Noël sans gluten",
    "date_debut": "2026-11-27",
    "date_fin": "2026-12-06",
-   "horaires": "14:00 (début) - 18:00 (fin)",
+   "horaires": "14:00 - 18:00",
    "lieu": "Kurpark in Sasbachwalden",
    "commune": "Sasbachwalden",
    "categorie": null,
@@ -2775,11 +2773,11 @@
    "date_debut": "2026-11-28",
    "date_fin": "2026-12-23",
    "horaires": null,
-   "lieu": "Haus zum Kirschgarten",
+   "lieu": null,
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "description": "Au « Zauberhof Haus zum Kirschgarten », les histoires prennent vie.",
+   "description": null,
    "titre_original": "Zauberhof Haus zum Kirschgarten - Le jardin des contes",
    "sources": [
     {
@@ -2821,40 +2819,44 @@
    "id": "d0e6070d3e"
   },
   {
-   "titre": "Le Livre de la jungle (Théâtre Fauteuil, pour enfants)",
+   "titre": "Far reach",
    "date_debut": "2026-11-28",
-   "date_fin": "2027-02-28",
+   "date_fin": "2027-01-03",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Kunsthalle Basel",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "description": "Das Ensemble der Fauteuil-Märchenbühne spielt in der Saison 2026/27 erstmals \"Dschungelbuech\".",
-   "titre_original": "Fauteuil-Märchenbühne - Dschungelbuch",
+   "description": null,
    "sources": [
     {
-     "source": "myswitzerland-bale",
-     "nom": "MySwitzerland (Bâle)",
-     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fauteuil-maerchenbuehne-dschungelbuch/"
+     "source": "meer-bale",
+     "nom": "Meer (expositions à Bâle)",
+     "url": "https://www.meer.com/fr/115098-far-reach"
     }
    ],
    "pays": "CH",
-   "theme": "Spectacles & cinéma",
+   "theme": "Culture & vie locale",
    "gratuit": false,
-   "id": "f152533ba3"
+   "id": "258f43d3d3"
   },
   {
    "titre": "Marché aux puces de la Petersplatz",
    "date_debut": "2026-11-28",
    "date_fin": "2027-12-18",
-   "horaires": null,
-   "lieu": null,
+   "horaires": "Sa. 7:30 - Sa. 16:00 Uhr",
+   "lieu": "Petersplatz",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
    "description": null,
    "titre_original": "Flohmarkt Petersplatz",
    "sources": [
+    {
+     "source": "bs-ch",
+     "nom": "Canton de Bâle-Ville",
+     "url": "https://www.bs.ch/veranstaltungen/flohmarkt-petersplatz"
+    },
     {
      "source": "myswitzerland-bale",
      "nom": "MySwitzerland (Bâle)",
@@ -3027,7 +3029,7 @@
    "date_debut": "2026-11-30",
    "date_fin": "2026-12-06",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Baiersbronn",
    "commune": "Baiersbronn",
    "categorie": null,
    "prix": null,
@@ -3072,7 +3074,7 @@
    "date_debut": "2026-12-01",
    "date_fin": "2026-12-24",
    "horaires": null,
-   "lieu": "La Maison du Pain d'Alsace",
+   "lieu": "La Maison du Pain d’Alsace",
    "commune": "Sélestat",
    "categorie": "Festivités de Noël",
    "prix": null,
@@ -3098,7 +3100,7 @@
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "description": null,
+   "description": "Filmischer Adventskalender von Eric Hattan im Schaufenster der Galerie Mueller vom 1.-25.12.2026.",
    "titre_original": "Adventskalender von Eric Hattan und Dominik Müller",
    "sources": [
     {
@@ -3231,72 +3233,6 @@
    "id": "1d74b76ae1"
   },
   {
-   "titre": "Cook show du marché gourmand",
-   "date_debut": "2026-12-02",
-   "date_fin": "2026-12-03",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Colmar",
-   "categorie": "Dégustation de produits du terroir",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "tourisme-colmar",
-     "nom": "Office de tourisme de Colmar",
-     "url": "https://www.tourisme-colmar.com/loisirs-fr/evenements/agenda/F235015995_cook-show-du-marche-gourmand-colmar"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Brocantes & marchés",
-   "gratuit": false,
-   "id": "eb47a8cc2e"
-  },
-  {
-   "titre": "Exposition temporaire : L’électricité s’affiche",
-   "date_debut": "2026-12-02",
-   "date_fin": "2027-05-08",
-   "horaires": "2 Déc. à 10h00 - 8 Mai. à 18h00",
-   "lieu": "Musée EDF Electropolis",
-   "commune": "Mulhouse",
-   "categorie": "Exposition",
-   "prix": "11€",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/exposition-temporaire-lelectricite-saffiche/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Expos & salons",
-   "gratuit": false,
-   "id": "dbd8c9b40e"
-  },
-  {
-   "titre": "L'état sauvage. L'animal dans les collections du MAMCS et du Musée Zoologique",
-   "date_debut": "2026-12-02",
-   "date_fin": "2027-01-03",
-   "horaires": "3 Déc. - 3 Jan.",
-   "lieu": "Musée d'Art Moderne (MAMCS)",
-   "commune": "Strasbourg",
-   "categorie": "Exposition",
-   "prix": "9",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/letat-sauvage-lanimal-dans-les-collections-du-mamcs-et-du-musee-zoologique/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Expos & salons",
-   "gratuit": false,
-   "id": "1a9f0e0f9f"
-  },
-  {
    "titre": "La légende du sapin",
    "date_debut": "2026-12-02",
    "date_fin": "2026-12-23",
@@ -3317,6 +3253,29 @@
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
    "id": "cecda80add"
+  },
+  {
+   "titre": "Le Livre de la jungle (Théâtre Fauteuil, pour enfants)",
+   "date_debut": "2026-12-02",
+   "date_fin": "2027-02-28",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": "Das Ensemble der Fauteuil-Märchenbühne spielt in der Saison 2026/27 erstmals \"Dschungelbuech\".",
+   "titre_original": "Fauteuil-Märchenbühne - Dschungelbuch",
+   "sources": [
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fauteuil-maerchenbuehne-dschungelbuch/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Spectacles & cinéma",
+   "gratuit": false,
+   "id": "3f39a8cf84"
   },
   {
    "titre": "Les témoins oculistes. La vue dans l'art",
@@ -3342,28 +3301,6 @@
    "id": "8f065d4c82"
   },
   {
-   "titre": "NOUVELLE EXPOSITION SUR L’HISTOIRE DE L’IRLANDE",
-   "date_debut": "2026-12-02",
-   "date_fin": "2026-12-16",
-   "horaires": "2 Déc. à 9h00 - 16 Déc. à 17h00",
-   "lieu": "Parlement Européen",
-   "commune": "Strasbourg",
-   "categorie": "Exposition",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/nouvelle-exposition-sur-lhistoire-de-lirlande/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Expos & salons",
-   "gratuit": true,
-   "id": "ff0475acb5"
-  },
-  {
    "titre": "Un froid de canard",
    "date_debut": "2026-12-02",
    "date_fin": "2026-12-23",
@@ -3384,189 +3321,6 @@
    "theme": "Famille & enfants",
    "gratuit": false,
    "id": "5442560e48"
-  },
-  {
-   "titre": "A la découverte du Grand Cru Sonnenglanz - Visite et dégustation au cœur du vignoble",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Beblenheim",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/229008331-a-la-decouverte-du-grand-cru-sonnenglanz-visite-et-degustation-au-coeur-du-vignoble/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Vin & gastronomie",
-   "gratuit": false,
-   "id": "98b9ac0a93"
-  },
-  {
-   "titre": "ART OF BEING DEAD – la revue",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "20h",
-   "lieu": "Schopf2",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Cabaret",
-   "prix": "20 €",
-   "description": null,
-   "pays": "DE",
-   "titre_original": "ART OF BEING DEAD - Die Revue",
-   "sources": [
-    {
-     "source": "oazis-freiburg",
-     "nom": "Oazis (Fribourg-en-Brisgau)",
-     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
-    }
-   ],
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "954e76c523"
-  },
-  {
-   "titre": "Adorations des Mages de Bartolomeo Biscaino et Valerio Castello",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Strasbourg",
-   "categorie": "Culture",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/205090615-adorations-des-mages-de-bartolomeo-biscaino-et-valerio-castello/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "455fdc2539"
-  },
-  {
-   "titre": "Afrob et Ferris MC",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "21h",
-   "lieu": "Kuppel",
-   "commune": "Bâle",
-   "categorie": "hiphop",
-   "prix": null,
-   "description": null,
-   "pays": "CH",
-   "titre_original": "Afrob und Ferris MC",
-   "sources": [
-    {
-     "source": "denkmal-bale",
-     "nom": "Denkmal (concerts et soirées à Bâle)",
-     "url": "https://denkmal.org/fr/basel/2026-12-03/352f3524-cd47-4670-90e6-bdb5f0fce00a"
-    }
-   ],
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "7dcf34b415"
-  },
-  {
-   "titre": "Amahame : Les Voyages Oniriques",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "Journée",
-   "lieu": "Eglise protestante Saint-Pierre-le-vieux / NooToos",
-   "commune": "Strasbourg",
-   "categorie": "Concert",
-   "prix": "15 €",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/amahame-les-voyages-oniriques/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Concerts & festivals",
-   "gratuit": false,
-   "id": "7f75393ea9"
-  },
-  {
-   "titre": "Arnaud de Pasquale, clavecin",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "13h00",
-   "lieu": "Cité de la Musique et de la Danse",
-   "commune": "Strasbourg",
-   "categorie": "Concert",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/arnaud-pasquale-clavecin/"
-    },
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/205092911-arnaud-pasquale-clavecin/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Concerts & festivals",
-   "gratuit": true,
-   "id": "3694590dc6"
-  },
-  {
-   "titre": "BATONOËL : Une croisière exclusive au cœur de la capitale de Noël.",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "11h00",
-   "lieu": "Embarcadère Batorama",
-   "commune": "Strasbourg",
-   "categorie": "Autre",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/batonoel-une-croisiere-exclusive-au-coeur-de-la-capitale-de-noel/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": false,
-   "id": "b2e34deb8a"
-  },
-  {
-   "titre": "BO, la boutique des métiers d'art",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "12h00",
-   "lieu": "L'Aubette 1928",
-   "commune": "Strasbourg",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/bo-la-boutique-des-metiers-dart/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "626aa60f1b"
   },
   {
    "titre": "Balade urbaine à Bâle avec blindekuh",
@@ -3620,382 +3374,6 @@
    "id": "74debabea8"
   },
   {
-   "titre": "Boite aux lettres du Père Noël",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Soultz-sous-Forêts",
-   "categorie": "Animation littéraire",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/219008284-boite-aux-lettres-du-pere-noel/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": false,
-   "id": "17e9ea99fe"
-  },
-  {
-   "titre": "Bon Jour",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "21h",
-   "lieu": "Gannet",
-   "commune": "Bâle",
-   "categorie": "psychedelic rock,pop,funk",
-   "prix": null,
-   "description": null,
-   "pays": "CH",
-   "sources": [
-    {
-     "source": "denkmal-bale",
-     "nom": "Denkmal (concerts et soirées à Bâle)",
-     "url": "https://denkmal.org/fr/basel/2026-12-03/5debb4f2-8c24-4046-bb51-69f60b774be4"
-    }
-   ],
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "eb6fa92392"
-  },
-  {
-   "titre": "Bts World Tour ‘Arirang’ In Kaohsiung & Jakarta – Live Viewing",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "11h45",
-   "lieu": "Cinéma Vox",
-   "commune": "Strasbourg",
-   "categorie": "Concert",
-   "prix": "20 €",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/bts-world-tour-arirang-in-kaohsiung-jakarta-live-viewing/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Concerts & festivals",
-   "gratuit": false,
-   "id": "daa7fc22f2"
-  },
-  {
-   "titre": "Cave de Noël - Noël, Vins et Chocolats - Domaine Karcher & Fils",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Colmar",
-   "categorie": "Evenement gastronomique, oenologique",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "tourisme-colmar",
-     "nom": "Office de tourisme de Colmar",
-     "url": "https://www.tourisme-colmar.com/loisirs-fr/evenements/agenda/F235008947_cave-de-noel-noel-vins-et-chocolats-domaine-karcher-fils-colmar"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": false,
-   "id": "7319783cf0"
-  },
-  {
-   "titre": "Conférence – Avant l'horreur : un autre Struthof",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "19:00",
-   "lieu": "Mémorial du camp de concentration de Natzweiler-Struthof",
-   "commune": "La Broque",
-   "categorie": "Mémoire",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "pass-alsace",
-     "nom": "Pass'Alsace",
-     "url": "https://www.pass-alsace.com/fr/evenement/1327-conference-avant-l-horreur-un-autre-struthof"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Visites & patrimoine",
-   "gratuit": false,
-   "id": "c5ca2a7d7b"
-  },
-  {
-   "titre": "Conférence-débat : la génération blessée",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "19h30",
-   "lieu": "Volkshochschule Lörrach & Steinen",
-   "commune": "Lörrach",
-   "categorie": "Politique & Économie",
-   "prix": null,
-   "description": null,
-   "pays": "DE",
-   "titre_original": "Vortrag & Diskussion: Die verletzte Generation – Wie der Staat uns alle verrät",
-   "sources": [
-    {
-     "source": "oazis-lorrach",
-     "nom": "Oazis (Lörrach)",
-     "url": "https://oazis.app/sorties/lorrach"
-    }
-   ],
-   "theme": "Visites & patrimoine",
-   "gratuit": false,
-   "id": "94dbadf973"
-  },
-  {
-   "titre": "Dîner-polar « Meurtre sur le tournage » au Dattler – menu quatre plats et apéritif",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "19h",
-   "lieu": "Schlossbergrestaurant Dattler",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Murder party Gastronomie",
-   "prix": "101 €",
-   "description": null,
-   "pays": "DE",
-   "titre_original": "Dinner-Krimi „Mord am Filmset“ im Dattler – mit Vier-Gänge-Menü und Apéritif",
-   "sources": [
-    {
-     "source": "oazis-freiburg",
-     "nom": "Oazis (Fribourg-en-Brisgau)",
-     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
-    }
-   ],
-   "theme": "Concerts & festivals",
-   "gratuit": false,
-   "id": "10e6f34555"
-  },
-  {
-   "titre": "EXPOSITION – « Un calligraphe chinois en Alsace », Liu Yi",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "14h00",
-   "lieu": "Alliance Française Strasbourg Europe",
-   "commune": "Strasbourg",
-   "categorie": "Expo",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/exposition-un-calligraphe-chinois-en-alsace-liu-yi/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Expos & salons",
-   "gratuit": true,
-   "id": "20fcb49cd6"
-  },
-  {
-   "titre": "Egidio Juke Ingala & The Jacknives",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "20h",
-   "lieu": "8 Bar",
-   "commune": "Bâle",
-   "categorie": "blues rock",
-   "prix": null,
-   "description": null,
-   "pays": "CH",
-   "sources": [
-    {
-     "source": "denkmal-bale",
-     "nom": "Denkmal (concerts et soirées à Bâle)",
-     "url": "https://denkmal.org/fr/basel/2026-12-03/5b9f7a78-d6df-4212-8276-797d4ffc0b2f"
-    }
-   ],
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "23a2d3c618"
-  },
-  {
-   "titre": "Entre les lignes : la lettre",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Strasbourg",
-   "categorie": "Animation littéraire",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/205093298-entre-les-lignes-la-lettre/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Famille & enfants",
-   "gratuit": false,
-   "id": "05e610b665"
-  },
-  {
-   "titre": "Exposition Thanatos Illuminé",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-24",
-   "horaires": "3 Déc. à 13h00 - 24 Déc. à 19h00",
-   "lieu": "Galerie Wyrd",
-   "commune": null,
-   "categorie": "Exposition",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/exposition-thanatos-illumine/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Expos & salons",
-   "gratuit": true,
-   "id": "0eba6cbe10"
-  },
-  {
-   "titre": "Exposition collective | NEO-ANALOG",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "14h00",
-   "lieu": "Stimultania",
-   "commune": "Strasbourg",
-   "categorie": "Expo",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/exposition-collective-neo-analog/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Expos & salons",
-   "gratuit": true,
-   "id": "16e2b86791"
-  },
-  {
-   "titre": "Exposition « Aurora Király. Parcours de regards » – Fondation Fernet-Branca",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-05",
-   "horaires": "12h00",
-   "lieu": null,
-   "commune": "Saint-Louis",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "saintlouis-tourisme",
-     "nom": "Saint-Louis Tourisme",
-     "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-aurora-kiraly-parcours-de-regards-fondation-fernet-branca/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Expos & salons",
-   "gratuit": false,
-   "id": "3c30adfb14"
-  },
-  {
-   "titre": "Exposition – Les mecs",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-04",
-   "horaires": "13h30",
-   "lieu": null,
-   "commune": "Huningue",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "saintlouis-tourisme",
-     "nom": "Saint-Louis Tourisme",
-     "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-les-mecs/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Expos & salons",
-   "gratuit": false,
-   "id": "4a6a3cc21d"
-  },
-  {
-   "titre": "Exposition – Noël en Alsace",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-05",
-   "horaires": "16h00 (03/12) ; 09h00 (04/12 et 05/12)",
-   "lieu": null,
-   "commune": "Huningue",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "saintlouis-tourisme",
-     "nom": "Saint-Louis Tourisme",
-     "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-noel-en-alsace/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": false,
-   "id": "92980588bf"
-  },
-  {
-   "titre": "FEMINALE Freiburg – hosted by ALVVA",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "18h",
-   "lieu": "Fabrik Freiburg",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Féminisme",
-   "prix": "13 €",
-   "description": null,
-   "pays": "DE",
-   "sources": [
-    {
-     "source": "oazis-freiburg",
-     "nom": "Oazis (Fribourg-en-Brisgau)",
-     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
-    }
-   ],
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "f4eaff8dea"
-  },
-  {
-   "titre": "Fais péter les ouates",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-31",
-   "horaires": "3 Déc. à 10h00 - 31 Déc. à 18h00",
-   "lieu": "Médiathèque Olympe de Gouges",
-   "commune": "Strasbourg",
-   "categorie": "Exposition",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/fais-peter-les-ouates/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Expos & salons",
-   "gratuit": true,
-   "id": "085c3de1d5"
-  },
-  {
    "titre": "Fix it ! Le bonheur de réparer",
    "date_debut": "2026-12-03",
    "date_fin": "2027-01-03",
@@ -4019,629 +3397,26 @@
    "id": "77e1c8b3b9"
   },
   {
-   "titre": "Fribourg pour débutants – visite guidée publique",
+   "titre": "L’état sauvage. L’animal dans les collections du MAMCS et du Musée Zoologique",
    "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "14h30",
-   "lieu": "Rathausplatz",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Visite guidée Balade",
-   "prix": "12 €",
-   "description": null,
-   "pays": "DE",
-   "titre_original": "Freiburg für Einsteiger – öffentliche Stadtführung",
-   "sources": [
-    {
-     "source": "oazis-freiburg",
-     "nom": "Oazis (Fribourg-en-Brisgau)",
-     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
-    }
-   ],
-   "theme": "Sport & nature",
-   "gratuit": false,
-   "id": "af9228f3c6"
-  },
-  {
-   "titre": "Gast/arbeit",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "20h",
-   "lieu": "Cargo-Theater in der H15",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Théâtre Migration",
-   "prix": "25 €",
-   "description": null,
-   "pays": "DE",
-   "sources": [
-    {
-     "source": "oazis-freiburg",
-     "nom": "Oazis (Fribourg-en-Brisgau)",
-     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
-    }
-   ],
-   "theme": "Spectacles & cinéma",
-   "gratuit": false,
-   "id": "ce99e9ef90"
-  },
-  {
-   "titre": "Horizons",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
+   "date_fin": "2027-01-03",
+   "horaires": "4 Déc. - 3 Jan.",
+   "lieu": "Musée d'Art Moderne (MAMCS)",
    "commune": "Strasbourg",
-   "categorie": "Culture",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/205090353-horizons/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "24e1857b48"
-  },
-  {
-   "titre": "Humour - Pablo Mira \"cherche encore le titre de son spectacle\"",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Colmar",
-   "categorie": "Spectacle",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "tourisme-colmar",
-     "nom": "Office de tourisme de Colmar",
-     "url": "https://www.tourisme-colmar.com/loisirs-fr/evenements/agenda/F235018553_humour-pablo-mira-cherche-encore-le-titre-de-son-spectacle-colmar"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Spectacles & cinéma",
-   "gratuit": false,
-   "id": "1048210847"
-  },
-  {
-   "titre": "J'ÉTAIS PARTI·E, PARDON (dans un autre univers)",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "10h00",
-   "lieu": "TJP / Grande Scène",
-   "commune": "Strasbourg",
-   "categorie": "Famille",
-   "prix": "6 €",
+   "categorie": "Exposition",
+   "prix": "9",
    "description": null,
    "sources": [
     {
      "source": "coze",
      "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/jetais-parti%c2%b7e-pardon-dans-un-autre-univers/"
+     "url": "https://www.coze.fr/agenda/letat-sauvage-lanimal-dans-les-collections-du-mamcs-et-du-musee-zoologique/"
     }
    ],
    "pays": "FR",
-   "theme": "Famille & enfants",
+   "theme": "Expos & salons",
    "gratuit": false,
-   "id": "0c5a504cee"
-  },
-  {
-   "titre": "Jam Grincheux",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Strasbourg",
-   "categorie": "Concert",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/205091004-jam-grincheux/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Concerts & festivals",
-   "gratuit": false,
-   "id": "7cf7ae7dce"
-  },
-  {
-   "titre": "Jazznights by Jazzkollektiv",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "21h",
-   "lieu": "Schall und Rauch",
-   "commune": "Bâle",
-   "categorie": "jazz",
-   "prix": null,
-   "description": null,
-   "pays": "CH",
-   "sources": [
-    {
-     "source": "denkmal-bale",
-     "nom": "Denkmal (concerts et soirées à Bâle)",
-     "url": "https://denkmal.org/fr/basel/2026-12-03/b26e9d48-2585-47c9-a3f9-deefea0a5af9"
-    }
-   ],
-   "theme": "Concerts & festivals",
-   "gratuit": false,
-   "id": "0d711b0476"
-  },
-  {
-   "titre": "Journée Internationale des Personnes en Situation de Handicap",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "10h00",
-   "lieu": "Creps",
-   "commune": "Strasbourg",
-   "categorie": "Rencontre",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/journee-internationale-des-personnes-en-situation-de-handicap/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Visites & patrimoine",
-   "gratuit": true,
-   "id": "86b9406790"
-  },
-  {
-   "titre": "Kling, Glühwein, klingelingeling – le show de Noël de Betty BBQ",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "18h30",
-   "lieu": "Betty BBQ Meeting Point",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Drag show",
-   "prix": "38 €",
-   "description": null,
-   "pays": "DE",
-   "titre_original": "Kling, Glühwein, klingelingeling - die Weihnachts-Show-Tour mit Betty BBQ",
-   "sources": [
-    {
-     "source": "oazis-freiburg",
-     "nom": "Oazis (Fribourg-en-Brisgau)",
-     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
-    }
-   ],
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": false,
-   "id": "fe221ef2c6"
-  },
-  {
-   "titre": "La façade de l'hôtel de ville imaginée par Victor Weinsanto",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "16h00",
-   "lieu": "Hôtel de ville",
-   "commune": "Strasbourg",
-   "categorie": "Autre",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/la-facade-de-lhotel-de-ville-imaginee-par-victor-weinsanto/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Culture & vie locale",
-   "gratuit": true,
-   "id": "fd52726d2c"
-  },
-  {
-   "titre": "Lanterne Magique",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "14h00",
-   "lieu": "Riverhin",
-   "commune": "Village-Neuf",
-   "categorie": "Famille",
-   "prix": "20 €",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/lanterne-magique/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Famille & enfants",
-   "gratuit": false,
-   "id": "d54e6b4e8f"
-  },
-  {
-   "titre": "Le jeu dans le jeu (dès 3 ans)",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "09:00",
-   "lieu": "Tanzhaus Basel",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "titre_original": "Spiel im Spiel (ab 3 Jahren)",
-   "sources": [
-    {
-     "source": "swissactivities-bale",
-     "nom": "Swiss Activities (Bâle)",
-     "url": "https://www.swissactivities.com/fr-ch/events/basel/spiel-im-spiel-ab-3-jahren-3b6510/"
-    }
-   ],
-   "pays": "CH",
-   "theme": "Famille & enfants",
-   "gratuit": false,
-   "id": "6c33577fac"
-  },
-  {
-   "titre": "Le jour où j'ai rencontré Jacques Brel",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Schiltigheim",
-   "categorie": "Culture / Animation littéraire",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/205090388-le-jour-ou-jai-rencontre-jacques-brel/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Famille & enfants",
-   "gratuit": false,
-   "id": "e43b38303b"
-  },
-  {
-   "titre": "Le lac souterrain, de la Cathédrale aux Bains - Découvrez le lac souterrain en images !",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Strasbourg",
-   "categorie": "Culture",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/205093052-le-lac-souterrain-de-la-cathedrale-aux-bains-decouvrez-le-lac-souterrain-en-images/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "421bb75879"
-  },
-  {
-   "titre": "Le marché de Noël des lutins",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "10h00",
-   "lieu": "Commune de Turckheim",
-   "commune": "Turckheim",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/le-marche-de-noel-des-lutins/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "6dd97f1d83"
-  },
-  {
-   "titre": "Lebkuchenhaus bauen",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "myswitzerland-bale",
-     "nom": "MySwitzerland (Bâle)",
-     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/lebkuchenhaus-bauen/"
-    }
-   ],
-   "pays": "CH",
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "3b1d4c936d"
-  },
-  {
-   "titre": "Les chalets du marché de Noël",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "10h00",
-   "lieu": "Ville de Haguenau",
-   "commune": "Haguenau",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/les-chalets-du-marche-de-noel/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "eb44c70ec8"
-  },
-  {
-   "titre": "Les piliers des Cieux – Céleste expérience",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "17h00",
-   "lieu": "Temple Neuf",
-   "commune": "Strasbourg",
-   "categorie": "Spectacle",
-   "prix": "38 €",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/les-piliers-des-cieux-celeste-experience/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Spectacles & cinéma",
-   "gratuit": false,
-   "id": "e1663a809e"
-  },
-  {
-   "titre": "MASAA",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "21 - 23h",
-   "lieu": "MASAA the bird's eye jazz club, Basel",
-   "commune": "Bâle",
-   "categorie": "Musik",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "baselland-tourismus",
-     "nom": "Baselland Tourismus",
-     "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/masaa-eve_wt1_bddcehceah"
-    },
-    {
-     "source": "denkmal-bale",
-     "nom": "Denkmal (concerts et soirées à Bâle)",
-     "url": "https://denkmal.org/fr/basel/2026-12-03/a310e870-b3f1-40f2-9353-5227695e9456"
-    }
-   ],
-   "pays": "CH",
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "c277c10527"
-  },
-  {
-   "titre": "Malarina : « Le vol des trophées »",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "titre_original": "Malarina: «Trophäenraub»",
-   "sources": [
-    {
-     "source": "myswitzerland-bale",
-     "nom": "MySwitzerland (Bâle)",
-     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/malarina-trophaeenraub/"
-    }
-   ],
-   "pays": "CH",
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "3e6291fd9c"
-  },
-  {
-   "titre": "Marché",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "08h00",
-   "lieu": null,
-   "commune": "Hégenheim",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "saintlouis-tourisme",
-     "nom": "Saint-Louis Tourisme",
-     "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-6/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Brocantes & marchés",
-   "gratuit": false,
-   "id": "1e69b798fe"
-  },
-  {
-   "titre": "Marché OFF",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "Journée",
-   "lieu": "Marché OFF",
-   "commune": "Strasbourg",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/marche-off/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "b77ec43e25"
-  },
-  {
-   "titre": "Marché de Noël",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-05",
-   "horaires": "15h00 (03/12) ; 11h00 (04/12 et 05/12)",
-   "lieu": null,
-   "commune": "Lörrach",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "saintlouis-tourisme",
-     "nom": "Saint-Louis Tourisme",
-     "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-de-noel-13/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": false,
-   "id": "528d5106a0"
-  },
-  {
-   "titre": "Marché de Noël authentique",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "12h00",
-   "lieu": null,
-   "commune": "Eguisheim",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/marche-de-noel-authentique/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "e7b84fe1a8"
-  },
-  {
-   "titre": "Marché de Noël de Bergheim",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "16h00",
-   "lieu": null,
-   "commune": "Bergheim",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/marche-de-noel-de-bergheim/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "e4f2c28bba"
-  },
-  {
-   "titre": "Marché de Noël de Mulhouse",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "11h00",
-   "lieu": "Place de la Réunion",
-   "commune": "Mulhouse",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/marche-de-noel-de-mulhouse/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "0df0359b75"
-  },
-  {
-   "titre": "Marché de Noël de Thann : l'esprit heimelig",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "14h00",
-   "lieu": "Ville de Thann",
-   "commune": "Thann",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/marche-de-noel-de-thann/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "978d0e91ed"
-  },
-  {
-   "titre": "Marché de Noël de la Gastronomie et de l'Artisanat",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "10h00",
-   "lieu": null,
-   "commune": "Obernai",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/marche-de-noel-de-la-gastronomie-et-de-lartisanat/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "20aa3e8368"
+   "id": "b0b95cfe23"
   },
   {
    "titre": "Marché de Noël des Monts Métallifères",
@@ -4677,647 +3452,26 @@
    "id": "f761051813"
   },
   {
-   "titre": "Marché de Noël du Musée de l'Impression sur Etoffes",
+   "titre": "Àla gloire de l’objet",
    "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "13h00",
-   "lieu": "Musée de l'Impression sur Etoffes",
-   "commune": "Mulhouse",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/marche-de-noel-du-musee-de-limpression-sur-etoffes/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "830571dd8b"
-  },
-  {
-   "titre": "Marché de Noël traditionnel de Riquewihr",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "10h00",
-   "lieu": null,
-   "commune": "Riquewihr",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/marche-de-noel-traditionnel-de-riquewihr/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "a01d26d8f0"
-  },
-  {
-   "titre": "Marché de Noël – Place des Dominicains",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "11h00",
-   "lieu": "Place des Dominicains",
-   "commune": "Colmar",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/marche-de-noel-place-des-dominicains/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "adcba4dd33"
-  },
-  {
-   "titre": "Midi de la musique de chambre",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "12h30",
-   "lieu": "Cité de la Musique et de la Danse",
-   "commune": "Strasbourg",
-   "categorie": "Concert",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/midi-de-la-musique-de-chambre/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Concerts & festivals",
-   "gratuit": true,
-   "id": "2b54d4fc63"
-  },
-  {
-   "titre": "Noël au village",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "16h30",
-   "lieu": "Le Diapason",
-   "commune": "Vendenheim",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/noel-au-village/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "c5b526312b"
-  },
-  {
-   "titre": "Noël bâlois",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "Ganztags",
-   "lieu": "Münsterplatz",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "titre_original": "Basler Weihnacht",
-   "sources": [
-    {
-     "source": "bs-ch",
-     "nom": "Canton de Bâle-Ville",
-     "url": "https://www.bs.ch/veranstaltungen/basler-weihnacht"
-    }
-   ],
-   "pays": "CH",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": false,
-   "id": "2e69caf9d8"
-  },
-  {
-   "titre": "Noël de La Brocante",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "11h00",
-   "lieu": "Grande salle de l'Aubette",
-   "commune": "Strasbourg",
-   "categorie": "Brocante",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/noel-de-la-brocante/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "6e992cc3a3"
-  },
-  {
-   "titre": "Noël à Sélestat : En avant l'Avent",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
+   "date_fin": "2027-01-20",
+   "horaires": "4 Déc. à 14h00 - 20 Jan. à 18h00",
+   "lieu": "FRAC Alsace",
    "commune": "Sélestat",
-   "categorie": "Fête traditionnelle alsacienne",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/222004884-noel-a-selestat-en-avant-lavent/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": false,
-   "id": "64e06595a4"
-  },
-  {
-   "titre": "Parcours du petit lutin : découverte féerique du village",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Mittelwihr",
-   "categorie": "Conte/histoire",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/229004713-parcours-du-petit-lutin-decouverte-feerique-du-village/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Visites & patrimoine",
-   "gratuit": false,
-   "id": "62f9d9db74"
-  },
-  {
-   "titre": "Parenthèse Vigneronne : Les terroirs de Grands Crus",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Kaysersberg Vignoble",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/230110384-parenthese-vigneronne-les-terroirs-de-grands-crus/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Vin & gastronomie",
-   "gratuit": false,
-   "id": "b19b1c9daf"
-  },
-  {
-   "titre": "Pieds nus (votke bobik)",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Strasbourg",
-   "categorie": "Théâtre",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/205093024-pieds-nus-votke-bobik/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Spectacles & cinéma",
-   "gratuit": false,
-   "id": "e58f75d54c"
-  },
-  {
-   "titre": "SLIFT",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Strasbourg",
-   "categorie": "Concert",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/205090718-slift/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Concerts & festivals",
-   "gratuit": false,
-   "id": "12a029747a"
-  },
-  {
-   "titre": "Scène ouverte – Entre deux chaises",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "titre_original": "Offene Bühne – Zwischen den Stühlen",
-   "sources": [
-    {
-     "source": "myswitzerland-bale",
-     "nom": "MySwitzerland (Bâle)",
-     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/offene-buehne-zwischen-den-stuehlen/"
-    }
-   ],
-   "pays": "CH",
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "21f9ffde80"
-  },
-  {
-   "titre": "Songfield",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "description": "Songfield is a gathering space for singing rooted in relational presence.",
-   "sources": [
-    {
-     "source": "myswitzerland-bale",
-     "nom": "MySwitzerland (Bâle)",
-     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/songfield/"
-    }
-   ],
-   "pays": "CH",
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "75b993252e"
-  },
-  {
-   "titre": "Strasbourg, capitale de Noël",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Strasbourg",
-   "categorie": "Marché ponctuel (à thème, estival, Noël …)",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/223012607-strasbourg-capitale-de-noel/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": false,
-   "id": "e09a6ad9d5"
-  },
-  {
-   "titre": "Studentenfutter Xxl",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "23h",
-   "lieu": "Viertel Klub",
-   "commune": "Bâle",
-   "categorie": "charts,pop,open format",
-   "prix": null,
-   "description": null,
-   "pays": "CH",
-   "sources": [
-    {
-     "source": "denkmal-bale",
-     "nom": "Denkmal (concerts et soirées à Bâle)",
-     "url": "https://denkmal.org/fr/basel/2026-12-03/62b5dc99-4ab9-40e5-b037-8a79a57136a5"
-    }
-   ],
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "7042d740e7"
-  },
-  {
-   "titre": "The Music of Harry Potter – A Symphonic Experience",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "16h00",
-   "lieu": "Parc des expositions",
-   "commune": "Colmar",
-   "categorie": "Concert",
-   "prix": "39 €",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/la-musique-magique-dharry-potter/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Concerts & festivals",
-   "gratuit": false,
-   "id": "f37204848b"
-  },
-  {
-   "titre": "Three Legget Dog",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "20h",
-   "lieu": "Chez Soif",
-   "commune": "Bâle",
-   "categorie": "pop",
-   "prix": null,
-   "description": null,
-   "pays": "CH",
-   "sources": [
-    {
-     "source": "denkmal-bale",
-     "nom": "Denkmal (concerts et soirées à Bâle)",
-     "url": "https://denkmal.org/fr/basel/2026-12-03/a7d4fcc2-c127-479f-8e01-23e02072b9d8"
-    }
-   ],
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "4713a0402d"
-  },
-  {
-   "titre": "Théâtre au petit-déjeuner – café, croissant et culture",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": "Wallgraben Theater",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Littérature Théâtre",
-   "prix": "16 €",
-   "description": null,
-   "pays": "DE",
-   "titre_original": "Theater-Früh-Stück - Kaffee, Croissant & Kultur zum Start in den Tag",
-   "sources": [
-    {
-     "source": "oazis-freiburg",
-     "nom": "Oazis (Fribourg-en-Brisgau)",
-     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
-    }
-   ],
-   "theme": "Spectacles & cinéma",
-   "gratuit": false,
-   "id": "5a90662b2d"
-  },
-  {
-   "titre": "Théâtre documentaire - La guerre n'a pas un visage de femme",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Colmar",
-   "categorie": "Théâtre",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "tourisme-colmar",
-     "nom": "Office de tourisme de Colmar",
-     "url": "https://www.tourisme-colmar.com/loisirs-fr/evenements/agenda/F235018877_theatre-documentaire-la-guerre-na-pas-un-visage-de-femme-colmar"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Spectacles & cinéma",
-   "gratuit": false,
-   "id": "eb91c9435b"
-  },
-  {
-   "titre": "Un calendrier de l'Avent pas comme les autres",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "17h00",
-   "lieu": "L'Atelier de Régine",
-   "commune": "Fessenheim-le-Bas",
-   "categorie": "Marché de Noël",
+   "categorie": "Exposition",
    "prix": "Gratuit",
    "description": null,
    "sources": [
     {
      "source": "coze",
      "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/un-calendrier-de-lavent-pas-comme-les-autres/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": true,
-   "id": "b9aa7bf894"
-  },
-  {
-   "titre": "Une immersion culturelle pour les enfants - Pettersson reçoit une visite de Noël",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "15:30",
-   "lieu": "Jahnhalle Gaggenau",
-   "commune": "Gaggenau",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "pays": "DE",
-   "sources": [
-    {
-     "source": "fred-info",
-     "nom": "FRED (transfrontalier)",
-     "url": "https://fred.info/fr/events/une-immersion-culturelle-pour-les-enfants-pettersson-recoit-une-visite-de-noel/"
-    }
-   ],
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": false,
-   "id": "0e4e68e4c2"
-  },
-  {
-   "titre": "Une photographe révélée",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "14h00",
-   "lieu": "La Chambre",
-   "commune": "Strasbourg",
-   "categorie": "Expo",
-   "prix": "Gratuit",
-   "description": null,
-   "sources": [
-    {
-     "source": "coze",
-     "nom": "Coze",
-     "url": "https://www.coze.fr/agenda/une-photographe-revelee/"
+     "url": "https://www.coze.fr/agenda/ala-gloire-de-lobjet/"
     }
    ],
    "pays": "FR",
    "theme": "Expos & salons",
    "gratuit": true,
-   "id": "98b1832a3e"
-  },
-  {
-   "titre": "Uptown DJ-Lab",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "18 - 22h",
-   "lieu": "Kaschemme",
-   "commune": "Bâle",
-   "categorie": "electronic,charity",
-   "prix": null,
-   "description": null,
-   "pays": "CH",
-   "sources": [
-    {
-     "source": "denkmal-bale",
-     "nom": "Denkmal (concerts et soirées à Bâle)",
-     "url": "https://denkmal.org/fr/basel/2026-12-03/c19f7a05-e498-4573-bb1b-f03a02e3a692"
-    }
-   ],
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "f5f0951414"
-  },
-  {
-   "titre": "Velokeller-Talks pour la Journée internationale des personnes handicapées",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "description": null,
-   "titre_original": "Velokeller-Talks am Internationalen Tag der Menschen mit Behinderungen",
-   "sources": [
-    {
-     "source": "myswitzerland-bale",
-     "nom": "MySwitzerland (Bâle)",
-     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/velokeller-talks-am-internationalen-tag-der-menschen-mit-behinderungen/"
-    }
-   ],
-   "pays": "CH",
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "6733f26468"
-  },
-  {
-   "titre": "Veni, vidi, vino – randonnée vigneronne de Fribourg",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "15h30",
-   "lieu": "Karlsplatz",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Balade Visite guidée",
-   "prix": "69 €",
-   "description": null,
-   "pays": "DE",
-   "titre_original": "Veni, vidi, vino – die Freiburger Weinwanderung",
-   "sources": [
-    {
-     "source": "oazis-freiburg",
-     "nom": "Oazis (Fribourg-en-Brisgau)",
-     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
-    }
-   ],
-   "theme": "Vin & gastronomie",
-   "gratuit": false,
-   "id": "f072d31ce9"
-  },
-  {
-   "titre": "Visites guidée de Mittelbergheim et son musée viticole",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Mittelbergheim",
-   "categorie": "Visite guidée",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "visit-alsace",
-     "nom": "Visit Alsace",
-     "url": "https://www.visit.alsace/sit/213012602-visites-guidee-de-mittelbergheim-et-son-musee-viticole/"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Expos & salons",
-   "gratuit": false,
-   "id": "ab8d08b305"
-  },
-  {
-   "titre": "Winter Bazaar",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-08",
-   "horaires": "10:00–17:00",
-   "lieu": "Der Tank",
-   "commune": "Münchenstein",
-   "categorie": null,
-   "prix": "Entrée gratuite",
-   "description": null,
-   "sources": [
-    {
-     "source": "swissactivities-bale",
-     "nom": "Swiss Activities (Bâle)",
-     "url": "https://www.swissactivities.com/fr-ch/events/munchenstein/winter-bazaar/"
-    }
-   ],
-   "pays": "CH",
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "af898bbb23"
-  },
-  {
-   "titre": "frytz TOUR 2026",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "20h",
-   "lieu": "Jazzhaus Freiburg",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Indie Rap",
-   "prix": "39,95 €",
-   "description": null,
-   "pays": "DE",
-   "sources": [
-    {
-     "source": "oazis-freiburg",
-     "nom": "Oazis (Fribourg-en-Brisgau)",
-     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
-    }
-   ],
-   "theme": "Culture & vie locale",
-   "gratuit": false,
-   "id": "2ef1e5542e"
+   "id": "ebf1bb3c32"
   },
   {
    "titre": "14 ans de FYM – extraordinaire",
@@ -5341,6 +3495,28 @@
    "theme": "Culture & vie locale",
    "gratuit": false,
    "id": "d2bbab9743"
+  },
+  {
+   "titre": "A la découverte du Grand Cru Sonnenglanz - Visite et dégustation au cœur du vignoble",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Beblenheim",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/229008331-a-la-decouverte-du-grand-cru-sonnenglanz-visite-et-degustation-au-coeur-du-vignoble/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Vin & gastronomie",
+   "gratuit": false,
+   "id": "c657d0c9c1"
   },
   {
    "titre": "ART OF BEING DEAD – la revue",
@@ -5388,6 +3564,56 @@
    "id": "f21b932e33"
   },
   {
+   "titre": "Amitié, collection, sens de l'art",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10:00-18:00",
+   "lieu": "Kunstmuseum Basel | Hauptbau",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "titre_original": "Freundschaft, Sammeln, Kunstsinn",
+   "sources": [
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4840497"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "f48025d2dc"
+  },
+  {
+   "titre": "Arnaud de Pasquale, clavecin",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": "Cité de la Musique et de la Danse",
+   "commune": "Strasbourg",
+   "categorie": "Concert",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/arnaud-pasquale-clavecin/"
+    },
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/205092911-arnaud-pasquale-clavecin/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Concerts & festivals",
+   "gratuit": true,
+   "id": "1e7b37d60b"
+  },
+  {
    "titre": "Atelier de dessin franco-allemand pour enfants",
    "date_debut": "2026-12-04",
    "date_fin": null,
@@ -5411,6 +3637,28 @@
    "id": "68c9c1f44a"
   },
   {
+   "titre": "BATONOËL : Une croisière exclusive au cœur de la capitale de Noël.",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "11h00",
+   "lieu": "Embarcadère Batorama",
+   "commune": "Strasbourg",
+   "categorie": "Autre",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/batonoel-une-croisiere-exclusive-au-coeur-de-la-capitale-de-noel/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": false,
+   "id": "a7a2f27fd3"
+  },
+  {
    "titre": "BMT – Le chant de Noël de Dickens",
    "date_debut": "2026-12-04",
    "date_fin": "2026-12-05",
@@ -5432,6 +3680,28 @@
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
    "id": "7fd1e07360"
+  },
+  {
+   "titre": "BO, la boutique des métiers d’art",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "12h00",
+   "lieu": "L'Aubette 1928",
+   "commune": "Strasbourg",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/bo-la-boutique-des-metiers-dart/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "800a94ea10"
   },
   {
    "titre": "Berenice, Gina Pelosi",
@@ -5478,6 +3748,96 @@
    "id": "9b23c2e477"
   },
   {
+   "titre": "Boite aux lettres du Père Noël",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Soultz-sous-Forêts",
+   "categorie": "Animation littéraire",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/219008284-boite-aux-lettres-du-pere-noel/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": false,
+   "id": "ec698596e3"
+  },
+  {
+   "titre": "Boîte créative",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10:00-17:00",
+   "lieu": "Museum der Kulturen Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "titre_original": "Kreativbox",
+   "sources": [
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4839651"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "beaaa4a592"
+  },
+  {
+   "titre": "Bts World Tour ‘Arirang’ In Kaohsiung & Jakarta – Live Viewing",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "11h45",
+   "lieu": "Cinéma Vox",
+   "commune": "Strasbourg",
+   "categorie": "Concert",
+   "prix": "20 €",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/bts-world-tour-arirang-in-kaohsiung-jakarta-live-viewing/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Concerts & festivals",
+   "gratuit": false,
+   "id": "d985c2008f"
+  },
+  {
+   "titre": "Chefs-d'œuvre fragiles : la céramique dans la pharmacie Renaissance",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10:00-17:00",
+   "lieu": "Pharmazie-Historisches Museum der Universität Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "titre_original": "Fragile Masterpieces: Keramik in der Renaissance-Apotheke",
+   "sources": [
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4825577"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "174972f1af"
+  },
+  {
    "titre": "CieL, Cyrilo, Loiique, Bouncy Bongi, Timeless, Lyla.Wav",
    "date_debut": "2026-12-04",
    "date_fin": null,
@@ -5522,6 +3882,95 @@
    "id": "2cec43c2ad"
   },
   {
+   "titre": "Coup de bluff",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Illkirch-Graffenstaden",
+   "categorie": "Théâtre",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/205090390-coup-de-bluff/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Spectacles & cinéma",
+   "gratuit": false,
+   "id": "e63a391374"
+  },
+  {
+   "titre": "Céleste. Les piliers des cieux",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Son/lumière",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/223014113-celeste-les-piliers-des-cieux/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Concerts & festivals",
+   "gratuit": false,
+   "id": "fdbaa4a47a"
+  },
+  {
+   "titre": "Dave Douglas Quartet Four Freedoms",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Bal/danse",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/205091023-dave-douglas-quartet-four-freedoms/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Spectacles & cinéma",
+   "gratuit": false,
+   "id": "6d87daa610"
+  },
+  {
+   "titre": "Dinos & sauriens – images vivantes d'autrefois",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10:00-17:00",
+   "lieu": "Naturhistorisches Museum Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "titre_original": "Dino & Saurier – Lebendige Bilder vergangener Tage",
+   "sources": [
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/3033938"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "14fd6dca64"
+  },
+  {
    "titre": "Dominum, The Night Flight Orchestra, Edge Of Paradise",
    "date_debut": "2026-12-04",
    "date_fin": null,
@@ -5548,7 +3997,7 @@
    "date_debut": "2026-12-04",
    "date_fin": null,
    "horaires": "15:30",
-   "lieu": "La Maison du Pain d'Alsace",
+   "lieu": "La Maison du Pain d’Alsace",
    "commune": "Sélestat",
    "categorie": "Festivités de Noël",
    "prix": null,
@@ -5564,6 +4013,28 @@
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
    "id": "aae6394a3e"
+  },
+  {
+   "titre": "EXPOSITION – « Un calligraphe chinois en Alsace », Liu Yi",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "14h00",
+   "lieu": "Alliance Française Strasbourg Europe",
+   "commune": "Strasbourg",
+   "categorie": "Expo",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/exposition-un-calligraphe-chinois-en-alsace-liu-yi/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Expos & salons",
+   "gratuit": true,
+   "id": "2544089fe4"
   },
   {
    "titre": "Entre les espaces | exposition",
@@ -5587,6 +4058,182 @@
    "theme": "Expos & salons",
    "gratuit": false,
    "id": "77c163dcd3"
+  },
+  {
+   "titre": "Entre les lignes : la lettre",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Animation littéraire",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/205093298-entre-les-lignes-la-lettre/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Famille & enfants",
+   "gratuit": false,
+   "id": "3327239fa4"
+  },
+  {
+   "titre": "Exposition Thanatos Illuminé",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-24",
+   "horaires": "4 Déc. à 13h00 - 24 Déc. à 19h00",
+   "lieu": "Galerie Wyrd",
+   "commune": null,
+   "categorie": "Exposition",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/exposition-thanatos-illumine/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Expos & salons",
+   "gratuit": true,
+   "id": "1eb785213b"
+  },
+  {
+   "titre": "Exposition collective | NEO-ANALOG",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "14h00",
+   "lieu": "Stimultania",
+   "commune": "Strasbourg",
+   "categorie": "Expo",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/exposition-collective-neo-analog/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Expos & salons",
+   "gratuit": true,
+   "id": "eac98fc753"
+  },
+  {
+   "titre": "Exposition temporaire : L’électricité s’affiche",
+   "date_debut": "2026-12-04",
+   "date_fin": "2027-05-08",
+   "horaires": "4 Déc. à 10h00 - 8 Mai. à 18h00",
+   "lieu": "Musée EDF Electropolis",
+   "commune": "Mulhouse",
+   "categorie": "Exposition",
+   "prix": "11€",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/exposition-temporaire-lelectricite-saffiche/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Expos & salons",
+   "gratuit": false,
+   "id": "7cdeb80543"
+  },
+  {
+   "titre": "Exposition « Aurora Király. Parcours de regards » – Fondation Fernet-Branca",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-06",
+   "horaires": "12h00",
+   "lieu": null,
+   "commune": "Saint-Louis",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "saintlouis-tourisme",
+     "nom": "Saint-Louis Tourisme",
+     "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-aurora-kiraly-parcours-de-regards-fondation-fernet-branca/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Expos & salons",
+   "gratuit": false,
+   "id": "a04432fe17"
+  },
+  {
+   "titre": "Exposition – Les mecs",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "13h30",
+   "lieu": null,
+   "commune": "Huningue",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "saintlouis-tourisme",
+     "nom": "Saint-Louis Tourisme",
+     "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-les-mecs/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Expos & salons",
+   "gratuit": false,
+   "id": "768925f6a1"
+  },
+  {
+   "titre": "Exposition – Noël en Alsace",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-05",
+   "horaires": "09h00",
+   "lieu": null,
+   "commune": "Huningue",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "saintlouis-tourisme",
+     "nom": "Saint-Louis Tourisme",
+     "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-noel-en-alsace/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": false,
+   "id": "350b548de6"
+  },
+  {
+   "titre": "Fais péter les ouates",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-31",
+   "horaires": "4 Déc. à 10h00 - 31 Déc. à 18h00",
+   "lieu": "Médiathèque Olympe de Gouges",
+   "commune": "Strasbourg",
+   "categorie": "Exposition",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/fais-peter-les-ouates/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Expos & salons",
+   "gratuit": true,
+   "id": "4d4df43b7b"
   },
   {
    "titre": "Formel 80",
@@ -5676,6 +4323,28 @@
    "theme": "Concerts & festivals",
    "gratuit": false,
    "id": "9e68249be0"
+  },
+  {
+   "titre": "Heka",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Ostwald",
+   "categorie": "Cirque",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/205090178-heka/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Spectacles & cinéma",
+   "gratuit": false,
+   "id": "627cbf8166"
   },
   {
    "titre": "Historix-Tours : Bächle, saltimbanques et canailles – visite avec comédien",
@@ -5769,6 +4438,28 @@
    "id": "de3f3a388d"
   },
   {
+   "titre": "Jam Grincheux",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Concert",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/205091004-jam-grincheux/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Concerts & festivals",
+   "gratuit": false,
+   "id": "4efb222180"
+  },
+  {
    "titre": "Jörg Mühle : drôlement courageux – lecture de BD (dès 6 ans)",
    "date_debut": "2026-12-04",
    "date_fin": null,
@@ -5790,6 +4481,28 @@
    "theme": "Culture & vie locale",
    "gratuit": false,
    "id": "5a3676a529"
+  },
+  {
+   "titre": "J’ÉTAIS PARTI·E, PARDON (dans un autre univers)",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": "TJP / Grande Scène",
+   "commune": "Strasbourg",
+   "categorie": "Famille",
+   "prix": "6 €",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/jetais-parti%c2%b7e-pardon-dans-un-autre-univers/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Famille & enfants",
+   "gratuit": false,
+   "id": "020326dc36"
   },
   {
    "titre": "Kiss Me, Kate (comédie musicale)",
@@ -5847,7 +4560,7 @@
    "prix": "38 €",
    "description": null,
    "pays": "DE",
-   "titre_original": "Kling, Glühwein, klingelingeling - die Weihnachts-Show-Tour mit Betty BBQ",
+   "titre_original": "Kling, Glühwein, klingelingeling – die Weihnachts-Show-Tour mit Betty BBQ",
    "sources": [
     {
      "source": "oazis-freiburg",
@@ -5857,7 +4570,7 @@
    ],
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
-   "id": "38e45f0f31"
+   "id": "b119d05b0b"
   },
   {
    "titre": "Kunst Land Wasser « On parle d'art » et vernissage de l'exposition photo d'Ulla Brand « L'ancien centre commercial »",
@@ -5883,26 +4596,182 @@
    "id": "d3309705a3"
   },
   {
-   "titre": "L'Écomusée d'Alsace fête Noël",
+   "titre": "L'OR – éclat et zones d'ombre",
    "date_debut": "2026-12-04",
-   "date_fin": "2027-01-03",
-   "horaires": null,
-   "lieu": "Écomusée d'Alsace",
-   "commune": "Ungersheim",
-   "categorie": "Festivités de Noël",
+   "date_fin": null,
+   "horaires": "10:00-17:00",
+   "lieu": "Museum der Kulturen Basel",
+   "commune": "Bâle",
+   "categorie": null,
    "prix": null,
+   "description": null,
+   "titre_original": "GOLD – Glanz und Schattenseiten",
+   "sources": [
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4927161"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "d7a52aeaaa"
+  },
+  {
+   "titre": "LE MARCHÉ DE NOËL DU COUVENT",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "14h00",
+   "lieu": "Dominicains de Haute-Alsace",
+   "commune": "Guebwiller",
+   "categorie": "Brocante",
+   "prix": "4 €",
    "description": null,
    "sources": [
     {
-     "source": "pass-alsace",
-     "nom": "Pass'Alsace",
-     "url": "https://www.pass-alsace.com/fr/evenement/1319-l-ecomusee-d-alsace-fete-noel"
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/le-marche-de-noel-du-couvent/"
     }
    ],
    "pays": "FR",
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
-   "id": "d7f31f9316"
+   "id": "461da21175"
+  },
+  {
+   "titre": "La chouette est rose – histoires en couleurs",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10:00-17:00",
+   "lieu": "Museum der Kulturen Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "titre_original": "Die Eule ist pink – farbige Geschichten",
+   "sources": [
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4764657"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Visites & patrimoine",
+   "gratuit": false,
+   "id": "0409de2fa0"
+  },
+  {
+   "titre": "Lanterne Magique",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "14h00",
+   "lieu": "Riverhin",
+   "commune": "Village-Neuf",
+   "categorie": "Famille",
+   "prix": "20 €",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/lanterne-magique/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Famille & enfants",
+   "gratuit": false,
+   "id": "eb36ecf777"
+  },
+  {
+   "titre": "Le lac souterrain, de la Cathédrale aux Bains",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Culture",
+   "prix": null,
+   "description": "Découvrez le lac souterrain en images !",
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/205093052-le-lac-souterrain-de-la-cathedrale-aux-bains-decouvrez-le-lac-souterrain-en-images/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "77114b6ad8"
+  },
+  {
+   "titre": "Le marché de Noël des lutins",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": "Commune de Turckheim",
+   "commune": "Turckheim",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/le-marche-de-noel-des-lutins/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "a3878ee177"
+  },
+  {
+   "titre": "Le sentier des crèches",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Munchhausen",
+   "categorie": "Sortie pédestre",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/267001842-le-sentier-des-creches/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Sport & nature",
+   "gratuit": false,
+   "id": "0dbf60df4f"
+  },
+  {
+   "titre": "Les chalets du marché de Noël",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": "Ville de Haguenau",
+   "commune": "Haguenau",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/les-chalets-du-marche-de-noel/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "37d1532580"
   },
   {
    "titre": "Lou la Lou & Michael Giertz",
@@ -5925,6 +4794,55 @@
    "theme": "Culture & vie locale",
    "gratuit": false,
    "id": "2c4494bb09"
+  },
+  {
+   "titre": "L’affaire L.ex.π.Re",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "14h30",
+   "lieu": "Le Maillon",
+   "commune": "Strasbourg",
+   "categorie": "Autre",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/laffaire-l-ex-%cf%80-re/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "0ee807fcda"
+  },
+  {
+   "titre": "L’Écomusée d’Alsace fête Noël",
+   "date_debut": "2026-12-04",
+   "date_fin": "2027-01-03",
+   "horaires": "10h00",
+   "lieu": "Écomusée d'Alsace",
+   "commune": "Ungersheim",
+   "categorie": "Autre",
+   "prix": "14 €",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/lecomusee-dalsace-fete-noel/"
+    },
+    {
+     "source": "pass-alsace",
+     "nom": "Pass'Alsace",
+     "url": "https://www.pass-alsace.com/fr/evenement/1319-l-ecomusee-d-alsace-fete-noel"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": false,
+   "id": "cc9cb4a7f4"
   },
   {
    "titre": "Marché",
@@ -5971,6 +4889,50 @@
    "id": "89cd0d80c7"
   },
   {
+   "titre": "Marché OFF",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "Journée",
+   "lieu": "Marché OFF",
+   "commune": "Strasbourg",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-off/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "f466be1812"
+  },
+  {
+   "titre": "Marché de Noël",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-06",
+   "horaires": "11h00",
+   "lieu": null,
+   "commune": "Lörrach",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "saintlouis-tourisme",
+     "nom": "Saint-Louis Tourisme",
+     "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-de-noel-13/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": false,
+   "id": "8d2ea1379e"
+  },
+  {
    "titre": "Marché de Noël",
    "date_debut": "2026-12-04",
    "date_fin": null,
@@ -5993,10 +4955,274 @@
    "id": "3e458d5618"
   },
   {
+   "titre": "Marché de Noël Wintzenheim",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "14h00",
+   "lieu": null,
+   "commune": "Wintzenheim",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-31/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "3221e31b0a"
+  },
+  {
+   "titre": "Marché de Noël artisanal et authentique",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": "Ville de Kaysersberg",
+   "commune": "Kaysersberg Vignoble",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-artisanal-et-authentique/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "a3513e0e8e"
+  },
+  {
+   "titre": "Marché de Noël au Cœur des Montagnes",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": "Place du marché",
+   "commune": "Munster",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-au-coeur-des-montagnes/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "c14036a50d"
+  },
+  {
+   "titre": "Marché de Noël authentique",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": null,
+   "commune": "Eguisheim",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-authentique/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "d9c22d25c2"
+  },
+  {
+   "titre": "Marché de Noël de Mulhouse",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": "Place de la Réunion",
+   "commune": "Mulhouse",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-de-mulhouse/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "789e55b2ff"
+  },
+  {
+   "titre": "Marché de Noël de Thann : l’esprit heimelig",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "14h00",
+   "lieu": "Ville de Thann",
+   "commune": "Thann",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-de-thann/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "580e926f06"
+  },
+  {
+   "titre": "Marché de Noël de la Gastronomie et de l’Artisanat",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": null,
+   "commune": "Obernai",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-de-la-gastronomie-et-de-lartisanat/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "704a631c16"
+  },
+  {
+   "titre": "Marché de Noël du Musée de l’Impression sur Etoffes",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "13h00",
+   "lieu": "Musée de l'Impression sur Etoffes",
+   "commune": "Mulhouse",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-du-musee-de-limpression-sur-etoffes/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "43d5194edb"
+  },
+  {
+   "titre": "Marché de Noël paysan",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": "Ville de Kaysersberg",
+   "commune": "Kaysersberg Vignoble",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-paysan/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "7f97484e5d"
+  },
+  {
+   "titre": "Marché de Noël traditionnel de Riquewihr",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": null,
+   "commune": "Riquewihr",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-traditionnel-de-riquewihr/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "b26872fb0e"
+  },
+  {
+   "titre": "Marché de Noël à l’EHPAD du Brand",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "14h00",
+   "lieu": "Commune de Turckheim",
+   "commune": "Turckheim",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-a-lehpad-du-brand/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "54d071c568"
+  },
+  {
+   "titre": "Marché de Noël – Place des Dominicains",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": "Place des Dominicains",
+   "commune": "Colmar",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/marche-de-noel-place-des-dominicains/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "ee6989ea08"
+  },
+  {
    "titre": "Marché de Saint-Nicolas",
    "date_debut": "2026-12-04",
-   "date_fin": "2026-12-05",
-   "horaires": "17h00 (04/12) ; 14h00 (05/12)",
+   "date_fin": "2026-12-06",
+   "horaires": "17h00 (4 déc.), 14h00 (5 déc.), 11h00 (6 déc.)",
    "lieu": null,
    "commune": "Sierentz",
    "categorie": null,
@@ -6037,6 +5263,33 @@
    "id": "d3fb1b6675"
   },
   {
+   "titre": "NOUVELLE EXPOSITION SUR L’HISTOIRE DE L’IRLANDE",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-16",
+   "horaires": "4 Déc. à 9h00 - 16 Déc. à 17h00",
+   "lieu": "Parlement Européen",
+   "commune": "Strasbourg",
+   "categorie": "Exposition",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/nouvelle-exposition-sur-lhistoire-de-lirlande/"
+    },
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/205090045-nouvelle-exposition-sur-lhistoire-de-lirlande/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Expos & salons",
+   "gratuit": true,
+   "id": "1c7bb88cb1"
+  },
+  {
    "titre": "Noir",
    "date_debut": "2026-12-04",
    "date_fin": null,
@@ -6057,6 +5310,28 @@
    "theme": "Culture & vie locale",
    "gratuit": false,
    "id": "ae2d07716a"
+  },
+  {
+   "titre": "Noël de La Brocante",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "11h00",
+   "lieu": "Grande salle de l'Aubette",
+   "commune": "Strasbourg",
+   "categorie": "Brocante",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/noel-de-la-brocante/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "75b27acd63"
   },
   {
    "titre": "On Fire Night: Tison On, DJ Bigwig, DJ Irvindrink",
@@ -6101,6 +5376,28 @@
    "theme": "Culture & vie locale",
    "gratuit": true,
    "id": "7ea1b3a230"
+  },
+  {
+   "titre": "Parcours du petit lutin : découverte féerique du village",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Mittelwihr",
+   "categorie": "Conte/histoire",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/229004713-parcours-du-petit-lutin-decouverte-feerique-du-village/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Visites & patrimoine",
+   "gratuit": false,
+   "id": "447b1254f1"
   },
   {
    "titre": "Pearl & The Oysters",
@@ -6173,8 +5470,8 @@
   {
    "titre": "Petit Village de Noël",
    "date_debut": "2026-12-04",
-   "date_fin": "2026-12-05",
-   "horaires": "15h00",
+   "date_fin": "2026-12-06",
+   "horaires": "15h00 (4 et 5 déc.), 14h00 (6 déc.)",
    "lieu": null,
    "commune": "Huningue",
    "categorie": null,
@@ -6191,6 +5488,55 @@
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
    "id": "dbdf939e6f"
+  },
+  {
+   "titre": "Pieds nus (votke bobik)",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Théâtre",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/205093024-pieds-nus-votke-bobik/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Spectacles & cinéma",
+   "gratuit": false,
+   "id": "10e8169803"
+  },
+  {
+   "titre": "Pique-nique coulisses",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "12h30",
+   "lieu": "Le Maillon",
+   "commune": "Strasbourg",
+   "categorie": "Autre",
+   "prix": "6.50 €",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/pique-nique-coulisses/"
+    },
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/205093365-pique-nique-coulisses/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "ec793487a1"
   },
   {
    "titre": "Pure House Classics: Fred Licci, DJ Joseph M., Frank Vespari, Angelo Martinez feat. Laura Martinez",
@@ -6235,6 +5581,50 @@
    "theme": "Culture & vie locale",
    "gratuit": false,
    "id": "8696d19c73"
+  },
+  {
+   "titre": "Roy Lichtenstein",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10:00-18:00",
+   "lieu": "Kunstmuseum Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4594869"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "d6407fb1cf"
+  },
+  {
+   "titre": "Salon Mains à L’oeuvre 2026",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "12h00",
+   "lieu": "Eglise protestante Saint-Pierre-le-vieux / NooToos",
+   "commune": "Strasbourg",
+   "categorie": "Marché de Noël",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/salon-mains-a-loeuvre-2026/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": true,
+   "id": "668cc91630"
   },
   {
    "titre": "Sammelplatz: DJ Nick Schulz",
@@ -6348,11 +5738,33 @@
    "id": "180cbc2e06"
   },
   {
+   "titre": "Strasbourg, capitale de Noël",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Marché ponctuel (à thème, estival, Noël …)",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/223012607-strasbourg-capitale-de-noel/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": false,
+   "id": "e0a979f380"
+  },
+  {
    "titre": "Switalo Jazz",
    "date_debut": "2026-12-04",
    "date_fin": null,
    "horaires": "20h30",
-   "lieu": "jazztone",
+   "lieu": "Jazztone",
    "commune": "Lörrach",
    "categorie": "Jazz Concert",
    "prix": null,
@@ -6415,6 +5827,29 @@
    "id": "df6e40af01"
   },
   {
+   "titre": "Tie-dye : plié, cousu, teint",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10:00-17:00",
+   "lieu": "Museum der Kulturen Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "titre_original": "Tie-dye: gefaltet, genäht, gefärbt",
+   "sources": [
+    {
+     "source": "localcities-bale",
+     "nom": "Localcities (Bâle)",
+     "url": "https://www.localcities.ch/de/veranstaltungen/basel/3681/4839733"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "450d3b6a3f"
+  },
+  {
    "titre": "Tinu Heiniger & Gerhard Tschan « Le vieux et la bête »",
    "date_debut": "2026-12-04",
    "date_fin": null,
@@ -6460,6 +5895,50 @@
    "id": "ca87592f0f"
   },
   {
+   "titre": "Un air de fête",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Oberhausbergen",
+   "categorie": "Théâtre",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/205090536-un-air-de-fete/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": false,
+   "id": "438ed7c508"
+  },
+  {
+   "titre": "Une photographe révélée",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "14h00",
+   "lieu": "La Chambre",
+   "commune": "Strasbourg",
+   "categorie": "Expo",
+   "prix": "Gratuit",
+   "description": null,
+   "sources": [
+    {
+     "source": "coze",
+     "nom": "Coze",
+     "url": "https://www.coze.fr/agenda/une-photographe-revelee/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Expos & salons",
+   "gratuit": true,
+   "id": "c2a16423e0"
+  },
+  {
    "titre": "Veni, vidi, vino – randonnée vigneronne de Fribourg",
    "date_debut": "2026-12-04",
    "date_fin": null,
@@ -6483,6 +5962,28 @@
    "id": "d5bb147da3"
   },
   {
+   "titre": "Visites guidée de Mittelbergheim et son musée viticole",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Mittelbergheim",
+   "categorie": "Visite guidée",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "visit-alsace",
+     "nom": "Visit Alsace",
+     "url": "https://www.visit.alsace/sit/213012602-visites-guidee-de-mittelbergheim-et-son-musee-viticole/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Expos & salons",
+   "gratuit": false,
+   "id": "cea78bc485"
+  },
+  {
    "titre": "Vivre Fribourg : les temps forts de la vieille ville",
    "date_debut": "2026-12-04",
    "date_fin": null,
@@ -6504,6 +6005,51 @@
    "theme": "Sport & nature",
    "gratuit": false,
    "id": "edc16d0325"
+  },
+  {
+   "titre": "Werner von Mutzenbecher : nouveaux tableaux",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "10:00–19:00",
+   "lieu": "FOR ART - eine temporäre Kunstintervention von Littmann Kulturprojekte",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "titre_original": "Werner von Mutzenbecher. Neue Bilder",
+   "sources": [
+    {
+     "source": "swissactivities-bale",
+     "nom": "Swiss Activities (Bâle)",
+     "url": "https://www.swissactivities.com/fr-ch/events/basel/werner-von-mutzenbecher-neue-bilder/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "273c355e27"
+  },
+  {
+   "titre": "Winter Bazaar",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-08",
+   "horaires": "10:00–17:00",
+   "lieu": "Der Tank",
+   "commune": "Münchenstein",
+   "categorie": null,
+   "prix": "Entrée gratuite",
+   "description": null,
+   "sources": [
+    {
+     "source": "swissactivities-bale",
+     "nom": "Swiss Activities (Bâle)",
+     "url": "https://www.swissactivities.com/fr-ch/events/munchenstein/winter-bazaar/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "f9ca9509b6"
   },
   {
    "titre": "Zauberhof au Stadthaus – le Saint-Nicolas arrive",
@@ -6760,7 +6306,7 @@
    "horaires": "17h",
    "lieu": "Touristinformation Lörrach",
    "commune": "Lörrach",
-   "categorie": "Visite guidée",
+   "categorie": "Visite guidée Balade",
    "prix": null,
    "description": null,
    "pays": "DE",
@@ -6849,7 +6395,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Concert",
    "prix": "À partir de 22,00 €",
    "description": null,
    "pays": "FR",
@@ -6871,7 +6417,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Concert",
    "prix": "À partir de 21,00 €",
    "description": null,
    "pays": "FR",
@@ -6902,6 +6448,11 @@
      "source": "denkmal-bale",
      "nom": "Denkmal (concerts et soirées à Bâle)",
      "url": "https://denkmal.org/fr/basel/2026-12-05/6aceed89-160d-4742-a9e9-3198bc4714a1"
+    },
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/catalyst-corokia/"
     }
    ],
    "theme": "Culture & vie locale",
@@ -6938,7 +6489,7 @@
    "horaires": "11h",
    "lieu": "Kirche St. Bonifatius",
    "commune": "Lörrach",
-   "categorie": "Classique",
+   "categorie": "Classique Concert",
    "prix": null,
    "description": null,
    "pays": "DE",
@@ -6953,28 +6504,6 @@
    "theme": "Concerts & festivals",
    "gratuit": false,
    "id": "668865ded7"
-  },
-  {
-   "titre": "DEATH OVER FREIBURG",
-   "date_debut": "2026-12-05",
-   "date_fin": null,
-   "horaires": "19h",
-   "lieu": "ArTik",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Métal Concert",
-   "prix": null,
-   "description": null,
-   "pays": "DE",
-   "sources": [
-    {
-     "source": "oazis-freiburg",
-     "nom": "Oazis (Fribourg-en-Brisgau)",
-     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
-    }
-   ],
-   "theme": "Concerts & festivals",
-   "gratuit": false,
-   "id": "889103fb4e"
   },
   {
    "titre": "DEEP DIVE",
@@ -7232,7 +6761,7 @@
    "prix": "38 €",
    "description": null,
    "pays": "DE",
-   "titre_original": "Kling, Glühwein, klingelingeling - die Weihnachts-Show-Tour mit Betty BBQ",
+   "titre_original": "Kling, Glühwein, klingelingeling – die Weihnachts-Show-Tour mit Betty BBQ",
    "sources": [
     {
      "source": "oazis-freiburg",
@@ -7242,7 +6771,7 @@
    ],
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
-   "id": "050250f02d"
+   "id": "9e6b557329"
   },
   {
    "titre": "Kārwān Orkestar",
@@ -7355,13 +6884,36 @@
    "id": "844adbfe98"
   },
   {
+   "titre": "Mozart au Salon des Pianos de Bâle",
+   "date_debut": "2026-12-05",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "titre_original": "Mozart im Salon des Pianos Basel",
+   "sources": [
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/mozart-im-salon-des-pianos-basel/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Expos & salons",
+   "gratuit": false,
+   "id": "d9a0620358"
+  },
+  {
    "titre": "Music Bøx 03 avec Pacotheplug en live et Deejay Tekx",
    "date_debut": "2026-12-05",
    "date_fin": null,
    "horaires": "21h",
    "lieu": "Altes Wasserwerk gGmbH",
    "commune": "Lörrach",
-   "categorie": "DJ set Club / Boîte",
+   "categorie": "Club / Boîte DJ set",
    "prix": "10–12 €",
    "description": null,
    "pays": "DE",
@@ -7376,6 +6928,28 @@
    "theme": "Culture & vie locale",
    "gratuit": false,
    "id": "6b8fa34b0c"
+  },
+  {
+   "titre": "Night of the Jumps",
+   "date_debut": "2026-12-05",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/night-of-the-jumps/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "8c65dab193"
   },
   {
    "titre": "Noti Wümié // Goldfingerbrothers: DJ Montes, DJ La Febbre",
@@ -7406,7 +6980,7 @@
    "horaires": "18h",
    "lieu": "Cineplex - Metropolis",
    "commune": "Lörrach",
-   "categorie": "Cinéma Opéra",
+   "categorie": "Cinéma",
    "prix": null,
    "description": null,
    "pays": "DE",
@@ -7421,6 +6995,28 @@
    "theme": "Spectacles & cinéma",
    "gratuit": false,
    "id": "796f03685e"
+  },
+  {
+   "titre": "Petit Pop'ron rouge - Cie Gingolph Gateau",
+   "date_debut": "2026-12-05",
+   "date_fin": null,
+   "horaires": "10:30 - 11:00",
+   "lieu": "Art'Rhena - Île du Rhin, 68600 Vogelgrun",
+   "commune": "Vogelgrun",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "pays": "FR",
+   "sources": [
+    {
+     "source": "fred-info",
+     "nom": "FRED (transfrontalier)",
+     "url": "https://fred.info/fr/events/petit-popron-rouge-cie-gingolph-gateau/"
+    }
+   ],
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "187816b735"
   },
   {
    "titre": "Roller disco de Noël",
@@ -7487,6 +7083,28 @@
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
    "id": "46ddf295cf"
+  },
+  {
+   "titre": "Salsa in the City",
+   "date_debut": "2026-12-05",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": "Wir präsentieren «Salsa in the City»!",
+   "sources": [
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/salsa-in-the-city/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "d84badc426"
   },
   {
    "titre": "Schurz Shorts Filmmaking Club",
@@ -7621,6 +7239,28 @@
    "id": "bf599ae975"
   },
   {
+   "titre": "The Sparklettes - Helvetia bockt",
+   "date_debut": "2026-12-05",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/the-sparklettes-helvetia-bockt-2/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "a07c2de73f"
+  },
+  {
    "titre": "Thé dansant chez Nellie « Merry Rockmas »",
    "date_debut": "2026-12-05",
    "date_fin": null,
@@ -7642,6 +7282,29 @@
    "theme": "Culture & vie locale",
    "gratuit": false,
    "id": "6dbd0eedec"
+  },
+  {
+   "titre": "Tubes d'ABBA par le Mystery Ensemble",
+   "date_debut": "2026-12-05",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "titre_original": "ABBA Hits von Mystery Ensemble",
+   "sources": [
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/abba-hits-von-mystery-ensemble/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "76806759ff"
   },
   {
    "titre": "Un Noël magique avec Otto le dragon",
@@ -7682,6 +7345,11 @@
      "source": "denkmal-bale",
      "nom": "Denkmal (concerts et soirées à Bâle)",
      "url": "https://denkmal.org/fr/basel/2026-12-05/94f92246-9c47-4b36-bffe-8f7780f157bf"
+    },
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/velvet-all-female-techno-night/"
     }
    ],
    "theme": "Culture & vie locale",
@@ -7780,6 +7448,28 @@
    "id": "6d609e3256"
   },
   {
+   "titre": "Wanderungen durchs Theaterplatz-Quartier",
+   "date_debut": "2026-12-05",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": "Découvre des lieux habituellement cachés et obtiens un aperçu exclusif des coulisses des institutions culturelles.",
+   "sources": [
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/wanderungen-durchs-theaterplatz-quartier/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "a288ab65eb"
+  },
+  {
    "titre": "Wilde",
    "date_debut": "2026-12-05",
    "date_fin": null,
@@ -7800,6 +7490,52 @@
    "theme": "Culture & vie locale",
    "gratuit": false,
    "id": "5ab9708ca8"
+  },
+  {
+   "titre": "Échos de l'Avent : violoncelle solo",
+   "date_debut": "2026-12-05",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": "Der Eintritt ist frei (Kollekte)",
+   "description": null,
+   "titre_original": "Echoes of Advent - Violoncello Solo",
+   "sources": [
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/echoes-of-advent-violoncello-solo/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "acdaafa934"
+  },
+  {
+   "titre": "Écriture créative et bricolage de cartes de vœux",
+   "date_debut": "2026-12-05",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": "In this workshop, you'll write personal essays and poems using creative writing techniques.",
+   "titre_original": "Kreatives Schreiben und Basteln von Festtagskarten",
+   "sources": [
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/kreatives-schreiben-und-basteln-von-festtagskarten/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "06344d5d70"
   },
   {
    "titre": "ABBA – Waterloo dans la piscine à balles",
@@ -7871,6 +7607,29 @@
    "id": "4477a33156"
   },
   {
+   "titre": "Avant-première : La Graciosa – rêves canariens, en présence de la réalisatrice",
+   "date_debut": "2026-12-06",
+   "date_fin": null,
+   "horaires": "17h",
+   "lieu": "Cineplex Lörrach",
+   "commune": "Lörrach",
+   "categorie": "Cinéma",
+   "prix": null,
+   "description": null,
+   "pays": "DE",
+   "titre_original": "Kinopremiere La Graciosa – Kanarische Träume mit Regisseurin",
+   "sources": [
+    {
+     "source": "oazis-lorrach",
+     "nom": "Oazis (Lörrach)",
+     "url": "https://oazis.app/sorties/lorrach"
+    }
+   ],
+   "theme": "Spectacles & cinéma",
+   "gratuit": false,
+   "id": "8bf41125c7"
+  },
+  {
    "titre": "Britteniade 2026: Britten – The Chamber Musician",
    "date_debut": "2026-12-06",
    "date_fin": null,
@@ -7899,7 +7658,7 @@
    "horaires": "17h",
    "lieu": "Historisches Kaufhaus",
    "commune": "Fribourg-en-Brisgau",
-   "categorie": "Classique",
+   "categorie": "Classique Concert",
    "prix": "28–40 €",
    "description": null,
    "pays": "DE",
@@ -7910,9 +7669,32 @@
      "url": "https://oazis.app/sorties/freiburg-im-breisgau"
     }
    ],
-   "theme": "Culture & vie locale",
+   "theme": "Concerts & festivals",
    "gratuit": false,
    "id": "b839059e63"
+  },
+  {
+   "titre": "Concert de l'Avent de la Knabenkantorei de Bâle",
+   "date_debut": "2026-12-06",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "titre_original": "Adventskonzert der Knabenkantorei Basel",
+   "sources": [
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/adventskonzert-der-knabenkantorei-basel/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Concerts & festivals",
+   "gratuit": false,
+   "id": "542b59e27d"
   },
   {
    "titre": "Cycle des quatuors à cordes de Schönberg II",
@@ -7960,27 +7742,26 @@
    "id": "935293b9fa"
   },
   {
-   "titre": "Friburgum in Summa – culture, histoire et curiosités",
+   "titre": "Exposition « Noël d’autrefois » – Maison du Patrimoine",
    "date_debut": "2026-12-06",
    "date_fin": null,
-   "horaires": "11h",
-   "lieu": "Betty BBQ Meeting Point",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": "Visite guidée Balade",
-   "prix": "23 €",
+   "horaires": "10h00",
+   "lieu": null,
+   "commune": "Kembs",
+   "categorie": null,
+   "prix": null,
    "description": null,
-   "pays": "DE",
-   "titre_original": "Friburgum in Summa – Kultur, Historisches und Sehenswürdigkeiten",
    "sources": [
     {
-     "source": "oazis-freiburg",
-     "nom": "Oazis (Fribourg-en-Brisgau)",
-     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
+     "source": "saintlouis-tourisme",
+     "nom": "Saint-Louis Tourisme",
+     "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-noel-dautrefois-maison-du-patrimoine/"
     }
    ],
-   "theme": "Sport & nature",
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
-   "id": "983b281113"
+   "id": "f87c91a965"
   },
   {
    "titre": "Guignol et le Père Noël",
@@ -7989,7 +7770,7 @@
    "horaires": "11h",
    "lieu": "Vorderhaus - Kultur in der Fabrik",
    "commune": "Fribourg-en-Brisgau",
-   "categorie": "Spectacle jeunesse Marionnettes",
+   "categorie": "Spectacle jeunesse Marionnettes 4–10 ans",
    "prix": "9,30 €",
    "description": null,
    "pays": "DE",
@@ -8051,51 +7832,6 @@
    "id": "58a1302777"
   },
   {
-   "titre": "L'arrivée de saint Nicolas",
-   "date_debut": "2026-12-06",
-   "date_fin": null,
-   "horaires": "16:30",
-   "lieu": "Écomusée d'Alsace",
-   "commune": "Ungersheim",
-   "categorie": "Saint-Nicolas",
-   "prix": null,
-   "description": null,
-   "sources": [
-    {
-     "source": "pass-alsace",
-     "nom": "Pass'Alsace",
-     "url": "https://www.pass-alsace.com/fr/evenement/1320-l-arrivee-de-saint-nicolas"
-    }
-   ],
-   "pays": "FR",
-   "theme": "Marchés de Noël & fêtes",
-   "gratuit": false,
-   "id": "b0ea66dc5e"
-  },
-  {
-   "titre": "La Graciosa, rêves canariens (en présence de la réalisatrice)",
-   "date_debut": "2026-12-06",
-   "date_fin": null,
-   "horaires": "17h",
-   "lieu": "Cineplex Lörrach",
-   "commune": "Lörrach",
-   "categorie": "Cinéma Kinopremiere",
-   "prix": null,
-   "description": null,
-   "pays": "DE",
-   "titre_original": "La Graciosa – Kanarische Träume mit Regisseurin",
-   "sources": [
-    {
-     "source": "oazis-lorrach",
-     "nom": "Oazis (Lörrach)",
-     "url": "https://oazis.app/sorties/lorrach"
-    }
-   ],
-   "theme": "Spectacles & cinéma",
-   "gratuit": false,
-   "id": "894aa175f3"
-  },
-  {
    "titre": "Les contes d'hiver du Colporteur",
    "date_debut": "2026-12-06",
    "date_fin": null,
@@ -8141,6 +7877,28 @@
    "id": "2bc18073b9"
   },
   {
+   "titre": "L’arrivée de saint Nicolas",
+   "date_debut": "2026-12-06",
+   "date_fin": null,
+   "horaires": "16:30",
+   "lieu": "Écomusée d'Alsace",
+   "commune": "Ungersheim",
+   "categorie": "Saint-Nicolas",
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "pass-alsace",
+     "nom": "Pass'Alsace",
+     "url": "https://www.pass-alsace.com/fr/evenement/1320-l-arrivee-de-saint-nicolas"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Marchés de Noël & fêtes",
+   "gratuit": false,
+   "id": "e4d822c3de"
+  },
+  {
    "titre": "Oberrheinisches Sinfonieorchester: Adventskonzert",
    "date_debut": "2026-12-06",
    "date_fin": null,
@@ -8169,7 +7927,7 @@
    "horaires": "17h",
    "lieu": "Burghof",
    "commune": "Lörrach",
-   "categorie": "Classique",
+   "categorie": "Classique Concert",
    "prix": "18 €",
    "description": null,
    "pays": "DE",
@@ -8181,7 +7939,7 @@
      "url": "https://oazis.app/sorties/lorrach"
     }
    ],
-   "theme": "Culture & vie locale",
+   "theme": "Concerts & festivals",
    "gratuit": false,
    "id": "76d5f00b17"
   },
@@ -8231,6 +7989,51 @@
    "id": "8a676ef5ee"
   },
   {
+   "titre": "Santiglaus in Bettingen",
+   "date_debut": "2026-12-06",
+   "date_fin": null,
+   "horaires": "18:00 - 20:00 Uhr",
+   "lieu": "Gemeindehausplatz Bettingen, Diakonissen-Mutterhaus St. Chrischona",
+   "commune": "Bettingen",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "bs-ch",
+     "nom": "Canton de Bâle-Ville",
+     "url": "https://www.bs.ch/veranstaltungen/santiglaus-bettingen-0"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "22ab1efd03"
+  },
+  {
+   "titre": "Tea time bâlois sur le Rhin",
+   "date_debut": "2026-12-06",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "titre_original": "Bebbi Tea Time uff em Rhy",
+   "sources": [
+    {
+     "source": "myswitzerland-bale",
+     "nom": "MySwitzerland (Bâle)",
+     "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bebbi-tea-time-uff-em-rhy/"
+    }
+   ],
+   "pays": "CH",
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "fe45054d17"
+  },
+  {
    "titre": "Tranquilla Trampeltreu",
    "date_debut": "2026-12-06",
    "date_fin": null,
@@ -8274,6 +8077,28 @@
    "theme": "Spectacles & cinéma",
    "gratuit": false,
    "id": "01fa131b03"
+  },
+  {
+   "titre": "Visite libre de la Maison du Patrimoine",
+   "date_debut": "2026-12-06",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": null,
+   "commune": "Kembs",
+   "categorie": null,
+   "prix": null,
+   "description": null,
+   "sources": [
+    {
+     "source": "saintlouis-tourisme",
+     "nom": "Saint-Louis Tourisme",
+     "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/visite-libre-de-la-maison-du-patrimoine/"
+    }
+   ],
+   "pays": "FR",
+   "theme": "Visites & patrimoine",
+   "gratuit": false,
+   "id": "1448950368"
   },
   {
    "titre": "Ciné-Club SPEZIAL",
@@ -8481,6 +8306,29 @@
    "id": "4ebbc09b3c"
   },
   {
+   "titre": "Avant-première : La Graciosa – rêves canariens, en présence de la réalisatrice",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": "17h15",
+   "lieu": "Cineplex Lörrach",
+   "commune": "Lörrach",
+   "categorie": "Cinéma",
+   "prix": null,
+   "description": null,
+   "pays": "DE",
+   "titre_original": "Kinopremiere La Graciosa – Kanarische Träume mit Regisseurin",
+   "sources": [
+    {
+     "source": "oazis-lorrach",
+     "nom": "Oazis (Lörrach)",
+     "url": "https://oazis.app/sorties/lorrach"
+    }
+   ],
+   "theme": "Spectacles & cinéma",
+   "gratuit": false,
+   "id": "fb7c057695"
+  },
+  {
    "titre": "COCKTAILS & CANVAS – CHRISTMAS EDITION",
    "date_debut": "2026-12-08",
    "date_fin": null,
@@ -8614,29 +8462,6 @@
    "theme": "Sport & nature",
    "gratuit": false,
    "id": "c7e307cd07"
-  },
-  {
-   "titre": "La Graciosa, rêves canariens (en présence de la réalisatrice)",
-   "date_debut": "2026-12-08",
-   "date_fin": null,
-   "horaires": "17h15",
-   "lieu": "Cineplex Lörrach",
-   "commune": "Lörrach",
-   "categorie": "Cinéma Kinopremiere",
-   "prix": null,
-   "description": null,
-   "pays": "DE",
-   "titre_original": "La Graciosa – Kanarische Träume mit Regisseurin",
-   "sources": [
-    {
-     "source": "oazis-lorrach",
-     "nom": "Oazis (Lörrach)",
-     "url": "https://oazis.app/sorties/lorrach"
-    }
-   ],
-   "theme": "Spectacles & cinéma",
-   "gratuit": false,
-   "id": "f7aedb92d0"
   },
   {
    "titre": "Marché paysan de Herdern",
@@ -8802,7 +8627,7 @@
    "horaires": "15:00",
    "lieu": "Hebelsaal",
    "commune": "Lörrach",
-   "categorie": "Dreiländerausstellung, Sonstiges/Spezial",
+   "categorie": "Sonstiges/Spezial",
    "prix": "7 €",
    "description": null,
    "pays": "DE",
@@ -8981,13 +8806,58 @@
    "id": "171a4ab8e9"
   },
   {
+   "titre": "Amis de la musique ancienne de Bâle : Alltid densamme, la reine de Suède",
+   "date_debut": "2026-12-10",
+   "date_fin": null,
+   "horaires": "12h",
+   "lieu": "Gare du Nord",
+   "commune": "Bâle",
+   "categorie": "classique",
+   "prix": null,
+   "description": null,
+   "pays": "CH",
+   "titre_original": "Freunde Alter Musik Basel: Alltid densamme – Königin von Schweden",
+   "sources": [
+    {
+     "source": "denkmal-bale",
+     "nom": "Denkmal (concerts et soirées à Bâle)",
+     "url": "https://denkmal.org/fr/basel/2026-12-10/a6a7891b-bc51-4e3e-b024-2d293b2dc820"
+    }
+   ],
+   "theme": "Concerts & festivals",
+   "gratuit": false,
+   "id": "317848d34d"
+  },
+  {
+   "titre": "Colibri",
+   "date_debut": "2026-12-10",
+   "date_fin": null,
+   "horaires": "20h",
+   "lieu": "Barakuba",
+   "commune": "Bâle",
+   "categorie": "folk",
+   "prix": null,
+   "description": null,
+   "pays": "CH",
+   "sources": [
+    {
+     "source": "denkmal-bale",
+     "nom": "Denkmal (concerts et soirées à Bâle)",
+     "url": "https://denkmal.org/fr/basel/2026-12-10/3b820821-d4f5-4609-b6fa-448169d52772"
+    }
+   ],
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "5b172af4e2"
+  },
+  {
    "titre": "Conférence-débat : savoir se battre pour ne pas avoir à se battre",
    "date_debut": "2026-12-10",
    "date_fin": null,
    "horaires": "19h30",
    "lieu": "Volkshochschule Lörrach & Steinen",
    "commune": "Lörrach",
-   "categorie": "Politique & Économie",
+   "categorie": "Conférence Politique & Économie",
    "prix": null,
    "description": null,
    "pays": "DE",
@@ -9004,13 +8874,80 @@
    "id": "e8b7b8cdcd"
   },
   {
+   "titre": "Jazznights by Jazzkollektiv",
+   "date_debut": "2026-12-10",
+   "date_fin": null,
+   "horaires": "21h",
+   "lieu": "Schall und Rauch",
+   "commune": "Bâle",
+   "categorie": "jazz",
+   "prix": null,
+   "description": null,
+   "pays": "CH",
+   "sources": [
+    {
+     "source": "denkmal-bale",
+     "nom": "Denkmal (concerts et soirées à Bâle)",
+     "url": "https://denkmal.org/fr/basel/2026-12-10/e61b4290-d5db-425f-a6d5-a4b6dea947a7"
+    }
+   ],
+   "theme": "Concerts & festivals",
+   "gratuit": false,
+   "id": "62dc5a57d4"
+  },
+  {
+   "titre": "Neal Sugarman Organ Combo, Funky Čorba",
+   "date_debut": "2026-12-10",
+   "date_fin": null,
+   "horaires": "21h",
+   "lieu": "Renée",
+   "commune": "Bâle",
+   "categorie": "jazz,afro,funk,arabic",
+   "prix": null,
+   "description": null,
+   "pays": "CH",
+   "sources": [
+    {
+     "source": "denkmal-bale",
+     "nom": "Denkmal (concerts et soirées à Bâle)",
+     "url": "https://denkmal.org/fr/basel/2026-12-10/c6ce578e-d5f5-4314-a2b7-4e25fab8c21e"
+    }
+   ],
+   "theme": "Concerts & festivals",
+   "gratuit": false,
+   "id": "ec2138f8bc"
+  },
+  {
+   "titre": "Soirée Studentenfutter XXL",
+   "date_debut": "2026-12-10",
+   "date_fin": null,
+   "horaires": "23h",
+   "lieu": "Viertel Klub",
+   "commune": "Bâle",
+   "categorie": "open format,charts,pop",
+   "prix": null,
+   "description": null,
+   "pays": "CH",
+   "titre_original": "Studentenfutter Xxl",
+   "sources": [
+    {
+     "source": "denkmal-bale",
+     "nom": "Denkmal (concerts et soirées à Bâle)",
+     "url": "https://denkmal.org/fr/basel/2026-12-10/bfe05b5a-0237-406d-b248-0f83e1cd4dec"
+    }
+   ],
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "527fd9f3fc"
+  },
+  {
    "titre": "Soirée-débat : plus jamais ? Antisémitisme et démocratie",
    "date_debut": "2026-12-10",
    "date_fin": null,
    "horaires": "18:00",
-   "lieu": null,
+   "lieu": "Dreiländermuseum Lörrach",
    "commune": "Lörrach",
-   "categorie": "Dreiländerausstellung, Sonderausstellung, Vortrag/Diskussion",
+   "categorie": "Vortrag/Diskussion",
    "prix": null,
    "description": null,
    "pays": "DE",
@@ -9025,6 +8962,50 @@
    "theme": "Culture & vie locale",
    "gratuit": false,
    "id": "dd08b70530"
+  },
+  {
+   "titre": "Uptown DJ-Lab",
+   "date_debut": "2026-12-10",
+   "date_fin": null,
+   "horaires": "18 - 22h",
+   "lieu": "Kaschemme",
+   "commune": "Bâle",
+   "categorie": "electronic,charity",
+   "prix": null,
+   "description": null,
+   "pays": "CH",
+   "sources": [
+    {
+     "source": "denkmal-bale",
+     "nom": "Denkmal (concerts et soirées à Bâle)",
+     "url": "https://denkmal.org/fr/basel/2026-12-10/796d2bc0-f212-4adb-b4fa-d3d852236ef8"
+    }
+   ],
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "a507d09a31"
+  },
+  {
+   "titre": "Wengers Floating Island",
+   "date_debut": "2026-12-10",
+   "date_fin": null,
+   "horaires": "21 - 23h",
+   "lieu": "Bird's Eye",
+   "commune": "Bâle",
+   "categorie": "jazz",
+   "prix": null,
+   "description": null,
+   "pays": "CH",
+   "sources": [
+    {
+     "source": "denkmal-bale",
+     "nom": "Denkmal (concerts et soirées à Bâle)",
+     "url": "https://denkmal.org/fr/basel/2026-12-10/ee40b0bf-6e2b-4b7e-baae-d038965531c5"
+    }
+   ],
+   "theme": "Concerts & festivals",
+   "gratuit": false,
+   "id": "f3cf3b4226"
   },
   {
    "titre": "imPerfect Dancers Company",
@@ -9055,7 +9036,7 @@
    "horaires": "18:00",
    "lieu": "Dreiländermuseum Lörrach",
    "commune": "Lörrach",
-   "categorie": "Dreiländerausstellung, Sonderausstellung, Sonstiges/Spezial, Vortrag/Diskussion",
+   "categorie": "Vortrag/Diskussion",
    "prix": "Gratuit",
    "description": null,
    "pays": "DE",
@@ -9081,7 +9062,7 @@
    "date_debut": "2026-12-11",
    "date_fin": "2026-12-13",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Titisee-Neustadt",
    "commune": "Titisee-Neustadt",
    "categorie": null,
    "prix": null,
@@ -9098,29 +9079,6 @@
    "theme": "Culture & vie locale",
    "gratuit": false,
    "id": "51a67e0bb9"
-  },
-  {
-   "titre": "Entre les espaces | exposition",
-   "date_debut": "2026-12-11",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": "REGARDEZ Galerie",
-   "commune": "Lörrach",
-   "categorie": "Expo",
-   "prix": null,
-   "description": null,
-   "pays": "DE",
-   "titre_original": "ZWISCHEN DEN RÄUMEN | Ausstellung",
-   "sources": [
-    {
-     "source": "oazis-lorrach",
-     "nom": "Oazis (Lörrach)",
-     "url": "https://oazis.app/sorties/lorrach"
-    }
-   ],
-   "theme": "Expos & salons",
-   "gratuit": false,
-   "id": "8c4a800545"
   },
   {
    "titre": "Karwendel",
@@ -9189,13 +9147,36 @@
    "id": "8eaa581753"
   },
   {
+   "titre": "Soirée Psycho au TIK",
+   "date_debut": "2026-12-11",
+   "date_fin": null,
+   "horaires": "22h",
+   "lieu": "T.I.K. Club",
+   "commune": "Fribourg-en-Brisgau",
+   "categorie": "Club / Boîte",
+   "prix": "8–10,50 €",
+   "description": null,
+   "pays": "DE",
+   "titre_original": "Psycho-PARTY im TIK",
+   "sources": [
+    {
+     "source": "oazis-freiburg",
+     "nom": "Oazis (Fribourg-en-Brisgau)",
+     "url": "https://oazis.app/sorties/freiburg-im-breisgau"
+    }
+   ],
+   "theme": "Culture & vie locale",
+   "gratuit": false,
+   "id": "9f239912b8"
+  },
+  {
    "titre": "Balade du soir avec le veilleur de nuit",
    "date_debut": "2026-12-12",
    "date_fin": null,
    "horaires": "17h",
    "lieu": "Touristinformation Lörrach",
    "commune": "Lörrach",
-   "categorie": "Visite guidée Patrimoine",
+   "categorie": "Patrimoine Visite guidée",
    "prix": null,
    "description": null,
    "pays": "DE",
@@ -9305,11 +9286,11 @@
   {
    "titre": "Marché de Noël de Brombach à Lörrach",
    "date_debut": "2026-12-12",
-   "date_fin": null,
-   "horaires": "14h",
+   "date_fin": "2026-12-13",
+   "horaires": "14:00",
    "lieu": "Schlosspark Brombach, Ringstraße und im Hof der Bibliothek",
    "commune": "Lörrach",
-   "categorie": "Marché Artisanat / Plein air",
+   "categorie": "Marché Artisanat",
    "prix": null,
    "description": null,
    "pays": "DE",
@@ -9332,7 +9313,7 @@
    "horaires": "16h",
    "lieu": "Kirche St. Fridolin",
    "commune": "Lörrach",
-   "categorie": "Classique",
+   "categorie": "Classique Concert",
    "prix": null,
    "description": null,
    "pays": "DE",
@@ -9349,73 +9330,96 @@
    "id": "46629e6131"
   },
   {
-   "titre": "Liberté et tournants de l'histoire | concert scénique",
+   "titre": "Avant-première : La Graciosa – rêves canariens, en présence de la réalisatrice",
    "date_debut": "2026-12-13",
    "date_fin": null,
-   "horaires": "17:00",
-   "lieu": "Musikschule Lörrach",
+   "horaires": "14h45",
+   "lieu": "Cineplex Lörrach",
    "commune": "Lörrach",
-   "categorie": "Classique",
+   "categorie": "Cinéma",
    "prix": null,
    "description": null,
-   "titre_original": "Von Freiheit und Zeitenwenden | Szenisches Konzert",
+   "pays": "DE",
+   "titre_original": "Kinopremiere La Graciosa – Kanarische Träume mit Regisseurin",
    "sources": [
     {
      "source": "oazis-lorrach",
      "nom": "Oazis (Lörrach)",
-     "url": "https://oazis.app/evenements/von-freiheit-und-zeitenwenden-szenisches-konzert-lorrach-2026-12-13"
+     "url": "https://oazis.app/sorties/lorrach"
     }
    ],
+   "theme": "Spectacles & cinéma",
+   "gratuit": false,
+   "id": "19a2906181"
+  },
+  {
+   "titre": "Liberté et tournants de l'histoire",
+   "date_debut": "2026-12-13",
+   "date_fin": null,
+   "horaires": "11h",
+   "lieu": "Musikschule Lörrach",
+   "commune": "Lörrach",
+   "categorie": "Concert",
+   "prix": "25,40 €",
+   "description": null,
    "pays": "DE",
+   "titre_original": "Von Freiheit und Zeitenwenden",
+   "sources": [
+    {
+     "source": "oazis-lorrach",
+     "nom": "Oazis (Lörrach)",
+     "url": "https://oazis.app/sorties/lorrach"
+    }
+   ],
    "theme": "Concerts & festivals",
    "gratuit": false,
-   "id": "9c83072f67"
+   "id": "8bf8757a2d"
   },
   {
    "titre": "Lièvre et Ours-sureau : le courrier de Noël perdu",
    "date_debut": "2026-12-13",
    "date_fin": null,
-   "horaires": "15:00",
+   "horaires": "15h",
    "lieu": "Altes Wasserwerk gGmbH",
    "commune": "Lörrach",
-   "categorie": "Spectacle jeunesse / Théâtre",
+   "categorie": "Spectacle jeunesse Théâtre 3–10 ans",
    "prix": "8–9,50 €",
    "description": null,
+   "pays": "DE",
    "titre_original": "Hase und Holunderbär: Die verlorene Weihnachtspost",
    "sources": [
     {
      "source": "oazis-lorrach",
      "nom": "Oazis (Lörrach)",
-     "url": "https://oazis.app/evenements/hase-und-holunderbar-die-verlorene-weihnachtspost"
+     "url": "https://oazis.app/sorties/lorrach"
     }
    ],
-   "pays": "DE",
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
    "id": "4194f98f63"
   },
   {
-   "titre": "Marché de Noël de Brombach",
+   "titre": "Lumière et obscurité",
    "date_debut": "2026-12-13",
    "date_fin": null,
-   "horaires": "11:00",
-   "lieu": "Schlosspark Brombach",
+   "horaires": "16h30",
+   "lieu": "Aula des HTG, Hans-Thoma Gymnasium",
    "commune": "Lörrach",
-   "categorie": "Marché",
+   "categorie": "Chorale Concert",
    "prix": null,
    "description": null,
-   "titre_original": "Weihnachtsmarkt Brombach",
+   "pays": "DE",
+   "titre_original": "Licht und Dunkel",
    "sources": [
     {
      "source": "oazis-lorrach",
      "nom": "Oazis (Lörrach)",
-     "url": "https://oazis.app/evenements/weihnachtsmarkt-brombach-lorrach"
+     "url": "https://oazis.app/sorties/lorrach"
     }
    ],
-   "pays": "DE",
-   "theme": "Marchés de Noël & fêtes",
+   "theme": "Concerts & festivals",
    "gratuit": false,
-   "id": "bf096a783d"
+   "id": "fc01338409"
   },
   {
    "titre": "Matinée littéraire : « Les effets de Hebel »",
@@ -9424,8 +9428,8 @@
    "horaires": "11:00",
    "lieu": "Dreiländermuseum Lörrach",
    "commune": "Lörrach",
-   "categorie": "Dreiländerausstellung, Lesung/Konzert/Aufführung, Sonderausstellung",
-   "prix": null,
+   "categorie": "Lesung/Konzert/Aufführung",
+   "prix": "Gratuit",
    "description": null,
    "pays": "DE",
    "titre_original": "Literarische Matinee: „Hebel Wirkungen“",
@@ -9438,32 +9442,32 @@
     {
      "source": "oazis-lorrach",
      "nom": "Oazis (Lörrach)",
-     "url": "https://oazis.app/evenements/literarische-matinee-hebel-wirkungen"
+     "url": "https://oazis.app/sorties/lorrach"
     }
    ],
    "theme": "Culture & vie locale",
-   "gratuit": false,
+   "gratuit": true,
    "id": "1a6509ec0c"
   },
   {
    "titre": "Soudain pingouin (théâtre pour enfants)",
    "date_debut": "2026-12-13",
    "date_fin": null,
-   "horaires": "14:30",
+   "horaires": "14h30",
    "lieu": "Burghof",
    "commune": "Lörrach",
-   "categorie": "Spectacle jeunesse / Théâtre",
+   "categorie": "Spectacle jeunesse Marionnettes 3–8 ans",
    "prix": "16 €",
    "description": null,
+   "pays": "DE",
    "titre_original": "Plötzlich Pinguin",
    "sources": [
     {
      "source": "oazis-lorrach",
      "nom": "Oazis (Lörrach)",
-     "url": "https://oazis.app/evenements/plotzlich-pinguin-lorrach"
+     "url": "https://oazis.app/sorties/lorrach"
     }
    ],
-   "pays": "DE",
    "theme": "Spectacles & cinéma",
    "gratuit": false,
    "id": "3f6a25ad05"
@@ -9472,21 +9476,21 @@
    "titre": "Un renne cherche Noël | Schöpflins Wundertüte",
    "date_debut": "2026-12-13",
    "date_fin": null,
-   "horaires": "16:00",
+   "horaires": "16h",
    "lieu": "Werkraum Schöpflin",
    "commune": "Lörrach",
-   "categorie": "Spectacle jeunesse / Théâtre",
+   "categorie": "Spectacle jeunesse Théâtre 3–8 ans",
    "prix": null,
    "description": null,
+   "pays": "DE",
    "titre_original": "Ein Rentier sucht Weihnachten | Schöpflins Wundertüte",
    "sources": [
     {
      "source": "oazis-lorrach",
      "nom": "Oazis (Lörrach)",
-     "url": "https://oazis.app/evenements/ein-rentier-sucht-weihnachten-schopflins-wundertute"
+     "url": "https://oazis.app/sorties/lorrach"
     }
    ],
-   "pays": "DE",
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
    "id": "79efbf7951"
@@ -9495,21 +9499,21 @@
    "titre": "Soudain pingouin (théâtre pour enfants)",
    "date_debut": "2026-12-14",
    "date_fin": null,
-   "horaires": "10:00",
+   "horaires": "10h",
    "lieu": "Burghof",
    "commune": "Lörrach",
-   "categorie": "Spectacle",
+   "categorie": null,
    "prix": "11 €",
    "description": null,
+   "pays": "DE",
    "titre_original": "Plötzlich Pinguin",
    "sources": [
     {
      "source": "oazis-lorrach",
      "nom": "Oazis (Lörrach)",
-     "url": "https://oazis.app/evenements/plotzlich-pinguin-lorrach-2026-12-14"
+     "url": "https://oazis.app/sorties/lorrach"
     }
    ],
-   "pays": "DE",
    "theme": "Spectacles & cinéma",
    "gratuit": false,
    "id": "98670e1c16"
@@ -9536,6 +9540,29 @@
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
    "id": "04c88b1e1b"
+  },
+  {
+   "titre": "Voisins brutaux : comment les émotions attisent et apaisent le conflit au Proche-Orient",
+   "date_debut": "2026-12-14",
+   "date_fin": null,
+   "horaires": "19h30",
+   "lieu": "Werkraum Schöpflin",
+   "commune": "Lörrach",
+   "categorie": "Conférence Littérature",
+   "prix": null,
+   "description": null,
+   "pays": "DE",
+   "titre_original": "Brutale Nachbarn. Wie Emotionen den Nahostkonflikt antreiben – und entschärfen können",
+   "sources": [
+    {
+     "source": "oazis-lorrach",
+     "nom": "Oazis (Lörrach)",
+     "url": "https://oazis.app/sorties/lorrach"
+    }
+   ],
+   "theme": "Visites & patrimoine",
+   "gratuit": false,
+   "id": "78cbd8ff62"
   },
   {
    "titre": "« Voisins brutaux » : lecture et rencontre avec José Brunner sur le conflit au Proche-Orient",
@@ -9634,7 +9661,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Concert",
    "prix": "À partir de 20,00 €",
    "description": null,
    "pays": "FR",
@@ -9656,7 +9683,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Concert",
    "prix": "À partir de 24,50 €",
    "description": null,
    "pays": "FR",
@@ -9744,9 +9771,9 @@
    "date_debut": "2026-12-19",
    "date_fin": null,
    "horaires": "15:00 - 16:30",
-   "lieu": "Dreiländermuseum - Musée des Trois Pays, Bibliothek",
+   "lieu": "Dreiländermuseum Lörrach",
    "commune": "Lörrach",
-   "categorie": "Dreiländerausstellung, Kinderprogramm",
+   "categorie": "Kinderprogramm",
    "prix": null,
    "description": null,
    "pays": "DE",
@@ -9768,11 +9795,11 @@
    "id": "43ed85984f"
   },
   {
-   "titre": "Célébration de la mention du sapin et des 25 ans de la Maison du Pain d'Alsace",
+   "titre": "Célébration de la mention du sapin et des 25 ans de la Maison du Pain d’Alsace",
    "date_debut": "2026-12-21",
    "date_fin": null,
    "horaires": "15:21",
-   "lieu": "La Maison du Pain d'Alsace",
+   "lieu": "La Maison du Pain d’Alsace",
    "commune": "Sélestat",
    "categorie": "Festivités de Noël",
    "prix": null,
@@ -9787,10 +9814,10 @@
    "pays": "FR",
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
-   "id": "6b63911f49"
+   "id": "eb800e54a5"
   },
   {
-   "titre": "Visite guidée | Retable d'Issenheim",
+   "titre": "Visite guidée | Retable d’Issenheim",
    "date_debut": "2026-12-21",
    "date_fin": null,
    "horaires": "14:00",
@@ -9809,14 +9836,14 @@
    "pays": "FR",
    "theme": "Visites & patrimoine",
    "gratuit": false,
-   "id": "670cc8cbfa"
+   "id": "92ab68e3c1"
   },
   {
    "titre": "Visite guidée : Des jouets sous le sapin",
    "date_debut": "2026-12-22",
    "date_fin": null,
    "horaires": "08:00",
-   "lieu": "Musée du Jouet",
+   "lieu": "Musée Du Jouet De Colmar",
    "commune": "Colmar",
    "categorie": "Visite guidée",
    "prix": null,
@@ -9856,7 +9883,7 @@
    "id": "3d8562bb49"
   },
   {
-   "titre": "Découverte des légendes et contes d'Alsace en musique avec le Trio Jumble",
+   "titre": "Découverte des légendes et contes d’Alsace en musique avec le Trio Jumble",
    "date_debut": "2026-12-27",
    "date_fin": null,
    "horaires": "18:00",
@@ -9875,10 +9902,10 @@
    "pays": "FR",
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
-   "id": "94f05facb8"
+   "id": "3100ed35e6"
   },
   {
-   "titre": "Visite guidée | Chefs-d'œuvre",
+   "titre": "Visite guidée | Chefs-d’œuvre",
    "date_debut": "2026-12-27",
    "date_fin": null,
    "horaires": "11:00",
@@ -9897,7 +9924,7 @@
    "pays": "FR",
    "theme": "Visites & patrimoine",
    "gratuit": false,
-   "id": "f1bc80ecc8"
+   "id": "a963c7d5e2"
   },
   {
    "titre": "Visite tout-petits | Le voyage de Platypus",
@@ -9922,7 +9949,7 @@
    "id": "0685115b21"
   },
   {
-   "titre": "Visite guidée « L'Histoire à la lampe torche »",
+   "titre": "Visite guidée « L’Histoire à la lampe torche »",
    "date_debut": "2026-12-29",
    "date_fin": null,
    "horaires": "19:00",
@@ -9941,10 +9968,10 @@
    "pays": "FR",
    "theme": "Visites & patrimoine",
    "gratuit": false,
-   "id": "f70817a187"
+   "id": "e1e4a5478e"
   },
   {
-   "titre": "L'arrivée des Rois mages",
+   "titre": "L’arrivée des Rois mages",
    "date_debut": "2027-01-03",
    "date_fin": null,
    "horaires": "10:00",
@@ -9963,7 +9990,7 @@
    "pays": "FR",
    "theme": "Marchés de Noël & fêtes",
    "gratuit": false,
-   "id": "68c893137a"
+   "id": "1b1d73b3bb"
   },
   {
    "titre": "The Jury Experience – L'IA meurtrière",
@@ -9992,11 +10019,11 @@
    "date_debut": "2027-01-13",
    "date_fin": null,
    "horaires": "10:00",
-   "lieu": null,
+   "lieu": "Dreiländermuseum Lörrach",
    "commune": "Lörrach",
-   "categorie": "Dreiländerausstellung, Führung, Sonderausstellung",
+   "categorie": "Führung",
    "prix": null,
-   "description": null,
+   "description": "Führung auf Alemannisch mit Kunsthistorikerin Jeanette Gutmann in der Dreiländerausstellung.",
    "pays": "DE",
    "titre_original": "Mittwoch-Matinee „Am Ofe uf dr Burg – Fündli un Schätzli vo Röttle“",
    "sources": [
@@ -10015,11 +10042,11 @@
    "date_debut": "2027-01-14",
    "date_fin": null,
    "horaires": "17:00",
-   "lieu": null,
+   "lieu": "Dreiländermuseum Lörrach",
    "commune": "Lörrach",
-   "categorie": "Dreiländerausstellung, Führung, Sonderausstellung",
+   "categorie": "Führung",
    "prix": null,
-   "description": null,
+   "description": "Mit Historiker Marlon Zimmermann.",
    "pays": "DE",
    "titre_original": "Öffentliche Führung durch die Sonderausstellung ‚Zuhause – unterwegs‘",
    "sources": [
@@ -10040,7 +10067,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Concert",
    "prix": "À partir de 26,50 €",
    "description": null,
    "pays": "FR",
@@ -10084,7 +10111,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts",
+   "categorie": "Concert",
    "prix": "À partir de 23,50 €",
    "description": null,
    "pays": "FR",
@@ -10104,9 +10131,9 @@
    "date_debut": "2027-01-20",
    "date_fin": null,
    "horaires": "15:00",
-   "lieu": "Dreiländermuseum",
+   "lieu": "Dreiländermuseum Lörrach",
    "commune": "Lörrach",
-   "categorie": "Dreiländerausstellung, Sonstiges/Spezial",
+   "categorie": "Sonstiges/Spezial",
    "prix": null,
    "description": null,
    "pays": "DE",
@@ -10151,7 +10178,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Concert",
    "prix": "À partir de 20,00 €",
    "description": null,
    "pays": "FR",
@@ -10173,7 +10200,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Concert",
    "prix": "À partir de 29,00 €",
    "description": null,
    "pays": "FR",
@@ -10193,9 +10220,9 @@
    "date_debut": "2027-01-30",
    "date_fin": null,
    "horaires": "15:00 - 16:30",
-   "lieu": null,
+   "lieu": "Dreiländermuseum Lörrach",
    "commune": "Lörrach",
-   "categorie": "Dreiländerausstellung, Kinderprogramm, Sonderausstellung",
+   "categorie": "Kinderprogramm",
    "prix": null,
    "description": null,
    "pays": "DE",
@@ -10217,7 +10244,7 @@
    "date_fin": "2027-05-17",
    "horaires": null,
    "lieu": "Fondation Beyeler",
-   "commune": "Bâle",
+   "commune": "Riehen",
    "categorie": null,
    "prix": null,
    "description": null,
@@ -10231,7 +10258,7 @@
    "pays": "CH",
    "theme": "Expos & salons",
    "gratuit": false,
-   "id": "4747d6de01"
+   "id": "9ce93a12a0"
   },
   {
    "titre": "Fondation Beyeler : exposition Frida Kahlo",
@@ -10286,7 +10313,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Concert",
    "prix": "À partir de 20,00 €",
    "description": null,
    "pays": "FR",
@@ -10308,7 +10335,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts",
+   "categorie": "Concert",
    "prix": "À partir de 23,50 €",
    "description": null,
    "pays": "FR",
@@ -10352,7 +10379,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Concert",
    "prix": "À partir de 21,50 €",
    "description": null,
    "pays": "FR",
@@ -10396,7 +10423,7 @@
    "horaires": null,
    "lieu": "Historisches Kaufhaus",
    "commune": "Fribourg-en-Brisgau",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Concert",
    "prix": "À partir de 22,50 €",
    "description": null,
    "pays": "DE",
@@ -10404,7 +10431,7 @@
     {
      "source": "fever-freiburg",
      "nom": "Fever (Fribourg)",
-     "url": "https://feverup.com/m/413627/fr"
+     "url": "https://feverup.com/m/413627"
     }
    ],
    "theme": "Concerts & festivals",
@@ -10418,7 +10445,7 @@
    "horaires": null,
    "lieu": "Historisches Kaufhaus",
    "commune": "Fribourg-en-Brisgau",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Concert",
    "prix": "À partir de 33,00 €",
    "description": null,
    "pays": "DE",
@@ -10426,7 +10453,7 @@
     {
      "source": "fever-freiburg",
      "nom": "Fever (Fribourg)",
-     "url": "https://feverup.com/m/458310/fr"
+     "url": "https://feverup.com/m/458310"
     }
    ],
    "theme": "Concerts & festivals",

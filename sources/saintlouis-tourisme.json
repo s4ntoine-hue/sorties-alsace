@@ -2,84 +2,12 @@
  "source": "saintlouis-tourisme",
  "nom": "Saint-Louis Tourisme",
  "pays": "FR",
- "lu_le": "2026-12-03",
+ "lu_le": "2026-12-04",
  "pages": [
   "https://www.saintlouis-tourisme.fr/sortir/agenda/ (pages 1 à 3 sur environ 65)"
  ],
  "note": "Couvre Saint-Louis Agglomération (Huningue, Hégenheim, Blotzheim, Kembs…). Le site propose aussi un filtre Bâle, Lörrach, Weil am Rhein.",
  "events": [
-  {
-   "titre": "Marché",
-   "date_debut": "2026-12-03",
-   "date_fin": null,
-   "horaires": "08h00",
-   "lieu": null,
-   "commune": "Hégenheim",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-6/",
-   "description": null
-  },
-  {
-   "titre": "Marché de Noël",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-05",
-   "horaires": "11h00",
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-de-noel/",
-   "description": null
-  },
-  {
-   "titre": "Exposition « Aurora Király. Parcours de regards » – Fondation Fernet-Branca",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-05",
-   "horaires": "12h00",
-   "lieu": null,
-   "commune": "Saint-Louis",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-aurora-kiraly-parcours-de-regards-fondation-fernet-branca/",
-   "description": null
-  },
-  {
-   "titre": "Exposition – Les mecs",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-04",
-   "horaires": "13h30",
-   "lieu": null,
-   "commune": "Huningue",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-les-mecs/",
-   "description": null
-  },
-  {
-   "titre": "Marché de Noël",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-05",
-   "horaires": "15h00 (03/12) ; 11h00 (04/12 et 05/12)",
-   "lieu": null,
-   "commune": "Lörrach",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-de-noel-13/",
-   "description": null
-  },
-  {
-   "titre": "Exposition – Noël en Alsace",
-   "date_debut": "2026-12-03",
-   "date_fin": "2026-12-05",
-   "horaires": "16h00 (03/12) ; 09h00 (04/12 et 05/12)",
-   "lieu": null,
-   "commune": "Huningue",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-noel-en-alsace/",
-   "description": null
-  },
   {
    "titre": "Marché",
    "date_debut": "2026-12-04",
@@ -90,6 +18,66 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche/",
+   "description": null
+  },
+  {
+   "titre": "Exposition – Noël en Alsace",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-05",
+   "horaires": "09h00",
+   "lieu": null,
+   "commune": "Huningue",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-noel-en-alsace/",
+   "description": null
+  },
+  {
+   "titre": "Marché de Noël",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-06",
+   "horaires": "11h00",
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-de-noel/",
+   "description": null
+  },
+  {
+   "titre": "Marché de Noël",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-06",
+   "horaires": "11h00",
+   "lieu": null,
+   "commune": "Lörrach",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-de-noel-13/",
+   "description": null
+  },
+  {
+   "titre": "Exposition « Aurora Király. Parcours de regards » – Fondation Fernet-Branca",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-06",
+   "horaires": "12h00",
+   "lieu": null,
+   "commune": "Saint-Louis",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-aurora-kiraly-parcours-de-regards-fondation-fernet-branca/",
+   "description": null
+  },
+  {
+   "titre": "Exposition – Les mecs",
+   "date_debut": "2026-12-04",
+   "date_fin": null,
+   "horaires": "13h30",
+   "lieu": null,
+   "commune": "Huningue",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-les-mecs/",
    "description": null
   },
   {
@@ -105,6 +93,18 @@
    "description": null
   },
   {
+   "titre": "Petit Village de Noël",
+   "date_debut": "2026-12-04",
+   "date_fin": "2026-12-06",
+   "horaires": "15h00 (4 et 5 déc.), 14h00 (6 déc.)",
+   "lieu": null,
+   "commune": "Huningue",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/petit-village-de-noel/",
+   "description": null
+  },
+  {
    "titre": "Marché de Noël",
    "date_debut": "2026-12-04",
    "date_fin": null,
@@ -117,22 +117,10 @@
    "description": null
   },
   {
-   "titre": "Petit Village de Noël",
-   "date_debut": "2026-12-04",
-   "date_fin": "2026-12-05",
-   "horaires": "15h00",
-   "lieu": null,
-   "commune": "Huningue",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/petit-village-de-noel/",
-   "description": null
-  },
-  {
    "titre": "Marché de Saint-Nicolas",
    "date_debut": "2026-12-04",
-   "date_fin": "2026-12-05",
-   "horaires": "17h00 (04/12) ; 14h00 (05/12)",
+   "date_fin": "2026-12-06",
+   "horaires": "17h00 (4 déc.), 14h00 (5 déc.), 11h00 (6 déc.)",
    "lieu": null,
    "commune": "Sierentz",
    "categorie": null,
@@ -198,6 +186,30 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/visite-du-saint-nicolas-maison-du-patrimoine/",
+   "description": null
+  },
+  {
+   "titre": "Visite libre de la Maison du Patrimoine",
+   "date_debut": "2026-12-06",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": null,
+   "commune": "Kembs",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/visite-libre-de-la-maison-du-patrimoine/",
+   "description": null
+  },
+  {
+   "titre": "Exposition « Noël d’autrefois » – Maison du Patrimoine",
+   "date_debut": "2026-12-06",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": null,
+   "commune": "Kembs",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-noel-dautrefois-maison-du-patrimoine/",
    "description": null
   }
  ]
