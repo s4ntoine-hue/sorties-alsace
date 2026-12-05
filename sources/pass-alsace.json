@@ -1,36 +1,12 @@
 {
  "source": "pass-alsace",
  "nom": "Pass'Alsace",
- "lu_le": "2026-12-04",
+ "lu_le": "2026-12-05",
  "pages": [
   "https://www.pass-alsace.com/agenda-des-evenements (pages 1 à 4)"
  ],
  "note": "12 événements Halloween déjà terminés (fin au 01/11/2026) écartés.",
  "events": [
-  {
-   "titre": "DÉMONSTRATION DE FACONNAGE ET DÉGUSTATION COMMENTÉE DE BREDELE",
-   "date_debut": "2026-12-04",
-   "date_fin": null,
-   "horaires": "15:30",
-   "lieu": "La Maison du Pain d’Alsace",
-   "commune": "Sélestat",
-   "categorie": "Festivités de Noël",
-   "prix": null,
-   "url": "https://www.pass-alsace.com/fr/evenement/1300-demonstration-de-faconnage-et-degustation-commentee-de-bredele",
-   "description": null
-  },
-  {
-   "titre": "Initiation aux danses médiévales et Renaissance",
-   "date_debut": "2026-12-04",
-   "date_fin": null,
-   "horaires": "19:15",
-   "lieu": "Château du Haut-Koenigsbourg",
-   "commune": "Orschwiller",
-   "categorie": "Traditions",
-   "prix": null,
-   "url": "https://www.pass-alsace.com/fr/evenement/1324-initiation-aux-danses-medievales-et-renaissance",
-   "description": null
-  },
   {
    "titre": "Les insectes",
    "date_debut": "2026-12-05",
@@ -284,6 +260,18 @@
    "description": null
   },
   {
+   "titre": "Les boules de Noël de Meisenthal : Pôle Nord Express",
+   "date_debut": "2026-11-21",
+   "date_fin": "2026-12-31",
+   "horaires": null,
+   "lieu": "Bibliothèque Humaniste",
+   "commune": "Sélestat",
+   "categorie": "Exposition temporaire, Festivités de Noël",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1302-les-boules-de-noel-de-meisenthal-pole-nord-express",
+   "description": null
+  },
+  {
    "titre": "1521, la plus ancienne mention écrite de l'arbre de Noël",
    "date_debut": "2026-11-21",
    "date_fin": "2026-12-31",
@@ -293,18 +281,6 @@
    "categorie": "Festivités de Noël",
    "prix": null,
    "url": "https://www.pass-alsace.com/fr/evenement/1303-1521-la-plus-ancienne-mention-ecrite-de-l-arbre-de-noel",
-   "description": null
-  },
-  {
-   "titre": "L’Écomusée d’Alsace fête Noël",
-   "date_debut": "2026-12-04",
-   "date_fin": "2027-01-03",
-   "horaires": null,
-   "lieu": "Écomusée d'Alsace",
-   "commune": "Ungersheim",
-   "categorie": "Festivités de Noël",
-   "prix": null,
-   "url": "https://www.pass-alsace.com/fr/evenement/1319-l-ecomusee-d-alsace-fete-noel",
    "description": null
   },
   {
@@ -360,7 +336,7 @@
    "date_debut": "2025-09-19",
    "date_fin": "2027-05-23",
    "horaires": null,
-   "lieu": "Musée zoologique",
+   "lieu": "Musée zoologique Strasbourg",
    "commune": "Strasbourg",
    "categorie": "Autour des animaux, Exposition temporaire",
    "prix": null,
@@ -416,15 +392,15 @@
    "description": null
   },
   {
-   "titre": "Les boules de Noël de Meisenthal : Pôle Nord Express",
-   "date_debut": "2026-11-21",
-   "date_fin": "2026-12-31",
+   "titre": "L’Écomusée d’Alsace fête Noël",
+   "date_debut": "2026-12-04",
+   "date_fin": "2027-01-03",
    "horaires": null,
-   "lieu": "Bibliothèque Humaniste",
-   "commune": "Sélestat",
-   "categorie": "Exposition temporaire, Festivités de Noël",
+   "lieu": "Écomusée d'Alsace",
+   "commune": "Ungersheim",
+   "categorie": "Festivités de Noël",
    "prix": null,
-   "url": "https://www.pass-alsace.com/fr/evenement/1302-les-boules-de-noel-de-meisenthal-pole-nord-express",
+   "url": "https://www.pass-alsace.com/fr/evenement/1319-l-ecomusee-d-alsace-fete-noel",
    "description": null
   },
   {
