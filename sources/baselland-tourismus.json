@@ -2,34 +2,34 @@
  "source": "baselland-tourismus",
  "nom": "Baselland Tourismus",
  "pays": "CH",
- "lu_le": "2026-12-05",
+ "lu_le": "2026-12-06",
  "pages": [
   "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements (page 1 sur 5, 2713 manifestations)"
  ],
  "note": "Format des pages suivantes inconnu : seule la page 1 est lue.",
  "events": [
   {
-   "titre": "Catalyst | Support: Corokia",
-   "date_debut": "2026-12-05",
+   "titre": "Weihnachtsmarkt mit Nikolaus",
+   "date_debut": "2026-12-06",
    "date_fin": null,
    "horaires": null,
-   "lieu": "Sommercasino, Basel",
-   "commune": "Bâle",
-   "categorie": "Musik",
+   "lieu": "Laufen, 4242, Schweiz",
+   "commune": "Laufen",
+   "categorie": null,
    "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/catalyst-support-corokia-eve_wt1_bcdhcbhghb",
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/weihnachtsmarkt-mit-nikolaus-eve_wt1_bddeheabic",
    "description": null
   },
   {
-   "titre": "Night of the Jumps Basel",
-   "date_debut": "2026-12-05",
+   "titre": "Swiss Inspiration Trophy – Internationales Gymnastikturnier",
+   "date_debut": "2026-12-06",
    "date_fin": null,
    "horaires": null,
-   "lieu": "Basel, 4052, Schweiz, Basel",
+   "lieu": "St. Jakobshalle Basel",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/night-of-the-jumps-basel-eve_wt1_bddcjjbeaa",
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/swiss-inspiration-trophy-internationales-gymnastikturnier-eve_uv7_hfcahhdjjahhhjefdbd-bgbg-adejegs",
    "description": null
   },
   {
@@ -42,18 +42,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/adväntsgass-eve_wt1_bddfffcaih",
-   "description": null
-  },
-  {
-   "titre": "Amina Figarova Sextet",
-   "date_debut": "2026-12-05",
-   "date_fin": "2026-12-05",
-   "horaires": null,
-   "lieu": "the bird's eye jazz club, Basel",
-   "commune": "Bâle",
-   "categorie": "Musik",
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/amina-figarova-sextet-eve_wt1_bddcehcdjf",
    "description": null
   },
   {

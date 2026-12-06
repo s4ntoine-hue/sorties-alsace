@@ -1,36 +1,12 @@
 {
  "source": "pass-alsace",
  "nom": "Pass'Alsace",
- "lu_le": "2026-12-05",
+ "lu_le": "2026-12-06",
  "pages": [
   "https://www.pass-alsace.com/agenda-des-evenements (pages 1 à 4)"
  ],
  "note": "12 événements Halloween déjà terminés (fin au 01/11/2026) écartés.",
  "events": [
-  {
-   "titre": "Les insectes",
-   "date_debut": "2026-12-05",
-   "date_fin": null,
-   "horaires": "15:00",
-   "lieu": "Musée d'Histoire naturelle et d'Ethnographie de Colmar",
-   "commune": "Colmar",
-   "categorie": "En famille, Pour les enfants",
-   "prix": null,
-   "url": "https://www.pass-alsace.com/fr/evenement/1308-les-insectes",
-   "description": null
-  },
-  {
-   "titre": "Atelier dissection de pelotes de réjection",
-   "date_debut": "2026-12-05",
-   "date_fin": null,
-   "horaires": "14:00",
-   "lieu": "Musée d'Histoire naturelle et d'Ethnographie de Colmar",
-   "commune": "Colmar",
-   "categorie": "Autour des animaux, Pour les enfants",
-   "prix": null,
-   "url": "https://www.pass-alsace.com/fr/evenement/1305-atelier-dissection-de-pelotes-de-rejection",
-   "description": null
-  },
   {
    "titre": "Saint-Nicolas - Déambulation d'un personnage costumé",
    "date_debut": "2026-12-05",
@@ -96,7 +72,7 @@
    "date_debut": "2026-10-21",
    "date_fin": "2026-12-16",
    "horaires": null,
-   "lieu": "Musée Du Jouet De Colmar",
+   "lieu": "Musée du Jouet",
    "commune": "Colmar",
    "categorie": "Visite guidée",
    "prix": null,
@@ -132,7 +108,7 @@
    "date_debut": "2026-12-22",
    "date_fin": null,
    "horaires": "08:00",
-   "lieu": "Musée Du Jouet De Colmar",
+   "lieu": "Musée du Jouet",
    "commune": "Colmar",
    "categorie": "Visite guidée",
    "prix": null,
@@ -284,6 +260,18 @@
    "description": null
   },
   {
+   "titre": "L’Écomusée d’Alsace fête Noël",
+   "date_debut": "2026-12-04",
+   "date_fin": "2027-01-03",
+   "horaires": null,
+   "lieu": "Écomusée d'Alsace",
+   "commune": "Ungersheim",
+   "categorie": "Festivités de Noël",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1319-l-ecomusee-d-alsace-fete-noel",
+   "description": null
+  },
+  {
    "titre": "L’arrivée des Rois mages",
    "date_debut": "2027-01-03",
    "date_fin": null,
@@ -312,7 +300,7 @@
    "date_debut": "2026-02-01",
    "date_fin": "2027-01-04",
    "horaires": null,
-   "lieu": "Musée Du Jouet De Colmar",
+   "lieu": "Musée du Jouet",
    "commune": "Colmar",
    "categorie": "Exposition temporaire",
    "prix": null,
@@ -336,7 +324,7 @@
    "date_debut": "2025-09-19",
    "date_fin": "2027-05-23",
    "horaires": null,
-   "lieu": "Musée zoologique Strasbourg",
+   "lieu": "Musée zoologique",
    "commune": "Strasbourg",
    "categorie": "Autour des animaux, Exposition temporaire",
    "prix": null,
@@ -389,18 +377,6 @@
    "categorie": "Exposition temporaire",
    "prix": null,
    "url": "https://www.pass-alsace.com/fr/evenement/1253-sauver-l-orgue-de-notre-dame-de-paris",
-   "description": null
-  },
-  {
-   "titre": "L’Écomusée d’Alsace fête Noël",
-   "date_debut": "2026-12-04",
-   "date_fin": "2027-01-03",
-   "horaires": null,
-   "lieu": "Écomusée d'Alsace",
-   "commune": "Ungersheim",
-   "categorie": "Festivités de Noël",
-   "prix": null,
-   "url": "https://www.pass-alsace.com/fr/evenement/1319-l-ecomusee-d-alsace-fete-noel",
    "description": null
   },
   {
