@@ -2,60 +2,12 @@
  "source": "bs-ch",
  "nom": "Canton de Bâle-Ville",
  "pays": "CH",
- "lu_le": "2026-12-06",
+ "lu_le": "2026-12-07",
  "pages": [
   "https://www.bs.ch/veranstaltungen (pages 1 et 2 sur 46)"
  ],
  "note": "Pour les événements « en continu », la date affichée est celle de la lecture.",
  "events": [
-  {
-   "titre": "Palazzo Colombino und Cirque Noël de Bâle",
-   "date_debut": "2026-12-06",
-   "date_fin": null,
-   "horaires": "Ganztags",
-   "lieu": "Rosentalanlage",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.bs.ch/veranstaltungen/palazzo-colombino-und-cirque-noel-de-bale",
-   "description": null
-  },
-  {
-   "titre": "Sonderausstellung «Van Gogh, Hodler und ein Cabriolet»",
-   "date_debut": "2026-12-06",
-   "date_fin": null,
-   "horaires": "Ganztags",
-   "lieu": "Kunstmuseum",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.bs.ch/veranstaltungen/sonderausstellung-van-gogh-hodler-und-ein-cabriolet",
-   "description": null
-  },
-  {
-   "titre": "Basler Weihnacht",
-   "date_debut": "2026-12-06",
-   "date_fin": null,
-   "horaires": "Ganztags",
-   "lieu": "Münsterplatz",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.bs.ch/veranstaltungen/basler-weihnacht",
-   "description": null
-  },
-  {
-   "titre": "Santiglaus in Bettingen",
-   "date_debut": "2026-12-06",
-   "date_fin": null,
-   "horaires": "18:00 - 20:00 Uhr",
-   "lieu": "Gemeindehausplatz Bettingen, Diakonissen-Mutterhaus St. Chrischona",
-   "commune": "Bettingen",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.bs.ch/veranstaltungen/santiglaus-bettingen-0",
-   "description": null
-  },
   {
    "titre": "Basler Stadtmarkt",
    "date_debut": "2026-12-08",
