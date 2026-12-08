@@ -2,7 +2,7 @@
  "source": "myswitzerland-bale",
  "nom": "MySwitzerland (Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-07",
+ "lu_le": "2026-12-08",
  "pages": [
   "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/manifestations-rechercher/-/bale/ (page 1 sur 12, puis ?p=N)"
  ],
@@ -145,7 +145,7 @@
    "date_debut": "2026-11-26",
    "date_fin": "2027-01-03",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Theaterplatz",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -294,7 +294,7 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fauteuil-maerchenbuehne-dschungelbuch/",
-   "description": "Aufführung in Dialekt, geeignet für Kinder ab 4 Jahren."
+   "description": null
   },
   {
    "titre": "Gin Workshop: eigenen Gin entwickeln in der Brennerei",

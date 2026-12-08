@@ -2,7 +2,7 @@
  "source": "fever-freiburg",
  "nom": "Fever (Fribourg)",
  "pays": "DE",
- "lu_le": "2026-12-07",
+ "lu_le": "2026-12-08",
  "pages": [
   "https://feverup.com/fr/freiburg-im-breisgau"
  ],
@@ -55,7 +55,7 @@
    "lieu": null,
    "commune": "Colmar",
    "categorie": "Concerts Candlelight",
-   "prix": "À partir de 24,50 €",
+   "prix": "À partir de 25,00 €",
    "url": "https://feverup.com/m/198763",
    "description": null,
    "pays": "FR"
@@ -126,26 +126,13 @@
    "pays": "FR"
   },
   {
-   "titre": "Candlelight : Les Quatre Saisons de Vivaldi",
-   "date_debut": "2027-03-06",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Colmar",
-   "categorie": "Concerts Candlelight",
-   "prix": "À partir de 21,50 €",
-   "url": "https://feverup.com/m/837684",
-   "description": null,
-   "pays": "FR"
-  },
-  {
    "titre": "The Jazz Room : un hommage à Frank Sinatra et à Louis Armstrong",
    "date_debut": "2027-02-20",
    "date_fin": null,
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Événements musicaux",
+   "categorie": "Événements musicaux Concerts",
    "prix": "À partir de 23,50 €",
    "url": "https://feverup.com/m/723382",
    "description": null,
@@ -158,9 +145,22 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Événements musicaux",
+   "categorie": "Événements musicaux Concerts",
    "prix": "À partir de 23,50 €",
    "url": "https://feverup.com/m/573215",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Candlelight : Les Quatre Saisons de Vivaldi",
+   "date_debut": "2027-03-06",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Colmar",
+   "categorie": "Événements musicaux Concerts",
+   "prix": "À partir de 21,50 €",
+   "url": "https://feverup.com/m/837684",
    "description": null,
    "pays": "FR"
   },
@@ -171,7 +171,7 @@
    "horaires": null,
    "lieu": null,
    "commune": "Colmar",
-   "categorie": "Concerts Candlelight",
+   "categorie": "Événements musicaux Concerts",
    "prix": "À partir de 21,50 €",
    "url": "https://feverup.com/m/837685",
    "description": null,

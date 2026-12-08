@@ -2,12 +2,24 @@
  "source": "bs-ch",
  "nom": "Canton de Bâle-Ville",
  "pays": "CH",
- "lu_le": "2026-12-07",
+ "lu_le": "2026-12-08",
  "pages": [
   "https://www.bs.ch/veranstaltungen (pages 1 et 2 sur 46)"
  ],
  "note": "Pour les événements « en continu », la date affichée est celle de la lecture.",
  "events": [
+  {
+   "titre": "Sonderausstellung «Van Gogh, Hodler und ein Cabriolet»",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": "Ganztags",
+   "lieu": "Kunstmuseum",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.bs.ch/veranstaltungen/sonderausstellung-van-gogh-hodler-und-ein-cabriolet",
+   "description": null
+  },
   {
    "titre": "Basler Stadtmarkt",
    "date_debut": "2026-12-08",

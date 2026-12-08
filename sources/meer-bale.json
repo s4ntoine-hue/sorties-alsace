@@ -2,7 +2,7 @@
  "source": "meer-bale",
  "nom": "Meer (expositions à Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-07",
+ "lu_le": "2026-12-08",
  "pages": [
   "https://www.meer.com/fr/calendar?country_id=50&locality_id=365660"
  ],
@@ -42,6 +42,18 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.meer.com/en/114261-headroom",
+   "description": null
+  },
+  {
+   "titre": "Der erfinder der tricolore (The inventor of the tricolore)",
+   "date_debut": "2026-10-31",
+   "date_fin": "2026-12-19",
+   "horaires": null,
+   "lieu": "Contemporary Fine Arts",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.meer.com/en/114085-der-erfinder-der-tricolore-the-inventor-of-the-tricolore",
    "description": null
   },
   {
@@ -90,18 +102,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.meer.com/en/115080-sol-roto",
-   "description": null
-  },
-  {
-   "titre": "Der erfinder der tricolore (The inventor of the tricolore)",
-   "date_debut": "2026-10-31",
-   "date_fin": "2026-12-19",
-   "horaires": null,
-   "lieu": "Contemporary Fine Arts",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.meer.com/en/114085-der-erfinder-der-tricolore-the-inventor-of-the-tricolore",
    "description": null
   },
   {

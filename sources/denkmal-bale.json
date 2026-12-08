@@ -2,11 +2,37 @@
  "source": "denkmal-bale",
  "nom": "Denkmal (concerts et soirées à Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-07",
+ "lu_le": "2026-12-08",
  "pages": [
   "https://denkmal.org/fr/basel/<AAAA-MM-JJ> (une page par jour : lire aujourd'hui + 6 jours)"
  ],
  "events": [
+  {
+   "titre": "Jazz for Peace",
+   "date_debut": "2026-12-14",
+   "date_fin": null,
+   "horaires": "19 h à 21 h",
+   "lieu": "Markthalle",
+   "commune": "Bâle",
+   "categorie": "jazz",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-14/29831bd5-adda-41c4-b856-870b3e635d04",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Kammerorchester Basel: Mozartkugeln",
+   "date_debut": "2026-12-14",
+   "date_fin": null,
+   "horaires": "20h",
+   "lieu": "Stadtcasino",
+   "commune": "Bâle",
+   "categorie": "klassik",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-14/1004c142-1d88-4b45-9009-30185005de70",
+   "description": null,
+   "pays": "CH"
+  },
   {
    "titre": "Wienachts-Stubede",
    "date_debut": "2026-12-13",
@@ -836,19 +862,6 @@
    "categorie": "klassik",
    "prix": null,
    "url": "https://denkmal.org/fr/basel/2026-12-08/acd2b5c0-6fbc-41ad-be4f-8cee2f3fe50a",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "The David Regan Orchestra",
-   "date_debut": "2026-12-07",
-   "date_fin": null,
-   "horaires": "20h",
-   "lieu": "Jazzclub Q4",
-   "commune": "Bâle",
-   "categorie": "jazz",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-07/ac142070-1dad-49f0-a488-f8fcd2ff0ee1",
    "description": null,
    "pays": "CH"
   }

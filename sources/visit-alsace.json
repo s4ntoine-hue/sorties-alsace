@@ -1,7 +1,7 @@
 {
  "source": "visit-alsace",
  "nom": "Visit Alsace",
- "lu_le": "2026-12-07",
+ "lu_le": "2026-12-08",
  "pages": [
   "https://www.visit.alsace/agenda-sorties-evenements/",
   "…/page/2/",
@@ -9,8 +9,164 @@
  ],
  "events": [
   {
+   "titre": "Strasbourg, capitale de Noël",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Marché ponctuel (à thème, estival, Noël …)",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/223012607-strasbourg-capitale-de-noel/",
+   "description": null
+  },
+  {
+   "titre": "La littérature jeunesse soviétique, entre distraction et propagande",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Animation littéraire",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/205093294-la-litterature-jeunesse-sovietique-entre-distraction-et-propagande/",
+   "description": null
+  },
+  {
+   "titre": "Les crèches des églises de Haguenau",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Haguenau",
+   "categorie": "Animations de Noël",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/216008321-les-creches-des-eglises-de-haguenau/",
+   "description": null
+  },
+  {
+   "titre": "MIDI VIVANT",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Théâtre",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/205093316-midi-vivant/",
+   "description": null
+  },
+  {
+   "titre": "Fierté",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Animation littéraire",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/205093315-fierte/",
+   "description": null
+  },
+  {
+   "titre": "Faire faire",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Animation littéraire",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/205093607-faire-faire/",
+   "description": null
+  },
+  {
+   "titre": "Boite aux lettres du Père Noël",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Soultz-sous-Forêts",
+   "categorie": "Animation littéraire",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/219008284-boite-aux-lettres-du-pere-noel/",
+   "description": null
+  },
+  {
+   "titre": "Le sentier des crèches",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Munchhausen",
+   "categorie": "Sortie pédestre",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/267001842-le-sentier-des-creches/",
+   "description": null
+  },
+  {
+   "titre": "Le lac souterrain, de la Cathédrale aux Bains - Découvrez le lac souterrain en images !",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Culture",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/205093052-le-lac-souterrain-de-la-cathedrale-aux-bains-decouvrez-le-lac-souterrain-en-images/",
+   "description": null
+  },
+  {
+   "titre": "Entre les lignes : la lettre",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Animation littéraire",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/205093298-entre-les-lignes-la-lettre/",
+   "description": null
+  },
+  {
+   "titre": "La Ferme des animaux",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Théâtre",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/205093025-la-ferme-des-animaux/",
+   "description": null
+  },
+  {
+   "titre": "Parenthèse Vigneronne : Kaefferkopf - histoires à boire",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Ammerschwihr",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/230112690-parenthese-vigneronne-kaefferkopf-histoires-a-boire/",
+   "description": null
+  },
+  {
+   "titre": "Chemin des crèches",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bergheim",
+   "categorie": "Conte/histoire",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/229001199-chemin-des-creches/",
+   "description": null
+  },
+  {
    "titre": "Parenthèse Vigneronne : Initiation à la dégustation",
-   "date_debut": "2026-12-07",
+   "date_debut": "2026-12-08",
    "date_fin": null,
    "horaires": null,
    "lieu": null,
@@ -22,7 +178,7 @@
   },
   {
    "titre": "Osez le vin au féminin au Domaine GUETH",
-   "date_debut": "2026-12-07",
+   "date_debut": "2026-12-08",
    "date_fin": null,
    "horaires": null,
    "lieu": null,
@@ -34,7 +190,7 @@
   },
   {
    "titre": "Conférence les Constellations Familiales",
-   "date_debut": "2026-12-07",
+   "date_debut": "2026-12-08",
    "date_fin": null,
    "horaires": null,
    "lieu": null,
@@ -45,32 +201,8 @@
    "description": null
   },
   {
-   "titre": "Titanic. Un voyage immersif",
-   "date_debut": "2026-12-07",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Strasbourg",
-   "categorie": "Exposition",
-   "prix": null,
-   "url": "https://www.visit.alsace/sit/223014094-titanic-un-voyage-immersif/",
-   "description": null
-  },
-  {
-   "titre": "Visites du lundi",
-   "date_debut": "2026-12-07",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Strasbourg",
-   "categorie": "Culture",
-   "prix": null,
-   "url": "https://www.visit.alsace/sit/205092251-visites-du-lundi/",
-   "description": null
-  },
-  {
    "titre": "Chemin des anges",
-   "date_debut": "2026-12-07",
+   "date_debut": "2026-12-08",
    "date_fin": null,
    "horaires": null,
    "lieu": null,
@@ -78,6 +210,18 @@
    "categorie": "Sortie pédestre",
    "prix": null,
    "url": "https://www.visit.alsace/sit/241009674-chemin-des-anges/",
+   "description": null
+  },
+  {
+   "titre": "EXPOSITION - \"Un calligraphe chinois en Alsace\", Liu Yi",
+   "date_debut": "2026-12-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Strasbourg",
+   "categorie": "Culture",
+   "prix": null,
+   "url": "https://www.visit.alsace/sit/205092786-exposition-un-calligraphe-chinois-en-alsace-liu-yi/",
    "description": null
   }
  ]
