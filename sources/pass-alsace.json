@@ -1,7 +1,7 @@
 {
  "source": "pass-alsace",
  "nom": "Pass'Alsace",
- "lu_le": "2026-12-08",
+ "lu_le": "2026-12-09",
  "pages": [
   "https://www.pass-alsace.com/agenda-des-evenements (pages 1 à 4)"
  ],
@@ -276,7 +276,7 @@
    "date_debut": "2025-09-19",
    "date_fin": "2027-05-23",
    "horaires": null,
-   "lieu": "Musée zoologique Strasbourg",
+   "lieu": "Musée zoologique",
    "commune": "Strasbourg",
    "categorie": "Autour des animaux, Exposition temporaire",
    "prix": null,

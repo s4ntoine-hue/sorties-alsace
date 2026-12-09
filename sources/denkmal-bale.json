@@ -2,11 +2,37 @@
  "source": "denkmal-bale",
  "nom": "Denkmal (concerts et soirées à Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-08",
+ "lu_le": "2026-12-09",
  "pages": [
   "https://denkmal.org/fr/basel/<AAAA-MM-JJ> (une page par jour : lire aujourd'hui + 6 jours)"
  ],
  "events": [
+  {
+   "titre": "Sun Ark",
+   "date_debut": "2026-12-15",
+   "date_fin": null,
+   "horaires": "de 21 h à 23 h",
+   "lieu": "Bird's Eye",
+   "commune": "Bâle",
+   "categorie": "jazz",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-15/2d20c4d6-4908-4fc7-8b6d-9acfa1327a5d",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Kammerorchester Basel: Mozartkugeln – Extrakonzert",
+   "date_debut": "2026-12-15",
+   "date_fin": null,
+   "horaires": "20 h",
+   "lieu": "Stadtcasino",
+   "commune": "Bâle",
+   "categorie": "klassik",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-15/a6539907-476a-437b-a996-65941ebe4a3f",
+   "description": null,
+   "pays": "CH"
+  },
   {
    "titre": "Jazz for Peace",
    "date_debut": "2026-12-14",
@@ -836,32 +862,6 @@
    "categorie": "progressive metal",
    "prix": null,
    "url": "https://denkmal.org/fr/basel/2026-12-09/595dd025-547f-4bfc-9e64-6aff299d8f08",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Dimikio: Home for Christmas",
-   "date_debut": "2026-12-08",
-   "date_fin": null,
-   "horaires": "12 - 13h",
-   "lieu": "kHaus",
-   "commune": "Bâle",
-   "categorie": "vocal",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-08/550f8b35-1151-46d7-b765-aa34965debce",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Kammermusik Basel: Magdalena Kožená & Malcolm Martineau",
-   "date_debut": "2026-12-08",
-   "date_fin": null,
-   "horaires": "20h",
-   "lieu": "Stadtcasino",
-   "commune": "Bâle",
-   "categorie": "klassik",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-08/acd2b5c0-6fbc-41ad-be4f-8cee2f3fe50a",
    "description": null,
    "pays": "CH"
   }

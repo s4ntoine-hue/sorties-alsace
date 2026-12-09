@@ -2,7 +2,7 @@
  "source": "swissactivities-bale",
  "nom": "Swiss Activities (Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-08",
+ "lu_le": "2026-12-09",
  "pages": [
   "https://www.swissactivities.com/fr-fr/ville-de-b-le/evenements/ (20 premiers sur 939, bouton « Afficher plus » non lisible)"
  ],
@@ -10,7 +10,7 @@
  "events": [
   {
    "titre": "Vitrinenausstellung - Universitätsbibliothek",
-   "date_debut": "2026-12-08",
+   "date_debut": "2026-12-09",
    "date_fin": "2027-03-16",
    "horaires": "08:00–20:00",
    "lieu": "Universitätsbibliothek (UB)",
@@ -22,7 +22,7 @@
   },
   {
    "titre": "City Walk Basel by blindekuh Basel",
-   "date_debut": "2026-12-08",
+   "date_debut": "2026-12-09",
    "date_fin": null,
    "horaires": "09:00–18:00",
    "lieu": "Restaurant Blindekuh",
@@ -34,7 +34,7 @@
   },
   {
    "titre": "Erzgebirgischer Weihnachtsmarkt",
-   "date_debut": "2026-12-08",
+   "date_debut": "2026-12-09",
    "date_fin": null,
    "horaires": "09:00–18:00",
    "lieu": "Bachlettenstrasse 16",
@@ -45,56 +45,8 @@
    "description": null
   },
   {
-   "titre": "Winter Bazaar",
-   "date_debut": "2026-12-08",
-   "date_fin": null,
-   "horaires": "10:00–17:00",
-   "lieu": "Der Tank",
-   "commune": "Münchenstein",
-   "categorie": null,
-   "prix": "Entrée gratuite",
-   "url": "https://www.swissactivities.com/fr-ch/events/munchenstein/winter-bazaar/",
-   "description": null
-  },
-  {
-   "titre": "Fragile Masterpieces",
-   "date_debut": "2026-12-08",
-   "date_fin": null,
-   "horaires": "10:00–17:00",
-   "lieu": "Pharmaziemuseum Basel",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/fragile-masterpieces/",
-   "description": null
-  },
-  {
-   "titre": "Werner von Mutzenbecher. Neue Bilder",
-   "date_debut": "2026-12-08",
-   "date_fin": null,
-   "horaires": "10:00–19:00",
-   "lieu": "FOR ART",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/werner-von-mutzenbecher-neue-bilder/",
-   "description": null
-  },
-  {
-   "titre": "Sonderausstellung: Wildlife Photographer of the Year",
-   "date_debut": "2026-12-08",
-   "date_fin": null,
-   "horaires": "10:00–17:00",
-   "lieu": "Naturhistorisches Museum Basel",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/sonderausstellung-wildlife-photographer-of-the-year/",
-   "description": null
-  },
-  {
    "titre": "Vitrinenausstellung - Historisches Museum",
-   "date_debut": "2026-12-08",
+   "date_debut": "2026-12-09",
    "date_fin": "2027-04-19",
    "horaires": "10:00–17:00",
    "lieu": "Historisches Museum Basel: Barfüsserkirche",
@@ -105,8 +57,20 @@
    "description": null
   },
   {
+   "titre": "Werner von Mutzenbecher. Neue Bilder",
+   "date_debut": "2026-12-09",
+   "date_fin": null,
+   "horaires": "10:00–19:00",
+   "lieu": "FOR ART - eine temporäre Kunstintervention von Littmann Kulturprojekte",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/werner-von-mutzenbecher-neue-bilder/",
+   "description": null
+  },
+  {
    "titre": "À LA MAISON - EN VOYAGE - LA VIE À BORD",
-   "date_debut": "2026-12-08",
+   "date_debut": "2026-12-09",
    "date_fin": "2027-02-22",
    "horaires": "10:00–17:00",
    "lieu": "Hafenmuseum",
@@ -117,20 +81,44 @@
    "description": null
   },
   {
-   "titre": "Zauberhof Kunsthalle - Elfendorf",
-   "date_debut": "2026-12-08",
-   "date_fin": "2026-12-23",
-   "horaires": "11:00–20:00",
-   "lieu": "Innenhof Kunsthalle Basel",
+   "titre": "Fragile Masterpieces",
+   "date_debut": "2026-12-09",
+   "date_fin": null,
+   "horaires": "10:00–17:00",
+   "lieu": "Pharmaziemuseum Basel",
    "commune": "Bâle",
    "categorie": null,
-   "prix": "Entrée gratuite",
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/zauberhof-kunsthalle-elfendorf/",
+   "prix": null,
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/fragile-masterpieces/",
+   "description": null
+  },
+  {
+   "titre": "Sonderausstellung: Wildlife Photographer of the Year",
+   "date_debut": "2026-12-09",
+   "date_fin": null,
+   "horaires": "10:00–17:00",
+   "lieu": "Naturhistorisches Museum Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/sonderausstellung-wildlife-photographer-of-the-year/",
+   "description": null
+  },
+  {
+   "titre": "BelleVue «fern und doch so nah»",
+   "date_debut": "2026-12-09",
+   "date_fin": "2027-01-31",
+   "horaires": "11:00–18:00",
+   "lieu": "BelleVue - Ort für Fotografie",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/bellevue-fern-und-doch-so-nah/",
    "description": null
   },
   {
    "titre": "Marché de Noël de Bâle",
-   "date_debut": "2026-12-08",
+   "date_debut": "2026-12-09",
    "date_fin": "2026-12-23",
    "horaires": "11:00–20:30",
    "lieu": "Barfüsserplatz",
@@ -142,7 +130,7 @@
   },
   {
    "titre": "Exposition «Barbara Yelin»",
-   "date_debut": "2026-12-08",
+   "date_debut": "2026-12-09",
    "date_fin": "2027-03-07",
    "horaires": "11:00–17:00",
    "lieu": "Cartoonmuseum Basel",
@@ -153,20 +141,32 @@
    "description": null
   },
   {
-   "titre": "Frank Stella et les synagogues en bois détruites",
-   "date_debut": "2026-12-08",
-   "date_fin": "2027-01-31",
-   "horaires": "11:00–17:00",
-   "lieu": "Jüdisches Museum der Schweiz",
+   "titre": "Basler Wienachtsdorf am Theaterplatz",
+   "date_debut": "2026-12-09",
+   "date_fin": "2027-01-03",
+   "horaires": "11:00–22:00",
+   "lieu": "Theater Basel",
    "commune": "Bâle",
    "categorie": null,
-   "prix": null,
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/frank-stella-und-die-zerstorten-holzsynagogen/",
+   "prix": "Entrée gratuite",
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/basler-wienachtsdorf-am-theaterplatz/",
+   "description": null
+  },
+  {
+   "titre": "Zauberhof Kunsthalle - Elfendorf",
+   "date_debut": "2026-12-09",
+   "date_fin": "2026-12-23",
+   "horaires": "11:00–20:00",
+   "lieu": "Innenhof Kunsthalle Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": "Entrée gratuite",
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/zauberhof-kunsthalle-elfendorf/",
    "description": null
   },
   {
    "titre": "Le ferry de Noël",
-   "date_debut": "2026-12-08",
+   "date_debut": "2026-12-09",
    "date_fin": "2026-12-23",
    "horaires": "11:00–17:00",
    "lieu": "Klingental Fähre",
@@ -177,15 +177,39 @@
    "description": null
   },
   {
-   "titre": "Basler Wienachtsdorf am Theaterplatz",
-   "date_debut": "2026-12-08",
-   "date_fin": "2027-01-03",
-   "horaires": "11:00–22:00",
-   "lieu": "Theater Basel",
+   "titre": "Frank Stella et les synagogues en bois détruites",
+   "date_debut": "2026-12-09",
+   "date_fin": "2027-01-31",
+   "horaires": "11:00–17:00",
+   "lieu": "Jüdisches Museum der Schweiz",
+   "commune": "Bâle",
+   "categorie": "Exposition temporaire",
+   "prix": null,
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/frank-stella-und-die-zerstorten-holzsynagogen/",
+   "description": null
+  },
+  {
+   "titre": "Vitrinenausstellung - Basler Papiermühle",
+   "date_debut": "2026-12-09",
+   "date_fin": "2026-12-18",
+   "horaires": "11:00–17:00",
+   "lieu": "Basler Papiermühle",
    "commune": "Bâle",
    "categorie": null,
-   "prix": "Entrée gratuite",
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/basler-wienachtsdorf-am-theaterplatz/",
+   "prix": null,
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/vitrinenausstellung-basler-papiermuhle/",
+   "description": null
+  },
+  {
+   "titre": "Regionale 27",
+   "date_debut": "2026-12-09",
+   "date_fin": "2027-01-31",
+   "horaires": "12:00–18:00",
+   "lieu": "HEK - Haus der elektronischen Künste",
+   "commune": "Münchenstein",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.swissactivities.com/fr-ch/events/munchenstein/regionale-27/",
    "description": null
   },
   {
@@ -198,18 +222,6 @@
    "categorie": null,
    "prix": "Entrée gratuite",
    "url": "https://www.swissactivities.com/fr-ch/events/basel/architecture-of-memory-recollecting-spaces/",
-   "description": null
-  },
-  {
-   "titre": "BelleVue «fern und doch so nah»",
-   "date_debut": "2026-12-07",
-   "date_fin": "2027-01-31",
-   "horaires": "11:00–18:00",
-   "lieu": "BelleVue - Ort für Fotografie",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/bellevue-fern-und-doch-so-nah/",
    "description": null
   },
   {
@@ -270,18 +282,6 @@
    "categorie": null,
    "prix": "Entrée gratuite",
    "url": "https://www.swissactivities.com/fr-ch/events/basel/fotografie-ausstellung-fern-und-doch-so-nah/",
-   "description": null
-  },
-  {
-   "titre": "Vitrinenausstellung - Basler Papiermühle",
-   "date_debut": "2026-12-01",
-   "date_fin": "2026-12-18",
-   "horaires": "11:00–17:00",
-   "lieu": "Basler Papiermühle",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/vitrinenausstellung-basler-papiermuhle/",
    "description": null
   },
   {
