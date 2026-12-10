@@ -2,12 +2,25 @@
  "source": "songkick-lorrach",
  "nom": "Songkick (Marktplatz Lörrach)",
  "pays": "DE",
- "lu_le": "2026-12-09",
+ "lu_le": "2026-12-10",
  "pages": [
   "https://www.songkick.com/fr/venues/886706-marktplatz-lorrach"
  ],
  "note": "Concerts en plein air du Marktplatz uniquement.",
  "events": [
+  {
+   "titre": "The Corrs",
+   "date_debut": "2027-06-30",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": "Marktplatz Lörrach",
+   "commune": "Lörrach",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.songkick.com/fr/concerts/43561287-corrs-at-marktplatz-lorrach",
+   "description": null,
+   "pays": "DE"
+  },
   {
    "titre": "Clueso",
    "date_debut": "2027-07-02",

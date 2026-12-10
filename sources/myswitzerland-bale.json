@@ -2,7 +2,7 @@
  "source": "myswitzerland-bale",
  "nom": "MySwitzerland (Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-09",
+ "lu_le": "2026-12-10",
  "pages": [
   "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/manifestations-rechercher/-/bale/ (page 1 sur 12, puis ?p=N)"
  ],
@@ -90,7 +90,7 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bmt-dr-zauberer-vo-oz/",
-   "description": "Nach dem Kinderbuch von L. Frank Baum auf Baseldeutsch."
+   "description": null
   },
   {
    "titre": "Altstadt Basel – historische Stadtführung zu den Sehenswürdigkeiten der Altstadt",
@@ -201,18 +201,6 @@
    "description": null
   },
   {
-   "titre": "Zauberhof Haus zum Kirschgarten - Le jardin des contes",
-   "date_debut": "2026-11-28",
-   "date_fin": "2026-12-23",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/zauberhof-haus-zum-kirschgarten-le-jardin-des-contes/",
-   "description": null
-  },
-  {
    "titre": "Kriminelles Basel – Stadtrundgang zu historischen Verbrechen",
    "date_debut": "2026-11-12",
    "date_fin": "2026-12-31",
@@ -237,11 +225,23 @@
    "description": null
   },
   {
+   "titre": "Zauberhof Haus zum Kirschgarten - Le jardin des contes",
+   "date_debut": "2026-11-28",
+   "date_fin": "2026-12-23",
+   "horaires": null,
+   "lieu": "Haus zum Kirschgarten",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/zauberhof-haus-zum-kirschgarten-le-jardin-des-contes/",
+   "description": "Au « Zauberhof Haus zum Kirschgarten », les histoires prennent vie."
+  },
+  {
    "titre": "Les témoins oculistes. Der Sehsinn in der Kunst",
    "date_debut": "2026-12-02",
    "date_fin": "2027-05-05",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Musée Tinguely",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -277,19 +277,19 @@
    "date_debut": "2026-11-18",
    "date_fin": "2027-01-02",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Fauteuil",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fauteuil-komoedie-heimspiel/",
-   "description": "Die neue Fauteuil-Dialektkomödie aus der Feder des Schweizer Erfolgsautors Charles Lewinsky."
+   "description": null
   },
   {
    "titre": "Fauteuil-Märchenbühne - Dschungelbuch",
    "date_debut": "2026-11-28",
    "date_fin": "2027-02-28",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Fauteuil",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -301,7 +301,7 @@
    "date_debut": "2026-10-08",
    "date_fin": "2026-12-17",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Brennerei Aktienmühle",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -313,12 +313,12 @@
    "date_debut": "2026-11-26",
    "date_fin": "2027-01-17",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Brennerei Aktienmühle",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fondue-abende-in-der-brennerei/",
-   "description": "Fondue und Raclette à discrétion im Brennraum der Brennerei Aktienmühle, neben dem Pot Still."
+   "description": null
   },
   {
    "titre": "Marcel Schaffner. Ein Querschnitt. Arbeiten von 1950 - 2009",
