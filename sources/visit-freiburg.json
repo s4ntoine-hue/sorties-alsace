@@ -2,16 +2,29 @@
  "source": "visit-freiburg",
  "nom": "Visit Freiburg",
  "pays": "DE",
- "lu_le": "2026-12-10",
+ "lu_le": "2026-12-11",
  "pages": [
   "https://visit.freiburg.de/fr/evenements/top-10-des-evenements"
  ],
  "note": "Le calendrier complet est masqué derrière l'accord cookies : seuls les grands événements sont lus.",
  "events": [
   {
-   "titre": "Marché de Noël de Freiburg",
-   "date_debut": "2026-12-10",
+   "titre": "caravan live",
+   "date_debut": "2027-09-30",
    "date_fin": null,
+   "horaires": "10:00",
+   "lieu": "Foire commerciale de Freiburg",
+   "commune": "Fribourg-en-Brisgau",
+   "categorie": null,
+   "prix": null,
+   "url": "https://visit.freiburg.de/fr/caravan-live",
+   "description": null,
+   "pays": "DE"
+  },
+  {
+   "titre": "Marché de Noël de Freiburg",
+   "date_debut": "2026-12-11",
+   "date_fin": "2026-12-24",
    "horaires": "10:00",
    "lieu": "Vieille ville de Freiburg",
    "commune": "Fribourg-en-Brisgau",
@@ -44,19 +57,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://visit.freiburg.de/fr/sol-gabetta-bertrand-chamayou-1",
-   "description": null,
-   "pays": "DE"
-  },
-  {
-   "titre": "Orchestre philharmonique royal",
-   "date_debut": "2027-02-03",
-   "date_fin": null,
-   "horaires": "20:00",
-   "lieu": "Konzerthaus Freiburg (Salle de concerts)",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": null,
-   "prix": null,
-   "url": "https://visit.freiburg.de/fr/royal-philharmonic-orchestra-3",
    "description": null,
    "pays": "DE"
   },
@@ -100,6 +100,19 @@
    "pays": "DE"
   },
   {
+   "titre": "Orchestre philharmonique royal",
+   "date_debut": "2027-02-03",
+   "date_fin": null,
+   "horaires": "20:00",
+   "lieu": "Konzerthaus Freiburg (Salle de concerts)",
+   "commune": "Fribourg-en-Brisgau",
+   "categorie": null,
+   "prix": null,
+   "url": "https://visit.freiburg.de/fr/royal-philharmonic-orchestra-3",
+   "description": null,
+   "pays": "DE"
+  },
+  {
    "titre": "Freiburger Barockorchester : Cœur & Couronne",
    "date_debut": "2027-02-14",
    "date_fin": null,
@@ -122,19 +135,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://visit.freiburg.de/fr/berliner-barock-solisten-1",
-   "description": null,
-   "pays": "DE"
-  },
-  {
-   "titre": "caravan live",
-   "date_debut": "2027-09-30",
-   "date_fin": null,
-   "horaires": "10:00",
-   "lieu": "Foire commerciale de Freiburg",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": null,
-   "prix": null,
-   "url": "https://visit.freiburg.de/fr/caravan-live",
    "description": null,
    "pays": "DE"
   },

@@ -2,7 +2,7 @@
  "source": "bs-ch-grands",
  "nom": "Bâle – grands événements",
  "pays": "CH",
- "lu_le": "2026-12-10",
+ "lu_le": "2026-12-11",
  "pages": [
   "https://www.bs.ch/fr/schwerpunkte/portrait/evenements-bale"
  ],
@@ -24,7 +24,7 @@
    "date_debut": "2026-11-20",
    "date_fin": "2027-01-10",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Rosentalanlage",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -41,30 +41,18 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/fr/evenements/vogel-gryff",
-   "description": "Les trois sociétés d’honneur du Petit-Bâle célèbrent le «Vogel Gryff» avec un cortège et des danses traditionnelles."
+   "description": null
   },
   {
    "titre": "Exposition « Van Gogh, Hodler et un cabriolet »",
    "date_debut": "2026-09-19",
    "date_fin": "2027-02-07",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Kunstmuseum Basel",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/fr/evenements/exposition-van-gogh-hodler-et-un-cabriolet",
-   "description": null
-  },
-  {
-   "titre": "Exposition temporaire Frida Kahlo",
-   "date_debut": "2027-01-31",
-   "date_fin": "2027-05-17",
-   "horaires": null,
-   "lieu": "Fondation Beyeler",
-   "commune": "Riehen",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.bs.ch/fr/evenements/exposition-temporaire-frida-kahlo",
    "description": null
   },
   {
@@ -77,6 +65,18 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/fr/evenements/fondation-beyeler-exposition-frida-kahlo",
+   "description": null
+  },
+  {
+   "titre": "Exposition temporaire Frida Kahlo",
+   "date_debut": "2027-01-31",
+   "date_fin": "2027-05-17",
+   "horaires": null,
+   "lieu": "Fondation Beyeler",
+   "commune": "Riehen",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.bs.ch/fr/evenements/exposition-temporaire-frida-kahlo",
    "description": null
   }
  ]

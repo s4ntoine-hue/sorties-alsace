@@ -2,39 +2,39 @@
  "source": "baselland-tourismus",
  "nom": "Baselland Tourismus",
  "pays": "CH",
- "lu_le": "2026-12-10",
+ "lu_le": "2026-12-11",
  "pages": [
   "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements (page 1 sur 5, 2713 manifestations)"
  ],
  "note": "Format des pages suivantes inconnu : seule la page 1 est lue.",
  "events": [
   {
+   "titre": "Broken Dialog",
+   "date_debut": "2026-12-11",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": "Theater BAU3",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/broken-dialog-eve_wt1_bdddffeicd",
+   "description": null
+  },
+  {
    "titre": "Weihnachtsprogramm 2026",
-   "date_debut": "2026-12-10",
+   "date_debut": "2026-12-11",
    "date_fin": null,
    "horaires": null,
    "lieu": "Freizeithaus Allschwil",
    "commune": "Allschwil",
    "categorie": null,
    "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/weihnachtsprogramm-2026-eve_wt1_bdddbedfeg",
-   "description": null
-  },
-  {
-   "titre": "Wengers «Floating Island»",
-   "date_debut": "2026-12-10",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": "the bird's eye jazz club",
-   "commune": "Bâle",
-   "categorie": "Musik",
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/wengers-floating-island--eve_wt1_bddcehcdjh",
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/weihnachtsprogramm-2026-eve_wt1_bdddbedffa",
    "description": null
   },
   {
    "titre": "Basler Stadtmarkt",
-   "date_debut": "2026-12-10",
+   "date_debut": "2026-12-11",
    "date_fin": null,
    "horaires": null,
    "lieu": "Marktplatz",
@@ -45,8 +45,20 @@
    "description": null
   },
   {
+   "titre": "Der Allschwiler Kunst-Verein lädt ein: Ausstellung von Ruedi Marti",
+   "date_debut": "2026-12-11",
+   "date_fin": "2027-01-21",
+   "horaires": null,
+   "lieu": "Alterszentrum Am Bachgraben",
+   "commune": "Allschwil",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/der-allschwiler-kunst-verein-lädt-ein-ausstellung-von-ruedi-marti-eve_wt1_bddgehcedj",
+   "description": null
+  },
+  {
    "titre": "Vitrinenausstellung - Universitätsbibliothek",
-   "date_debut": "2026-12-10",
+   "date_debut": "2026-12-11",
    "date_fin": "2027-03-16",
    "horaires": null,
    "lieu": "Universitätsbibliothek (UB)",
@@ -58,7 +70,7 @@
   },
   {
    "titre": "City Walk Basel by blindekuh Basel",
-   "date_debut": "2026-12-10",
+   "date_debut": "2026-12-11",
    "date_fin": "2026-12-23",
    "horaires": null,
    "lieu": "Restaurant Blindekuh",
