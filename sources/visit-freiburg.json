@@ -2,7 +2,7 @@
  "source": "visit-freiburg",
  "nom": "Visit Freiburg",
  "pays": "DE",
- "lu_le": "2026-12-11",
+ "lu_le": "2026-12-12",
  "pages": [
   "https://visit.freiburg.de/fr/evenements/top-10-des-evenements"
  ],
@@ -23,8 +23,8 @@
   },
   {
    "titre": "Marché de Noël de Freiburg",
-   "date_debut": "2026-12-11",
-   "date_fin": "2026-12-24",
+   "date_debut": "2026-12-12",
+   "date_fin": null,
    "horaires": "10:00",
    "lieu": "Vieille ville de Freiburg",
    "commune": "Fribourg-en-Brisgau",
@@ -57,6 +57,19 @@
    "categorie": null,
    "prix": null,
    "url": "https://visit.freiburg.de/fr/sol-gabetta-bertrand-chamayou-1",
+   "description": null,
+   "pays": "DE"
+  },
+  {
+   "titre": "Orchestre philharmonique royal",
+   "date_debut": "2027-02-03",
+   "date_fin": null,
+   "horaires": "20:00",
+   "lieu": "Konzerthaus Freiburg (Salle de concerts)",
+   "commune": "Fribourg-en-Brisgau",
+   "categorie": null,
+   "prix": null,
+   "url": "https://visit.freiburg.de/fr/royal-philharmonic-orchestra-3",
    "description": null,
    "pays": "DE"
   },
@@ -96,19 +109,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://visit.freiburg.de/fr/grosser-fasnetmendigumzug",
-   "description": null,
-   "pays": "DE"
-  },
-  {
-   "titre": "Orchestre philharmonique royal",
-   "date_debut": "2027-02-03",
-   "date_fin": null,
-   "horaires": "20:00",
-   "lieu": "Konzerthaus Freiburg (Salle de concerts)",
-   "commune": "Fribourg-en-Brisgau",
-   "categorie": null,
-   "prix": null,
-   "url": "https://visit.freiburg.de/fr/royal-philharmonic-orchestra-3",
    "description": null,
    "pays": "DE"
   },

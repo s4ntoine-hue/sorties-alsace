@@ -2,12 +2,25 @@
  "source": "songkick-lorrach",
  "nom": "Songkick (Marktplatz Lörrach)",
  "pays": "DE",
- "lu_le": "2026-12-11",
+ "lu_le": "2026-12-12",
  "pages": [
   "https://www.songkick.com/fr/venues/886706-marktplatz-lorrach"
  ],
  "note": "Concerts en plein air du Marktplatz uniquement.",
  "events": [
+  {
+   "titre": "The Corrs",
+   "date_debut": "2027-06-30",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": "Marktplatz Lörrach",
+   "commune": "Lörrach",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.songkick.com/fr/concerts/43561287-corrs-at-marktplatz-lorrach",
+   "description": null,
+   "pays": "DE"
+  },
   {
    "titre": "Clueso",
    "date_debut": "2027-07-02",
@@ -15,7 +28,7 @@
    "horaires": null,
    "lieu": "Marktplatz Lörrach",
    "commune": "Lörrach",
-   "categorie": "Concert",
+   "categorie": null,
    "prix": null,
    "url": "https://www.songkick.com/fr/concerts/43491879-clueso-at-marktplatz-lorrach",
    "description": null,
@@ -28,22 +41,9 @@
    "horaires": null,
    "lieu": "Marktplatz Lörrach",
    "commune": "Lörrach",
-   "categorie": "Concert",
-   "prix": null,
-   "url": "https://www.songkick.com/fr/concerts/43502849-jan-delay-and-disko-no-1-at-marktplatz-lorrach",
-   "description": null,
-   "pays": "DE"
-  },
-  {
-   "titre": "The Corrs",
-   "date_debut": "2027-06-30",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": "Marktplatz Lörrach",
-   "commune": "Lörrach",
    "categorie": null,
    "prix": null,
-   "url": "https://www.songkick.com/fr/concerts/43561287-corrs-at-marktplatz-lorrach",
+   "url": "https://www.songkick.com/fr/concerts/43502849-jan-delay-and-disko-no-1-at-marktplatz-lorrach",
    "description": null,
    "pays": "DE"
   }

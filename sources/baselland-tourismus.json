@@ -2,46 +2,58 @@
  "source": "baselland-tourismus",
  "nom": "Baselland Tourismus",
  "pays": "CH",
- "lu_le": "2026-12-11",
+ "lu_le": "2026-12-12",
  "pages": [
   "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements (page 1 sur 5, 2713 manifestations)"
  ],
  "note": "Format des pages suivantes inconnu : seule la page 1 est lue.",
  "events": [
   {
-   "titre": "Broken Dialog",
-   "date_debut": "2026-12-11",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": "Theater BAU3",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/broken-dialog-eve_wt1_bdddffeicd",
-   "description": null
-  },
-  {
    "titre": "Weihnachtsprogramm 2026",
-   "date_debut": "2026-12-11",
+   "date_debut": "2026-12-12",
    "date_fin": null,
    "horaires": null,
    "lieu": "Freizeithaus Allschwil",
    "commune": "Allschwil",
    "categorie": null,
    "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/weihnachtsprogramm-2026-eve_wt1_bdddbedffa",
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/weihnachtsprogramm-2026-eve_wt1_bdddbedfed",
    "description": null
   },
   {
-   "titre": "Basler Stadtmarkt",
-   "date_debut": "2026-12-11",
-   "date_fin": null,
+   "titre": "Badekuren im Entdeckerland",
+   "date_debut": "2026-12-12",
+   "date_fin": "2027-01-03",
    "horaires": null,
-   "lieu": "Marktplatz",
+   "lieu": "DISTL Dichter:innen- und Stadtmuseum Liestal",
+   "commune": "Liestal",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/badekuren-im-entdeckerland-eve_uv7_heciagjgcgicjjahdic",
+   "description": null
+  },
+  {
+   "titre": "Konomi Festival",
+   "date_debut": "2026-12-12",
+   "date_fin": "2027-05-02",
+   "horaires": null,
+   "lieu": null,
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/stadtmarkt-eve_wt1_jgdjffggb",
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/konomi-festival-eve_wt1_bbeeiadaef",
+   "description": null
+  },
+  {
+   "titre": "Phillip Dornbuschs «Projektor»",
+   "date_debut": "2026-12-12",
+   "date_fin": "2026-12-12",
+   "horaires": null,
+   "lieu": "the bird's eye jazz club",
+   "commune": "Bâle",
+   "categorie": "Musik",
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/phillip-dornbuschs-projektor--eve_wt1_bddcehcdjg",
    "description": null
   },
   {
@@ -210,18 +222,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/die-sammlung-europaweit-einzigartig-eve_wt1_jhdadifbf",
-   "description": null
-  },
-  {
-   "titre": "Konomi Festival",
-   "date_debut": "2026-11-25",
-   "date_fin": "2027-05-02",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/konomi-festival-eve_wt1_bbeeiadaef",
    "description": null
   },
   {

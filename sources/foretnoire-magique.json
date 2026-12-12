@@ -2,25 +2,12 @@
  "source": "foretnoire-magique",
  "nom": "Forêt-Noire magique",
  "pays": "DE",
- "lu_le": "2026-12-11",
+ "lu_le": "2026-12-12",
  "pages": [
   "https://www.foretnoire-magique.fr/lexperience/evenements"
  ],
  "note": "Grands événements de la Forêt-Noire ; seuls ceux du sud (Fribourg, Hochschwarzwald, Bad Dürrheim) sont gardés.",
  "events": [
-  {
-   "titre": "Weltcup Skispringen Hochschwarzwald",
-   "date_debut": "2026-12-11",
-   "date_fin": "2026-12-13",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Titisee-Neustadt",
-   "categorie": "Sport (saut à ski)",
-   "prix": null,
-   "url": "https://www.schwarzwald-tourismus.info/veranstaltungen/fis-skisprung-weltcup-titisee-neustadt-514aef0824",
-   "description": null,
-   "pays": "DE"
-  },
   {
    "titre": "Freiburger Weihnachtsmarkt",
    "date_debut": "2026-11-19",
@@ -28,9 +15,22 @@
    "horaires": null,
    "lieu": null,
    "commune": "Fribourg-en-Brisgau",
-   "categorie": "Marché de Noël",
+   "categorie": null,
    "prix": null,
    "url": "https://weihnachtsmarkt.freiburg.de/fr/",
+   "description": null,
+   "pays": "DE"
+  },
+  {
+   "titre": "Weltcup Skispringen Hochschwarzwald",
+   "date_debut": "2026-12-11",
+   "date_fin": "2026-12-13",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Titisee-Neustadt",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.schwarzwald-tourismus.info/veranstaltungen/fis-skisprung-weltcup-titisee-neustadt-514aef0824",
    "description": null,
    "pays": "DE"
   }
