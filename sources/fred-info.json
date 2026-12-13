@@ -2,7 +2,7 @@
  "source": "fred-info",
  "nom": "FRED (transfrontalier)",
  "pays": "DE",
- "lu_le": "2026-12-12",
+ "lu_le": "2026-12-13",
  "pages": [
   "https://fred.info/fr/evenements/"
  ],
@@ -12,7 +12,7 @@
    "titre": "Exposition  Children’s corner  dessins de Patricia Andresz",
    "date_debut": "2026-12-04",
    "date_fin": "2027-01-15",
-   "horaires": "14:00 - 20:00",
+   "horaires": null,
    "lieu": "39 quai des bateliers 67000 Strasbourg",
    "commune": "Strasbourg",
    "categorie": null,
@@ -35,15 +35,15 @@
    "pays": "FR"
   },
   {
-   "titre": "Tasty Biscuits - Duo Mimikry",
-   "date_debut": "2026-12-12",
+   "titre": "Comment attraper un étoile - Comme une étincelle",
+   "date_debut": "2026-12-16",
    "date_fin": null,
-   "horaires": "20:00 - 21:30",
+   "horaires": "10:30 - 11:00",
    "lieu": "Art’Rhena - Île du Rhin, 68600 Vogelgrun",
    "commune": "Vogelgrun",
    "categorie": null,
    "prix": null,
-   "url": "https://fred.info/fr/events/tasty-biscuits-duo-mimikry/",
+   "url": "https://fred.info/fr/events/comment-attraper-un-etoile-comme-une-etincelle/",
    "description": null,
    "pays": "FR"
   },
