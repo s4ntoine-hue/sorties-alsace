@@ -2,7 +2,7 @@
  "source": "myswitzerland-bale",
  "nom": "MySwitzerland (Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-13",
+ "lu_le": "2026-12-14",
  "pages": [
   "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/manifestations-rechercher/-/bale/ (page 1 sur 12, puis ?p=N)"
  ],
@@ -81,35 +81,11 @@
    "description": null
   },
   {
-   "titre": "BMT - Dr Zauberer vo Oz",
-   "date_debut": "2026-11-21",
-   "date_fin": "2026-12-13",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bmt-dr-zauberer-vo-oz/",
-   "description": "Nach dem Kinderbuch von L. Frank Baum auf Baseldeutsch."
-  },
-  {
-   "titre": "Altstadt Basel – historische Stadtführung zu den Sehenswürdigkeiten der Altstadt",
-   "date_debut": "2026-10-18",
-   "date_fin": "2026-12-13",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/altstadt-basel-historische-stadtfuehrung-zu-den-sehenswuerdigkeiten-der-altstadt/",
-   "description": null
-  },
-  {
    "titre": "Le ferry de Noël",
    "date_debut": "2026-11-26",
    "date_fin": "2026-12-23",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Klingental",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -145,7 +121,7 @@
    "date_debut": "2026-11-26",
    "date_fin": "2027-01-03",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Theaterplatz",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -193,7 +169,7 @@
    "date_debut": "2026-11-26",
    "date_fin": "2026-12-23",
    "horaires": null,
-   "lieu": "Kunsthalle",
+   "lieu": null,
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -210,7 +186,7 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/zauberhof-haus-zum-kirschgarten-le-jardin-des-contes/",
-   "description": null
+   "description": "Au « Zauberhof Haus zum Kirschgarten », les histoires prennent vie."
   },
   {
    "titre": "Kriminelles Basel – Stadtrundgang zu historischen Verbrechen",
@@ -249,6 +225,18 @@
    "description": null
   },
   {
+   "titre": "Bier Tour Basel",
+   "date_debut": "2026-05-06",
+   "date_fin": "2026-12-16",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bier-tour-basel/",
+   "description": null
+  },
+  {
    "titre": "Christoph Voy \"My Degeneration\"",
    "date_debut": "2026-11-14",
    "date_fin": "2027-01-09",
@@ -282,18 +270,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fauteuil-maerchenbuehne-dschungelbuch/",
-   "description": "Aufführung in Dialekt, geeignet für Kinder ab 4 Jahren."
-  },
-  {
-   "titre": "Bier Tour Basel",
-   "date_debut": "2026-05-06",
-   "date_fin": "2026-12-16",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bier-tour-basel/",
    "description": null
   },
   {
@@ -343,18 +319,6 @@
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/le-beau-bernard/",
    "description": null
-  },
-  {
-   "titre": "PILGRIMAGE | Weihnachtsmusik des 21. JH und der Spätrenaissance",
-   "date_debut": "2026-12-12",
-   "date_fin": "2026-12-13",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/pilgrimage-weihnachtsmusik-des-21-jh-und-der-spaetrenaissance/",
-   "description": "A la fin, musique de Noël, avec la participation du public."
   },
   {
    "titre": "Frank Stella et les synagogues en bois détruites Exposition temporaire",
@@ -439,18 +403,6 @@
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/adventskalender-von-eric-hattan-und-dominik-mueller/",
    "description": "Filmischer Adventskalender von Eric Hattan im Schaufenster der Galerie Mueller vom 1.-25.12.2026."
-  },
-  {
-   "titre": "22. Antiquitäten-Flohmarkt",
-   "date_debut": "2026-12-11",
-   "date_fin": "2026-12-13",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/22-antiquitaetenflohmarkt/",
-   "description": null
   },
   {
    "titre": "Verner Panton: Form, Colour, Space",
@@ -549,18 +501,6 @@
    "description": null
   },
   {
-   "titre": "Bach: Weihnachtsoratorium, Kantaten I - III, IV - VI",
-   "date_debut": "2026-12-12",
-   "date_fin": "2026-12-13",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bach-weihnachtsoratorium-kantaten-i-iii-iv-vi/",
-   "description": null
-  },
-  {
    "titre": "Förnbacher Theater goes Spalenberg - Weihnachts-Stubete",
    "date_debut": "2026-12-13",
    "date_fin": "2026-12-20",
@@ -583,18 +523,6 @@
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/gin-workshop-eigenen-gin-entwickeln-in-der-brennerei/",
    "description": null
-  },
-  {
-   "titre": "LEGO® at Manabar: Adults Welcome",
-   "date_debut": "2026-11-29",
-   "date_fin": "2026-12-13",
-   "horaires": null,
-   "lieu": "Manabar",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/lego-at-manabar-adults-welcome/",
-   "description": "Grab a drink, pick a set, and build at your own pace at Manabar!"
   },
   {
    "titre": "Magrée: Magic Moments - Geheimnisse",

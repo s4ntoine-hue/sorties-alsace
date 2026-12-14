@@ -1,24 +1,12 @@
 {
  "source": "pass-alsace",
  "nom": "Pass'Alsace",
- "lu_le": "2026-12-13",
+ "lu_le": "2026-12-14",
  "pages": [
   "https://www.pass-alsace.com/agenda-des-evenements (pages 1 à 4)"
  ],
  "note": "12 événements Halloween déjà terminés (fin au 01/11/2026) écartés.",
  "events": [
-  {
-   "titre": "À la découverte de Hanouka",
-   "date_debut": "2026-12-13",
-   "date_fin": null,
-   "horaires": "14:30",
-   "lieu": "Écomusée d'Alsace",
-   "commune": "Ungersheim",
-   "categorie": "Festivités de Noël",
-   "prix": null,
-   "url": "https://www.pass-alsace.com/fr/evenement/1330-a-la-decouverte-de-hanouka",
-   "description": null
-  },
   {
    "titre": "Visite guidée : Mission 4026 !",
    "date_debut": "2026-10-21",
@@ -168,7 +156,7 @@
    "date_debut": "2026-10-01",
    "date_fin": "2026-12-30",
    "horaires": null,
-   "lieu": "la Seigneurie",
+   "lieu": "la Seigneurie Andlau",
    "commune": "Andlau",
    "categorie": "Exposition temporaire",
    "prix": null,

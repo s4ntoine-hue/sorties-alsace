@@ -2,12 +2,60 @@
  "source": "baselland-tourismus",
  "nom": "Baselland Tourismus",
  "pays": "CH",
- "lu_le": "2026-12-13",
+ "lu_le": "2026-12-14",
  "pages": [
   "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements (page 1 sur 5, 2713 manifestations)"
  ],
  "note": "Format des pages suivantes inconnu : seule la page 1 est lue.",
  "events": [
+  {
+   "titre": "Adväntsgass",
+   "date_debut": "2026-12-14",
+   "date_fin": "2026-12-23",
+   "horaires": null,
+   "lieu": "Adväntsgass",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/adväntsgass-eve_wt1_bddfffcaih",
+   "description": null
+  },
+  {
+   "titre": "Adventsfenster: \"Allergattig Gschiir\"",
+   "date_debut": "2026-12-14",
+   "date_fin": "2027-01-06",
+   "horaires": null,
+   "lieu": "Bauernhausmuseum",
+   "commune": "Muttenz",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/adventsfenster-allergattig-gschiir-eve_wt1_bccbdijige",
+   "description": null
+  },
+  {
+   "titre": "Arbre à souhaits",
+   "date_debut": "2026-12-14",
+   "date_fin": "2026-12-23",
+   "horaires": null,
+   "lieu": "Wunschbaum",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/wunschbaum-eve_wt1_bddfdhcdjj",
+   "description": null
+  },
+  {
+   "titre": "Dreck",
+   "date_debut": "2026-12-14",
+   "date_fin": "2027-11-22",
+   "horaires": null,
+   "lieu": "MUKS - Museum Kultur & Spiel",
+   "commune": "Riehen",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/dreck-eve_wt1_bddedfbacg",
+   "description": null
+  },
   {
    "titre": "Der Allschwiler Kunst-Verein lädt ein: Ausstellung von Ruedi Marti",
    "date_debut": "2026-12-13",
@@ -18,18 +66,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/der-allschwiler-kunst-verein-lädt-ein-ausstellung-von-ruedi-marti-eve_wt1_bddgehcedj",
-   "description": null
-  },
-  {
-   "titre": "L’art au petit déjeuner avec Visite guidée de l’exposition «Ruth Asawa» (en allemand)",
-   "date_debut": "2026-12-13",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": "Fondation Beyeler",
-   "commune": "Riehen",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/kunstfrühstück-mit-ausstellungsrundgang-ruth-asawa--eve_wt1_bdcejefjce",
    "description": null
   },
   {
@@ -90,54 +126,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/erzgebirgischer-weihnachtsmarkt-eve_uv7_hfcgbjdejahcbfbbjfj-hcfjfjeeeejjehecijd-tdadfee",
-   "description": null
-  },
-  {
-   "titre": "Adväntsgass",
-   "date_debut": "2026-12-08",
-   "date_fin": "2026-12-23",
-   "horaires": null,
-   "lieu": "Adväntsgass",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/adväntsgass-eve_wt1_bddfffcaih",
-   "description": null
-  },
-  {
-   "titre": "Adventsfenster: \"Allergattig Gschiir\"",
-   "date_debut": "2026-12-08",
-   "date_fin": "2027-01-06",
-   "horaires": null,
-   "lieu": "Bauernhausmuseum",
-   "commune": "Muttenz",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/adventsfenster-allergattig-gschiir-eve_wt1_bccbdijige",
-   "description": null
-  },
-  {
-   "titre": "Arbre à souhaits",
-   "date_debut": "2026-12-08",
-   "date_fin": "2026-12-23",
-   "horaires": null,
-   "lieu": "Wunschbaum",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/wunschbaum-eve_wt1_bddfdhcdjj",
-   "description": null
-  },
-  {
-   "titre": "Dreck",
-   "date_debut": "2026-12-08",
-   "date_fin": "2027-11-22",
-   "horaires": null,
-   "lieu": "MUKS - Museum Kultur & Spiel",
-   "commune": "Riehen",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.baselland-tourismus.ch/fr/calendrier-des-evenements/dreck-eve_wt1_bddedfbacg",
    "description": null
   },
   {

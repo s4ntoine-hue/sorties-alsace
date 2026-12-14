@@ -2,7 +2,7 @@
  "source": "foretnoire-magique",
  "nom": "Forêt-Noire magique",
  "pays": "DE",
- "lu_le": "2026-12-13",
+ "lu_le": "2026-12-14",
  "pages": [
   "https://www.foretnoire-magique.fr/lexperience/evenements"
  ],
@@ -18,19 +18,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://weihnachtsmarkt.freiburg.de/fr/",
-   "description": null,
-   "pays": "DE"
-  },
-  {
-   "titre": "Weltcup Skispringen Hochschwarzwald",
-   "date_debut": "2026-12-11",
-   "date_fin": "2026-12-13",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Titisee-Neustadt",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.schwarzwald-tourismus.info/veranstaltungen/fis-skisprung-weltcup-titisee-neustadt-514aef0824",
    "description": null,
    "pays": "DE"
   }
