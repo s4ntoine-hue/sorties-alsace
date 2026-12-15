@@ -2,7 +2,7 @@
  "source": "myswitzerland-bale",
  "nom": "MySwitzerland (Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-14",
+ "lu_le": "2026-12-15",
  "pages": [
   "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/manifestations-rechercher/-/bale/ (page 1 sur 12, puis ?p=N)"
  ],
@@ -73,7 +73,7 @@
    "date_debut": "2026-11-26",
    "date_fin": "2026-12-23",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Kleinbasel",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -169,7 +169,7 @@
    "date_debut": "2026-11-26",
    "date_fin": "2026-12-23",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Kunsthalle",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -189,6 +189,66 @@
    "description": "Au « Zauberhof Haus zum Kirschgarten », les histoires prennent vie."
   },
   {
+   "titre": "Les témoins oculistes. Der Sehsinn in der Kunst",
+   "date_debut": "2026-12-02",
+   "date_fin": "2027-05-05",
+   "horaires": null,
+   "lieu": "Musée Tinguely",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/les-temoins-oculistes-der-sehsinn-in-der-kunst/",
+   "description": null
+  },
+  {
+   "titre": "Förnbacher Theater goes Spalebärg - Der Richter und sein Henker",
+   "date_debut": "2026-12-16",
+   "date_fin": "2027-03-17",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/foernbacher-theater-goes-spalebaerg-der-richter-und-sein-henker/",
+   "description": null
+  },
+  {
+   "titre": "Fauteuil-Märchenbühne - Dschungelbuch",
+   "date_debut": "2026-12-12",
+   "date_fin": "2027-02-28",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fauteuil-maerchenbuehne-dschungelbuch/",
+   "description": null
+  },
+  {
+   "titre": "BMT - Triptychon",
+   "date_debut": "2026-12-16",
+   "date_fin": "2026-12-20",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bmt-triptychon/",
+   "description": null
+  },
+  {
+   "titre": "Christoph Voy \"My Degeneration\"",
+   "date_debut": "2026-11-14",
+   "date_fin": "2027-01-09",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/christoph-voy-my-degeneration/",
+   "description": null
+  },
+  {
    "titre": "Kriminelles Basel – Stadtrundgang zu historischen Verbrechen",
    "date_debut": "2026-11-12",
    "date_fin": "2026-12-31",
@@ -198,6 +258,90 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/kriminelles-basel-stadtrundgang-zu-historischen-verbrechen/",
+   "description": null
+  },
+  {
+   "titre": "Marcel Schaffner. Ein Querschnitt. Arbeiten von 1950 - 2009",
+   "date_debut": "2026-10-08",
+   "date_fin": "2027-01-14",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/marcel-schaffner-ein-querschnitt-arbeiten-von-1950-2009/",
+   "description": null
+  },
+  {
+   "titre": "Cuisiner avec les restes",
+   "date_debut": "2026-12-17",
+   "date_fin": "2027-06-23",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/cuisiner-avec-les-restes/",
+   "description": "Ensemble, nous cuisinerons des délicieux plats à partir d'aliments récupérés."
+  },
+  {
+   "titre": "Architecture of Memory – Recollecting Spaces",
+   "date_debut": "2026-11-26",
+   "date_fin": "2027-01-08",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/architecture-of-memory-recollecting-spaces/",
+   "description": "Près de 100 architectes et artistes se remémorent les lieux marquants de leur enfance."
+  },
+  {
+   "titre": "Rhypark Dinner Show",
+   "date_debut": "2026-11-20",
+   "date_fin": "2027-01-10",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/rhypark-dinner-show/",
+   "description": null
+  },
+  {
+   "titre": "Förnbacher Theater goes Splaebärg - Zum Dessert Mousse au Chocolat",
+   "date_debut": "2026-10-03",
+   "date_fin": "2027-01-30",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/foernbacher-theater-goes-splaebaerg-zum-dessert-mousse-au-chocolat/",
+   "description": null
+  },
+  {
+   "titre": "Massimo Rocchi - Live - 50 Jahre Bühnenpräsenz",
+   "date_debut": "2026-12-11",
+   "date_fin": "2027-04-17",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/massimo-rocchi-live-50-jahre-buehnenpraesenz/",
+   "description": null
+  },
+  {
+   "titre": "Flohmarkt Petersplatz",
+   "date_debut": "2026-11-28",
+   "date_fin": "2027-12-18",
+   "horaires": null,
+   "lieu": "Petersplatz",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/flohmarkt-petersplatz/",
    "description": null
   },
   {
@@ -213,18 +357,6 @@
    "description": null
   },
   {
-   "titre": "Les témoins oculistes. Der Sehsinn in der Kunst",
-   "date_debut": "2026-12-02",
-   "date_fin": "2027-05-05",
-   "horaires": null,
-   "lieu": "Musée Tinguely",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/les-temoins-oculistes-der-sehsinn-in-der-kunst/",
-   "description": null
-  },
-  {
    "titre": "Bier Tour Basel",
    "date_debut": "2026-05-06",
    "date_fin": "2026-12-16",
@@ -235,18 +367,6 @@
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bier-tour-basel/",
    "description": null
-  },
-  {
-   "titre": "Christoph Voy \"My Degeneration\"",
-   "date_debut": "2026-11-14",
-   "date_fin": "2027-01-09",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/christoph-voy-my-degeneration/",
-   "description": "Christoph Voy fotografiert nicht einfach Menschen."
   },
   {
    "titre": "Fauteuil-Komödie - Heimspiel",
@@ -261,18 +381,6 @@
    "description": "Die neue Fauteuil-Dialektkomödie aus der Feder des Schweizer Erfolgsautors Charles Lewinsky."
   },
   {
-   "titre": "Fauteuil-Märchenbühne - Dschungelbuch",
-   "date_debut": "2026-11-28",
-   "date_fin": "2027-02-28",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fauteuil-maerchenbuehne-dschungelbuch/",
-   "description": null
-  },
-  {
    "titre": "Fondue-Abende in der Brennerei",
    "date_debut": "2026-11-26",
    "date_fin": "2027-01-17",
@@ -283,30 +391,6 @@
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fondue-abende-in-der-brennerei/",
    "description": "Fondue und Raclette à discrétion im Brennraum der Brennerei Aktienmühle, neben dem Pot Still."
-  },
-  {
-   "titre": "Marcel Schaffner. Ein Querschnitt. Arbeiten von 1950 - 2009",
-   "date_debut": "2026-10-08",
-   "date_fin": "2027-01-14",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/marcel-schaffner-ein-querschnitt-arbeiten-von-1950-2009/",
-   "description": null
-  },
-  {
-   "titre": "Rhypark Dinner Show",
-   "date_debut": "2026-11-20",
-   "date_fin": "2027-01-10",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/rhypark-dinner-show/",
-   "description": null
   },
   {
    "titre": "Le Beau Bernard",
@@ -417,18 +501,6 @@
    "description": null
   },
   {
-   "titre": "Massimo Rocchi - Live - 50 Jahre Bühnenpräsenz",
-   "date_debut": "2026-12-11",
-   "date_fin": "2027-04-17",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/massimo-rocchi-live-50-jahre-buehnenpraesenz/",
-   "description": null
-  },
-  {
    "titre": "WE BUILT A CITY",
    "date_debut": "2026-11-20",
    "date_fin": "2026-12-18",
@@ -439,18 +511,6 @@
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/we-built-a-city/",
    "description": null
-  },
-  {
-   "titre": "Architecture of Memory – Recollecting Spaces",
-   "date_debut": "2026-11-26",
-   "date_fin": "2027-01-08",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/architecture-of-memory-recollecting-spaces/",
-   "description": "Près de 100 architectes et artistes se remémorent les lieux marquants de leur enfance."
   },
   {
    "titre": "Wenn ich hier bin",
@@ -606,18 +666,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/durst-basler-bierfuehrung-stadtrundgang-zu-biergeschichte-und-kneipen/",
-   "description": null
-  },
-  {
-   "titre": "Flohmarkt Petersplatz",
-   "date_debut": "2026-11-28",
-   "date_fin": "2027-12-18",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/flohmarkt-petersplatz/",
    "description": null
   },
   {

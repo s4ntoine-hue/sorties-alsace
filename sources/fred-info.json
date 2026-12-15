@@ -2,7 +2,7 @@
  "source": "fred-info",
  "nom": "FRED (transfrontalier)",
  "pays": "DE",
- "lu_le": "2026-12-14",
+ "lu_le": "2026-12-15",
  "pages": [
   "https://fred.info/fr/evenements/"
  ],
@@ -15,7 +15,7 @@
    "horaires": "14:00 - 20:00",
    "lieu": "39 quai des bateliers 67000 Strasbourg",
    "commune": "Strasbourg",
-   "categorie": "Expositions d'art et musées",
+   "categorie": null,
    "prix": null,
    "url": "https://fred.info/fr/events/exposition-childrens-corner-dessins-de-patricia-andresz-3/",
    "description": null,

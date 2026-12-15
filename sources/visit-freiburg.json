@@ -2,7 +2,7 @@
  "source": "visit-freiburg",
  "nom": "Visit Freiburg",
  "pays": "DE",
- "lu_le": "2026-12-14",
+ "lu_le": "2026-12-15",
  "pages": [
   "https://visit.freiburg.de/fr/evenements/top-10-des-evenements"
  ],
@@ -23,8 +23,8 @@
   },
   {
    "titre": "Marché de Noël de Freiburg",
-   "date_debut": "2026-12-14",
-   "date_fin": null,
+   "date_debut": "2026-12-15",
+   "date_fin": "2026-12-23",
    "horaires": "10:00",
    "lieu": "Vieille ville de Freiburg",
    "commune": "Fribourg-en-Brisgau",
