@@ -2,7 +2,7 @@
  "source": "bs-ch-grands",
  "nom": "Bâle – grands événements",
  "pays": "CH",
- "lu_le": "2026-12-15",
+ "lu_le": "2026-12-16",
  "pages": [
   "https://www.bs.ch/fr/schwerpunkte/portrait/evenements-bale"
  ],
@@ -17,7 +17,8 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/fr/evenements/noel-bale",
-   "description": "Découvrez Bâle dans l’atmosphère magique de Noël, avec des marchés de Noël animés et de nombreux évènements de Noël."
+   "description": "Découvrez Bâle dans l’atmosphère magique de Noël, avec des marchés de Noël animés et de nombreux évènements de Noël.",
+   "pays": "CH"
   },
   {
    "titre": "Palazzo Colombino und Cirque Noël de Bâle",
@@ -29,7 +30,8 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/fr/evenements/palazzo-colombino-und-cirque-noel-de-bale",
-   "description": "Le théâtre de variétés et le cirque de Noël offrent un divertissement de premier ordre sur la Rosentalanlage."
+   "description": "Le théâtre de variétés et le cirque de Noël offrent un divertissement de premier ordre sur la Rosentalanlage.",
+   "pays": "CH"
   },
   {
    "titre": "Vogel Gryff",
@@ -41,7 +43,8 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/fr/evenements/vogel-gryff",
-   "description": "Les trois sociétés d’honneur du Petit-Bâle célèbrent le «Vogel Gryff» avec un cortège et des danses traditionnelles."
+   "description": "Les trois sociétés d’honneur du Petit-Bâle célèbrent le «Vogel Gryff» avec un cortège et des danses traditionnelles.",
+   "pays": "CH"
   },
   {
    "titre": "Exposition « Van Gogh, Hodler et un cabriolet »",
@@ -53,19 +56,8 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/fr/evenements/exposition-van-gogh-hodler-et-un-cabriolet",
-   "description": null
-  },
-  {
-   "titre": "Fondation Beyeler: Exposition Frida Kahlo",
-   "date_debut": "2027-01-31",
-   "date_fin": "2027-05-17",
-   "horaires": null,
-   "lieu": "Fondation Beyeler",
-   "commune": "Riehen",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.bs.ch/fr/evenements/fondation-beyeler-exposition-frida-kahlo",
-   "description": null
+   "description": null,
+   "pays": "CH"
   },
   {
    "titre": "Exposition temporaire Frida Kahlo",
@@ -77,6 +69,19 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/fr/evenements/exposition-temporaire-frida-kahlo",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Fondation Beyeler: Exposition Frida Kahlo",
+   "date_debut": "2027-01-31",
+   "date_fin": "2027-05-17",
+   "horaires": null,
+   "lieu": "Fondation Beyeler",
+   "commune": "Riehen",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.bs.ch/fr/evenements/fondation-beyeler-exposition-frida-kahlo",
    "description": null
   }
  ]

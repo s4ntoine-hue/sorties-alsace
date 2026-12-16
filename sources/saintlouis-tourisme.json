@@ -2,72 +2,12 @@
  "source": "saintlouis-tourisme",
  "nom": "Saint-Louis Tourisme",
  "pays": "FR",
- "lu_le": "2026-12-15",
+ "lu_le": "2026-12-16",
  "pages": [
   "https://www.saintlouis-tourisme.fr/sortir/agenda/ (pages 1 à 3 sur environ 65)"
  ],
  "note": "Couvre Saint-Louis Agglomération (Huningue, Hégenheim, Blotzheim, Kembs…). Le site propose aussi un filtre Bâle, Lörrach, Weil am Rhein.",
  "events": [
-  {
-   "titre": "Marché",
-   "date_debut": "2026-12-15",
-   "date_fin": "2026-12-17",
-   "horaires": "08h00",
-   "lieu": null,
-   "commune": "Saint-Louis",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-3/",
-   "description": null
-  },
-  {
-   "titre": "Marché de Noël",
-   "date_debut": "2026-12-15",
-   "date_fin": null,
-   "horaires": "11h00",
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-de-noel/",
-   "description": null
-  },
-  {
-   "titre": "Exposition « Aurora Király. Parcours de regards »",
-   "date_debut": "2026-12-15",
-   "date_fin": null,
-   "horaires": "12h00",
-   "lieu": "Fondation Fernet-Branca",
-   "commune": "Saint-Louis",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-aurora-kiraly-parcours-de-regards-fondation-fernet-branca/",
-   "description": null
-  },
-  {
-   "titre": "Marché",
-   "date_debut": "2026-12-15",
-   "date_fin": null,
-   "horaires": "15h00",
-   "lieu": null,
-   "commune": "Ranspach-le-Bas",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-8/",
-   "description": null
-  },
-  {
-   "titre": "Spectacle – Clément Blouin",
-   "date_debut": "2026-12-15",
-   "date_fin": null,
-   "horaires": "15h00",
-   "lieu": null,
-   "commune": "Blotzheim",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/spectacle-clement-blouin/",
-   "description": null
-  },
   {
    "titre": "Marché",
    "date_debut": "2026-12-16",
@@ -78,7 +18,34 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-2/",
-   "description": null
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Marché de Noël",
+   "date_debut": "2026-12-16",
+   "date_fin": "2026-12-18",
+   "horaires": "11h00",
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-de-noel/",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Exposition « Aurora Király. Parcours de regards » – Fondation Fernet-Branca",
+   "date_debut": "2026-12-16",
+   "date_fin": "2026-12-18",
+   "horaires": "12h00",
+   "lieu": null,
+   "commune": "Saint-Louis",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-aurora-kiraly-parcours-de-regards-fondation-fernet-branca/",
+   "description": null,
+   "pays": "FR"
   },
   {
    "titre": "Marché",
@@ -90,7 +57,8 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-4/",
-   "description": null
+   "description": null,
+   "pays": "FR"
   },
   {
    "titre": "Maison du Patrimoine",
@@ -102,19 +70,21 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/maison-du-patrimoine/",
-   "description": null
+   "description": null,
+   "pays": "FR"
   },
   {
    "titre": "Atelier crochet étoiles de Noël – Fondation Fernet-Branca",
    "date_debut": "2026-12-16",
    "date_fin": null,
    "horaires": "14h00",
-   "lieu": "Fondation Fernet-Branca",
+   "lieu": null,
    "commune": "Saint-Louis",
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/atelier-crochet-etoiles-de-noel-fondation-fernet-branca/",
-   "description": null
+   "description": null,
+   "pays": "FR"
   },
   {
    "titre": "Exposition – Noël d’autrefois",
@@ -126,7 +96,8 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-noel-dautrefois/",
-   "description": null
+   "description": null,
+   "pays": "FR"
   },
   {
    "titre": "Concert – Michelle David & The True-Tones",
@@ -138,7 +109,73 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/concert-michelle-david-the-true-tones/",
-   "description": null
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Saint-Louis",
+   "date_debut": "2026-12-16",
+   "date_fin": "2026-12-18",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Saint-Louis",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/chasse-aux-tresors-de-noel-a-la-decouverte-de-leclat-de-saint-louis/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Huningue",
+   "date_debut": "2026-12-16",
+   "date_fin": "2026-12-18",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Huningue",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/chasse-aux-tresors-de-noel-a-la-decouverte-de-leclat-de-huningue/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Kembs",
+   "date_debut": "2026-12-16",
+   "date_fin": "2026-12-18",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Kembs",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/chasse-aux-tresors-de-noel-a-la-decouverte-de-leclat-de-kembs/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Sierentz",
+   "date_debut": "2026-12-16",
+   "date_fin": "2026-12-18",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Sierentz",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/chasse-aux-tresors-de-noel-a-la-decouverte-de-leclat-de-sierentz/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Marché",
+   "date_debut": "2026-12-17",
+   "date_fin": "2026-12-19",
+   "horaires": "08h00 (17 déc.); 06h00 (19 déc.)",
+   "lieu": null,
+   "commune": "Saint-Louis",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-3/",
+   "description": null,
+   "pays": "FR"
   },
   {
    "titre": "Marché",
@@ -150,19 +187,21 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-6/",
-   "description": null
+   "description": null,
+   "pays": "FR"
   },
   {
    "titre": "Spectacle musical / Dîner-spectacle – Flashback",
    "date_debut": "2026-12-17",
-   "date_fin": null,
+   "date_fin": "2026-12-18",
    "horaires": "19h30",
    "lieu": null,
    "commune": "Blotzheim",
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/spectacle-musical-diner-spectacle-flashback/",
-   "description": null
+   "description": null,
+   "pays": "FR"
   },
   {
    "titre": "Marché",
@@ -174,7 +213,8 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche/",
-   "description": null
+   "description": null,
+   "pays": "FR"
   },
   {
    "titre": "Marché",
@@ -186,7 +226,8 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-10/",
-   "description": null
+   "description": null,
+   "pays": "FR"
   },
   {
    "titre": "Marché",
@@ -198,19 +239,47 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-5/",
-   "description": null
+   "description": null,
+   "pays": "FR"
   },
   {
-   "titre": "Exposition « Aurora Király. Parcours de regards » – Fondation Fernet-Branca",
-   "date_debut": "2026-12-14",
-   "date_fin": "2026-12-17",
-   "horaires": "12h00",
-   "lieu": "Fondation Fernet-Branca",
-   "commune": "Saint-Louis",
+   "titre": "Marché de Noël",
+   "date_debut": "2026-12-18",
+   "date_fin": null,
+   "horaires": "16h00",
+   "lieu": null,
+   "commune": "Leymen",
    "categorie": null,
    "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-aurora-kiraly-parcours-de-regards-fondation-fernet-branca/",
-   "description": null
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-de-noel-5/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Marché",
+   "date_debut": "2026-12-18",
+   "date_fin": null,
+   "horaires": "17h30",
+   "lieu": null,
+   "commune": "Buschwiller",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-9/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Concert – Les harpes du Rhin",
+   "date_debut": "2026-12-18",
+   "date_fin": null,
+   "horaires": "19h00",
+   "lieu": null,
+   "commune": "Huningue",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/concert-les-harpes-du-rhin/",
+   "description": null,
+   "pays": "FR"
   }
  ]
 }
