@@ -2,7 +2,7 @@
  "source": "dreilaendermuseum",
  "nom": "Dreiländermuseum Lörrach",
  "pays": "DE",
- "lu_le": "2026-12-16",
+ "lu_le": "2026-12-17",
  "pages": [
   "https://www.dreilaendermuseum.eu/de/anschauen/veranstaltungen/"
  ],
@@ -11,7 +11,7 @@
    "titre": "Kinderprogramm im Museum: Schokolade",
    "date_debut": "2026-12-19",
    "date_fin": null,
-   "horaires": "15:00 - 16:30",
+   "horaires": "15:00-16:30",
    "lieu": "Dreiländermuseum Lörrach",
    "commune": "Lörrach",
    "categorie": "Kinderprogramm",
@@ -30,7 +30,7 @@
    "categorie": "Führung",
    "prix": null,
    "url": "https://www.dreilaendermuseum.eu/de/veranstaltungen/mittwoch-matinee-am-ofe-uf-dr-burg-fuendli-un-schaetzli-vo-roettle/",
-   "description": "Führung auf Alemannisch mit Kunsthistorikerin Jeanette Gutmann in der Dreiländerausstellung.",
+   "description": null,
    "pays": "DE"
   },
   {
@@ -50,7 +50,7 @@
    "titre": "Kinderprogramm im Museum: Tierfreunde",
    "date_debut": "2027-01-16",
    "date_fin": null,
-   "horaires": "15:00 - 16:30",
+   "horaires": "15:00-16:30",
    "lieu": "Dreiländermuseum Lörrach",
    "commune": "Lörrach",
    "categorie": "Kinderprogramm",
@@ -90,7 +90,7 @@
    "date_debut": "2027-01-24",
    "date_fin": null,
    "horaires": "16:00",
-   "lieu": "Dreiländermuseum Lörrach",
+   "lieu": "Dreiländermuseum Lörrach und Ibenthalerhaus",
    "commune": "Lörrach",
    "categorie": "Führung",
    "prix": null,
@@ -131,7 +131,7 @@
    "horaires": "10:30",
    "lieu": "Dreiländermuseum Lörrach",
    "commune": "Lörrach",
-   "categorie": "Sonstiges/Spezial",
+   "categorie": "Sonderausstellung, Sonstiges/Spezial",
    "prix": null,
    "url": "https://www.dreilaendermuseum.eu/de/veranstaltungen/kulturbegegnung-und-mittagstisch/",
    "description": null,
