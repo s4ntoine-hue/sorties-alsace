@@ -2,25 +2,12 @@
  "source": "fever-freiburg",
  "nom": "Fever (Fribourg)",
  "pays": "DE",
- "lu_le": "2026-12-17",
+ "lu_le": "2026-12-18",
  "pages": [
   "https://feverup.com/fr/freiburg-im-breisgau"
  ],
  "note": "Gardés : concerts à Fribourg et Colmar, Titanic à Strasbourg. Écartés : excursions, billets de musée, jeux de piste permanents, villes lointaines.",
  "events": [
-  {
-   "titre": "Candlelight : le meilleur des années 80",
-   "date_debut": "2027-03-19",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": "Historisches Kaufhaus",
-   "commune": "Freiburg im Breisgau",
-   "categorie": "Concerts Candlelight",
-   "prix": "À partir de 33,00 €",
-   "url": "https://feverup.com/m/458310/fr",
-   "description": null,
-   "pays": "DE"
-  },
   {
    "titre": "Candlelight : hommage à Phil Collins",
    "date_debut": "2027-03-19",
@@ -29,8 +16,21 @@
    "lieu": "Historisches Kaufhaus",
    "commune": "Freiburg im Breisgau",
    "categorie": "Concerts Candlelight",
-   "prix": "À partir de 29,50 €",
+   "prix": "À partir de 31,50 €",
    "url": "https://feverup.com/m/413627/fr",
+   "description": null,
+   "pays": "DE"
+  },
+  {
+   "titre": "Candlelight : le meilleur des années 80",
+   "date_debut": "2027-03-19",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": "Historisches Kaufhaus",
+   "commune": "Freiburg im Breisgau",
+   "categorie": "Concerts Candlelight",
+   "prix": "À partir de 35,50 €",
+   "url": "https://feverup.com/m/458310/fr",
    "description": null,
    "pays": "DE"
   },
@@ -61,19 +61,6 @@
    "pays": "FR"
   },
   {
-   "titre": "The Jazz Room : un spécial des fêtes",
-   "date_debut": "2026-12-19",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Colmar",
-   "categorie": "Événements musicaux",
-   "prix": "À partir de 19,20 €",
-   "url": "https://feverup.com/m/833862",
-   "description": null,
-   "pays": "FR"
-  },
-  {
    "titre": "Candlelight : Les Quatre Saisons de Vivaldi",
    "date_debut": "2027-01-15",
    "date_fin": null,
@@ -94,34 +81,8 @@
    "lieu": null,
    "commune": "Colmar",
    "categorie": "Concerts Candlelight",
-   "prix": "À partir de 26,50 €",
+   "prix": "À partir de 28,00 €",
    "url": "https://feverup.com/m/765333",
-   "description": null,
-   "pays": "FR"
-  },
-  {
-   "titre": "The Jazz Room : un voyage au cœur de La Nouvelle-Orléans",
-   "date_debut": "2027-01-16",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Colmar",
-   "categorie": "Événements musicaux",
-   "prix": "À partir de 25,00 €",
-   "url": "https://feverup.com/m/573215",
-   "description": null,
-   "pays": "FR"
-  },
-  {
-   "titre": "The Jury Experience – Une sortie en mer fatale",
-   "date_debut": "2027-01-16",
-   "date_fin": "2027-03-06",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Colmar",
-   "categorie": "Théâtre",
-   "prix": "À partir de 25,00 €",
-   "url": "https://feverup.com/m/667315",
    "description": null,
    "pays": "FR"
   },
@@ -133,7 +94,7 @@
    "lieu": null,
    "commune": "Colmar",
    "categorie": "Concerts Candlelight",
-   "prix": "À partir de 29,00 €",
+   "prix": "À partir de 29,50 €",
    "url": "https://feverup.com/m/733452",
    "description": null,
    "pays": "FR"
@@ -152,19 +113,6 @@
    "pays": "FR"
   },
   {
-   "titre": "The Jazz Room : un hommage à Frank Sinatra et à Louis Armstrong",
-   "date_debut": "2027-02-20",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Colmar",
-   "categorie": "Événements musicaux",
-   "prix": "À partir de 23,50 €",
-   "url": "https://feverup.com/m/723382",
-   "description": null,
-   "pays": "FR"
-  },
-  {
    "titre": "Candlelight : Édition spéciale Saint-Valentin",
    "date_debut": "2027-02-12",
    "date_fin": null,
@@ -178,15 +126,54 @@
    "pays": "FR"
   },
   {
-   "titre": "Candlelight : Soirée spéciale Saint-Valentin",
-   "date_debut": "2027-02-14",
+   "titre": "Candlelight : Queen vs ABBA",
+   "date_debut": "2027-02-19",
    "date_fin": null,
    "horaires": null,
    "lieu": null,
    "commune": "Mulhouse",
    "categorie": "Concerts Candlelight",
+   "prix": "À partir de 31,00 €",
+   "url": "https://feverup.com/m/811120",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "The Jazz Room : un voyage au cœur de La Nouvelle-Orléans",
+   "date_debut": "2027-01-16",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Colmar",
+   "categorie": "Événements musicaux",
+   "prix": "À partir de 25,00 €",
+   "url": "https://feverup.com/m/573215",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "The Jazz Room : un hommage à Frank Sinatra et à Louis Armstrong",
+   "date_debut": "2027-02-20",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Colmar",
+   "categorie": "Événements musicaux",
    "prix": "À partir de 23,50 €",
-   "url": "https://feverup.com/m/472304",
+   "url": "https://feverup.com/m/723382",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "The Jazz Room : un spécial des fêtes",
+   "date_debut": "2026-12-19",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Colmar",
+   "categorie": "Événements musicaux",
+   "prix": "À partir de 19,20 €",
+   "url": "https://feverup.com/m/833862",
    "description": null,
    "pays": "FR"
   },
@@ -217,6 +204,32 @@
    "pays": "FR"
   },
   {
+   "titre": "The Jury Experience – Une sortie en mer fatale",
+   "date_debut": "2027-01-16",
+   "date_fin": "2027-03-06",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Colmar",
+   "categorie": "Théâtre",
+   "prix": "À partir de 25,00 €",
+   "url": "https://feverup.com/m/667315",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Candlelight : Soirée spéciale Saint-Valentin",
+   "date_debut": "2027-02-14",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Mulhouse",
+   "categorie": "Concerts Candlelight",
+   "prix": "À partir de 23,50 €",
+   "url": "https://feverup.com/m/472304",
+   "description": null,
+   "pays": "FR"
+  },
+  {
    "titre": "PROJEKTIL présente : ENLIGHTENMENT, un spectacle immersif de lumières à Bâle",
    "date_debut": "2027-01-09",
    "date_fin": "2027-02-14",
@@ -228,19 +241,6 @@
    "url": "https://feverup.com/m/841015/fr",
    "description": null,
    "pays": "CH"
-  },
-  {
-   "titre": "Candlelight : Queen vs ABBA",
-   "date_debut": "2027-02-19",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Mulhouse",
-   "categorie": "Concerts Candlelight",
-   "prix": "À partir de 29,00 €",
-   "url": "https://feverup.com/m/811120",
-   "description": null,
-   "pays": "FR"
   },
   {
    "titre": "The Jury Experience – Meurtre au large",
@@ -278,19 +278,6 @@
    "categorie": "Spectacles",
    "prix": "À partir de 37,00 €",
    "url": "https://feverup.com/m/659962",
-   "description": null,
-   "pays": "FR"
-  },
-  {
-   "titre": "La Féerie des Lumières au Chemin des Cimes Alsace",
-   "date_debut": "2026-12-17",
-   "date_fin": "2027-03-07",
-   "horaires": null,
-   "lieu": "Chemin des Cimes Alsace",
-   "commune": "Strasbourg",
-   "categorie": "Spectacle de lumières",
-   "prix": "À partir de 17,00 €",
-   "url": "https://feverup.com/m/810077",
    "description": null,
    "pays": "FR"
   },

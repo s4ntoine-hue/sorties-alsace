@@ -2,51 +2,12 @@
  "source": "saintlouis-tourisme",
  "nom": "Saint-Louis Tourisme",
  "pays": "FR",
- "lu_le": "2026-12-17",
+ "lu_le": "2026-12-18",
  "pages": [
   "https://www.saintlouis-tourisme.fr/sortir/agenda/ (pages 1 à 3 sur environ 65)"
  ],
  "note": "Couvre Saint-Louis Agglomération (Huningue, Hégenheim, Blotzheim, Kembs…). Le site propose aussi un filtre Bâle, Lörrach, Weil am Rhein.",
  "events": [
-  {
-   "titre": "Marché",
-   "date_debut": "2026-12-17",
-   "date_fin": null,
-   "horaires": "08h00",
-   "lieu": null,
-   "commune": "Saint-Louis",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-3/occ/1/",
-   "description": null,
-   "pays": "FR"
-  },
-  {
-   "titre": "Marché",
-   "date_debut": "2026-12-19",
-   "date_fin": null,
-   "horaires": "06h00",
-   "lieu": null,
-   "commune": "Saint-Louis",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-3/",
-   "description": null,
-   "pays": "FR"
-  },
-  {
-   "titre": "Marché",
-   "date_debut": "2026-12-17",
-   "date_fin": null,
-   "horaires": "08h00",
-   "lieu": null,
-   "commune": "Hégenheim",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-6/",
-   "description": null,
-   "pays": "FR"
-  },
   {
    "titre": "Marché",
    "date_debut": "2026-12-18",
@@ -87,19 +48,6 @@
    "pays": "FR"
   },
   {
-   "titre": "Marché de Noël",
-   "date_debut": "2026-12-18",
-   "date_fin": null,
-   "horaires": "16h00",
-   "lieu": null,
-   "commune": "Leymen",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-de-noel-5/",
-   "description": null,
-   "pays": "FR"
-  },
-  {
    "titre": "Marché",
    "date_debut": "2026-12-18",
    "date_fin": null,
@@ -113,9 +61,22 @@
    "pays": "FR"
   },
   {
+   "titre": "Marché",
+   "date_debut": "2026-12-19",
+   "date_fin": null,
+   "horaires": "06h00",
+   "lieu": null,
+   "commune": "Saint-Louis",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-3/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
    "titre": "Marché de Noël",
-   "date_debut": "2026-12-17",
-   "date_fin": "2026-12-20",
+   "date_debut": "2026-12-18",
+   "date_fin": "2026-12-21",
    "horaires": "11h00",
    "lieu": null,
    "commune": "Bâle",
@@ -126,28 +87,28 @@
    "pays": "CH"
   },
   {
+   "titre": "Marché de Noël",
+   "date_debut": "2026-12-18",
+   "date_fin": null,
+   "horaires": "16h00",
+   "lieu": null,
+   "commune": "Leymen",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-de-noel-5/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
    "titre": "Exposition « Aurora Király. Parcours de regards » – Fondation Fernet-Branca",
-   "date_debut": "2026-12-17",
-   "date_fin": "2026-12-20",
+   "date_debut": "2026-12-18",
+   "date_fin": "2026-12-21",
    "horaires": "12h00",
    "lieu": null,
    "commune": "Saint-Louis",
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-aurora-kiraly-parcours-de-regards-fondation-fernet-branca/",
-   "description": null,
-   "pays": "FR"
-  },
-  {
-   "titre": "Spectacle musical / Dîner-spectacle – Flashback",
-   "date_debut": "2026-12-17",
-   "date_fin": "2026-12-18",
-   "horaires": "19h30",
-   "lieu": null,
-   "commune": "Blotzheim",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/spectacle-musical-diner-spectacle-flashback/",
    "description": null,
    "pays": "FR"
   },
@@ -165,9 +126,22 @@
    "pays": "FR"
   },
   {
+   "titre": "Spectacle musical / Dîner-spectacle – Flashback",
+   "date_debut": "2026-12-18",
+   "date_fin": null,
+   "horaires": "19h30",
+   "lieu": null,
+   "commune": "Blotzheim",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/spectacle-musical-diner-spectacle-flashback/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
    "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Saint-Louis",
-   "date_debut": "2026-12-17",
-   "date_fin": "2026-12-19",
+   "date_debut": "2026-12-18",
+   "date_fin": "2026-12-21",
    "horaires": null,
    "lieu": null,
    "commune": "Saint-Louis",
@@ -179,8 +153,8 @@
   },
   {
    "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Huningue",
-   "date_debut": "2026-12-17",
-   "date_fin": "2026-12-19",
+   "date_debut": "2026-12-18",
+   "date_fin": "2026-12-20",
    "horaires": null,
    "lieu": null,
    "commune": "Huningue",
@@ -192,8 +166,8 @@
   },
   {
    "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Kembs",
-   "date_debut": "2026-12-17",
-   "date_fin": "2026-12-19",
+   "date_debut": "2026-12-18",
+   "date_fin": "2026-12-20",
    "horaires": null,
    "lieu": null,
    "commune": "Kembs",
@@ -205,8 +179,8 @@
   },
   {
    "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Sierentz",
-   "date_debut": "2026-12-17",
-   "date_fin": "2026-12-19",
+   "date_debut": "2026-12-18",
+   "date_fin": "2026-12-20",
    "horaires": null,
    "lieu": null,
    "commune": "Sierentz",
@@ -219,7 +193,7 @@
   {
    "titre": "Roller disco de Noël",
    "date_debut": "2026-12-19",
-   "date_fin": "2026-12-20",
+   "date_fin": "2026-12-21",
    "horaires": "14h00",
    "lieu": null,
    "commune": "Saint-Louis",
@@ -232,8 +206,8 @@
   {
    "titre": "Comédie musicale – Ghost",
    "date_debut": "2026-12-19",
-   "date_fin": null,
-   "horaires": "20h30",
+   "date_fin": "2026-12-20",
+   "horaires": "20h30 (19 déc.) ; 16h30 (20 déc.)",
    "lieu": null,
    "commune": "Hésingue",
    "categorie": null,
