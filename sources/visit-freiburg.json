@@ -2,7 +2,7 @@
  "source": "visit-freiburg",
  "nom": "Visit Freiburg",
  "pays": "DE",
- "lu_le": "2026-12-19",
+ "lu_le": "2026-12-20",
  "pages": [
   "https://visit.freiburg.de/fr/evenements/top-10-des-evenements"
  ],
@@ -10,9 +10,9 @@
  "events": [
   {
    "titre": "Marché de Noël de Freiburg",
-   "date_debut": "2026-12-19",
-   "date_fin": "2026-12-23",
-   "horaires": "10:00",
+   "date_debut": "2026-12-20",
+   "date_fin": "2026-12-24",
+   "horaires": "11:30",
    "lieu": "Vieille ville de Freiburg",
    "commune": "Freiburg im Breisgau",
    "categorie": null,
@@ -23,7 +23,7 @@
   },
   {
    "titre": "Circolo",
-   "date_debut": "2026-12-19",
+   "date_debut": "2026-12-20",
    "date_fin": null,
    "horaires": "15:00",
    "lieu": "Messe Freiburg - Nouvelle place de foire",
@@ -126,19 +126,6 @@
    "pays": "DE"
   },
   {
-   "titre": "MEIN FREIBURG MARATHON",
-   "date_debut": "2027-04-04",
-   "date_fin": null,
-   "horaires": "07:30",
-   "lieu": "Foire commerciale de Freiburg",
-   "commune": "Freiburg im Breisgau",
-   "categorie": null,
-   "prix": null,
-   "url": "https://visit.freiburg.de/fr/mon-marathon-de-freiburg",
-   "description": null,
-   "pays": "DE"
-  },
-  {
    "titre": "caravan live",
    "date_debut": "2027-09-30",
    "date_fin": null,
@@ -148,6 +135,19 @@
    "categorie": null,
    "prix": null,
    "url": "https://visit.freiburg.de/fr/caravan-live",
+   "description": null,
+   "pays": "DE"
+  },
+  {
+   "titre": "MEIN FREIBURG MARATHON",
+   "date_debut": "2027-04-04",
+   "date_fin": null,
+   "horaires": "07:30",
+   "lieu": "Foire commerciale de Freiburg",
+   "commune": "Freiburg im Breisgau",
+   "categorie": null,
+   "prix": null,
+   "url": "https://visit.freiburg.de/fr/mon-marathon-de-freiburg",
    "description": null,
    "pays": "DE"
   },
