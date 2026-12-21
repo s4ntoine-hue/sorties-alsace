@@ -2,7 +2,7 @@
  "source": "bs-ch",
  "nom": "Canton de Bâle-Ville",
  "pays": "CH",
- "lu_le": "2026-12-20",
+ "lu_le": "2026-12-21",
  "pages": [
   "https://www.bs.ch/veranstaltungen (pages 1 et 2 sur 46)"
  ],
@@ -10,7 +10,7 @@
  "events": [
   {
    "titre": "Basler Weihnacht",
-   "date_debut": "2026-12-20",
+   "date_debut": "2026-11-26",
    "date_fin": "2026-12-23",
    "horaires": "Ganztags",
    "lieu": "Münsterplatz",
@@ -23,7 +23,7 @@
   },
   {
    "titre": "Palazzo Colombino und Cirque Noël de Bâle",
-   "date_debut": "2026-12-20",
+   "date_debut": "2026-11-20",
    "date_fin": "2027-01-10",
    "horaires": "Ganztags",
    "lieu": "Rosentalanlage",
@@ -36,7 +36,7 @@
   },
   {
    "titre": "Sonderausstellung «Van Gogh, Hodler und ein Cabriolet»",
-   "date_debut": "2026-12-20",
+   "date_debut": "2026-09-19",
    "date_fin": "2027-02-07",
    "horaires": "Ganztags",
    "lieu": "Kunstmuseum",
@@ -79,7 +79,7 @@
    "date_fin": null,
    "horaires": "17:00 - 17:30 Uhr",
    "lieu": "Friedhof am Hörnli",
-   "commune": "Riehen",
+   "commune": "Bâle",
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/veranstaltungen/httpswwwbschbvdstadtgaertnerei-5",

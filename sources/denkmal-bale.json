@@ -2,11 +2,63 @@
  "source": "denkmal-bale",
  "nom": "Denkmal (concerts et soirées à Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-20",
+ "lu_le": "2026-12-21",
  "pages": [
   "https://denkmal.org/fr/basel/<AAAA-MM-JJ> (une page par jour : lire aujourd'hui + 6 jours)"
  ],
  "events": [
+  {
+   "titre": "Klassik Sterne A Cappella",
+   "date_debut": "2026-12-27",
+   "date_fin": null,
+   "horaires": "19:00",
+   "lieu": "Don Bosco",
+   "commune": "Bâle",
+   "categorie": "klassik",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-27/c2641f41-4840-4577-87e3-b48079eb7783",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Jubiläumskonzert: 40 Jahre Kolsimcha",
+   "date_debut": "2026-12-27",
+   "date_fin": null,
+   "horaires": "17:00",
+   "lieu": "Fauteuil",
+   "commune": "Bâle",
+   "categorie": "klezmer,jazz,klassik",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-27/c49c7883-ad49-42a7-a23a-92f66dd8775d",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Babykonzerte Basel",
+   "date_debut": "2026-12-27",
+   "date_fin": null,
+   "horaires": "11:00",
+   "lieu": "Geburtshaus Matthea",
+   "commune": "Bâle",
+   "categorie": "klassik",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-27/36bcc79d-fb6c-4152-bb30-a059ad169d59",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Solé",
+   "date_debut": "2026-12-27",
+   "date_fin": null,
+   "horaires": "16:00 - 22:00",
+   "lieu": "Heimat",
+   "commune": "Bâle",
+   "categorie": "house,latin,balearic",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-27/820c0ff0-8d19-42f8-be3a-d2b0c0093786",
+   "description": null,
+   "pays": "CH"
+  },
   {
    "titre": "Gayties: DJ Noxeema Jackson",
    "date_debut": "2026-12-26",
