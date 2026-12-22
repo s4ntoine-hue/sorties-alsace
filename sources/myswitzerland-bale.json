@@ -2,7 +2,7 @@
  "source": "myswitzerland-bale",
  "nom": "MySwitzerland (Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-21",
+ "lu_le": "2026-12-22",
  "pages": [
   "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/manifestations-rechercher/-/bale/ (page 1 sur 12, puis ?p=N)"
  ],
@@ -31,7 +31,7 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/wildlife-photographer-of-the-year/",
-   "description": "Découvrez 100 photographies naturalistes primées au Musée d'histoire naturelle de Bâle.",
+   "description": null,
    "pays": "CH"
   },
   {
@@ -78,7 +78,7 @@
    "date_debut": "2026-11-26",
    "date_fin": "2026-12-23",
    "horaires": null,
-   "lieu": null,
+   "lieu": "Kleinbasel",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
@@ -126,19 +126,6 @@
    "pays": "CH"
   },
   {
-   "titre": "Babykonzerte Basel",
-   "date_debut": "2026-12-27",
-   "date_fin": "2027-04-25",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/babykonzerte-basel/",
-   "description": null,
-   "pays": "CH"
-  },
-  {
    "titre": "Basel auf dem Teller – Kulinarische Stadtgeschichte(n)",
    "date_debut": "2026-05-23",
    "date_fin": "2027-03-21",
@@ -182,24 +169,24 @@
    "date_debut": "2026-11-28",
    "date_fin": "2026-12-23",
    "horaires": null,
-   "lieu": "Haus zum Kirschgarten",
+   "lieu": null,
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/zauberhof-haus-zum-kirschgarten-le-jardin-des-contes/",
-   "description": "Au « Zauberhof Haus zum Kirschgarten », les histoires prennent vie.",
+   "description": null,
    "pays": "CH"
   },
   {
-   "titre": "Die Impronauten",
-   "date_debut": "2026-12-22",
-   "date_fin": "2027-06-01",
+   "titre": "Christoph Voy \"My Degeneration\"",
+   "date_debut": "2026-11-14",
+   "date_fin": "2027-01-09",
    "horaires": null,
    "lieu": null,
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/die-impronauten/",
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/christoph-voy-my-degeneration/",
    "description": null,
    "pays": "CH"
   },
@@ -213,7 +200,7 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/marche-ephemere-de-cadeaux/",
-   "description": "Le soir, un DJ donnera le coup d'envoi des fêtes de Noël.",
+   "description": null,
    "pays": "CH"
   },
   {
@@ -230,19 +217,6 @@
    "pays": "CH"
   },
   {
-   "titre": "Basel Lametta und Co. – Stadtführung zu Basler Weihnachtstraditionen",
-   "date_debut": "2026-12-23",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/basel-lametta-und-co-stadtfuehrung-zu-basler-weihnachtstraditionen/",
-   "description": null,
-   "pays": "CH"
-  },
-  {
    "titre": "Les témoins oculistes. Der Sehsinn in der Kunst",
    "date_debut": "2026-12-02",
    "date_fin": "2027-05-05",
@@ -252,19 +226,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/les-temoins-oculistes-der-sehsinn-in-der-kunst/",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Christoph Voy \"My Degeneration\"",
-   "date_debut": "2026-11-14",
-   "date_fin": "2027-01-09",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/christoph-voy-my-degeneration/",
    "description": null,
    "pays": "CH"
   },
@@ -295,15 +256,15 @@
    "pays": "CH"
   },
   {
-   "titre": "Fauteuil-Komödie - Heimspiel",
-   "date_debut": "2026-12-15",
-   "date_fin": "2027-05-15",
+   "titre": "«Nächstes Jahr in Krakau!» – Vernissage",
+   "date_debut": "2026-11-22",
+   "date_fin": "2027-01-31",
    "horaires": null,
    "lieu": null,
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fauteuil-komoedie-heimspiel/",
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/naechstes-jahr-in-krakau-vernissage/",
    "description": null,
    "pays": "CH"
   },
@@ -321,28 +282,15 @@
    "pays": "CH"
   },
   {
-   "titre": "Thomas Scheytt - Piano Solo",
-   "date_debut": "2026-12-26",
-   "date_fin": null,
+   "titre": "Fauteuil-Komödie - Heimspiel",
+   "date_debut": "2026-12-15",
+   "date_fin": "2027-05-15",
    "horaires": null,
    "lieu": null,
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/thomas-scheytt-piano-solo/",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Ü30-Party (Club-Edition)",
-   "date_debut": "2026-12-26",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": "Sudhaus Basel",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/ue30party-basel-clubedition/",
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fauteuil-komoedie-heimspiel/",
    "description": null,
    "pays": "CH"
   },
@@ -360,32 +308,6 @@
    "pays": "CH"
   },
   {
-   "titre": "«Nächstes Jahr in Krakau!» – Vernissage",
-   "date_debut": "2026-11-22",
-   "date_fin": "2027-01-31",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/naechstes-jahr-in-krakau-vernissage/",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "BailAsun AFTERNOON SOCIAL BASEL",
-   "date_debut": "2026-12-27",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bailasun-afternoon-social-basel/",
-   "description": "We give you roots to grow and space to bloom.",
-   "pays": "CH"
-  },
-  {
    "titre": "Fauteuil-Märchenbühne - Dschungelbuch",
    "date_debut": "2026-12-12",
    "date_fin": "2027-02-28",
@@ -395,6 +317,19 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/fauteuil-maerchenbuehne-dschungelbuch/",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Babykonzerte Basel",
+   "date_debut": "2026-12-27",
+   "date_fin": "2027-04-25",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/babykonzerte-basel/",
    "description": null,
    "pays": "CH"
   },
@@ -435,6 +370,84 @@
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/klassik-sterne-a-cappella-winter-tales/",
    "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Nuit de la danse40",
+   "date_debut": "2026-10-10",
+   "date_fin": "2027-06-12",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/nuit-de-la-danse40-1/",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Die Impronauten",
+   "date_debut": "2026-12-22",
+   "date_fin": "2027-06-01",
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/die-impronauten/",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Basel Lametta und Co. – Stadtführung zu Basler Weihnachtstraditionen",
+   "date_debut": "2026-12-23",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/basel-lametta-und-co-stadtfuehrung-zu-basler-weihnachtstraditionen/",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Thomas Scheytt - Piano Solo",
+   "date_debut": "2026-12-26",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/thomas-scheytt-piano-solo/",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Ü30-Party (Club-Edition)",
+   "date_debut": "2026-12-26",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": "Sudhaus Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/ue30party-basel-clubedition/",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "BailAsun AFTERNOON SOCIAL BASEL",
+   "date_debut": "2026-12-27",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/bailasun-afternoon-social-basel/",
+   "description": "We give you roots to grow and space to bloom.",
    "pays": "CH"
   },
   {
@@ -512,19 +525,6 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/silvesterkonzert-orgel-trifft-harfe/",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Cirque Noël de Bâle 2026",
-   "date_debut": "2026-12-21",
-   "date_fin": "2026-12-29",
-   "horaires": null,
-   "lieu": null,
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.myswitzerland.com/fr-fr/decouvrir/manifestations/cirque-noel-de-bale-2026/",
    "description": null,
    "pays": "CH"
   },

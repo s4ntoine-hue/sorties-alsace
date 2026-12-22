@@ -2,11 +2,63 @@
  "source": "denkmal-bale",
  "nom": "Denkmal (concerts et soirées à Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-21",
+ "lu_le": "2026-12-22",
  "pages": [
   "https://denkmal.org/fr/basel/<AAAA-MM-JJ> (une page par jour : lire aujourd'hui + 6 jours)"
  ],
  "events": [
+  {
+   "titre": "Klassik Sterne A Cappella",
+   "date_debut": "2026-12-28",
+   "date_fin": null,
+   "horaires": "19h",
+   "lieu": "Don Bosco",
+   "commune": "Bâle",
+   "categorie": "klassik",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-28/eb034e5f-3465-4ff1-be3b-694c14028519",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Jubiläumskonzert: 40 Jahre Kolsimcha",
+   "date_debut": "2026-12-28",
+   "date_fin": null,
+   "horaires": "20h",
+   "lieu": "Fauteuil",
+   "commune": "Bâle",
+   "categorie": "klezmer, jazz, klassik",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-28/89b22dee-ac7b-46a0-8545-b57dda98aae2",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Wir feiern die Legende und stossen gemeinsam ab",
+   "date_debut": "2026-12-28",
+   "date_fin": null,
+   "horaires": "19h - 1h",
+   "lieu": "Irrsinn Bar",
+   "commune": "Bâle",
+   "categorie": "metal",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-28/dc9220df-dcc7-49a2-a006-3fd6f0124a7c",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "A. Alavi Shows' Gospel According to the Devil: Sandro Corbat, Philipp Gut, Cedric Vogel, Amin Alavi",
+   "date_debut": "2026-12-28",
+   "date_fin": null,
+   "horaires": "21h",
+   "lieu": "Renée",
+   "commune": "Bâle",
+   "categorie": "metal, gospel",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-28/0b857f29-ee9b-4078-889d-98ee48991900",
+   "description": null,
+   "pays": "CH"
+  },
   {
    "titre": "Klassik Sterne A Cappella",
    "date_debut": "2026-12-27",
@@ -316,19 +368,6 @@
    "categorie": "house, techno",
    "prix": null,
    "url": "https://denkmal.org/fr/basel/2026-12-23/d6777aa2-43d3-48fd-b514-61f801fe6493",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Jazz for Peace: Carlo Muscat Quartet",
-   "date_debut": "2026-12-21",
-   "date_fin": null,
-   "horaires": "19h",
-   "lieu": "Markthalle",
-   "commune": "Bâle",
-   "categorie": "jazz",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-21/d3f349b9-6e74-4d09-a6fe-0c4b6a1657ae",
    "description": null,
    "pays": "CH"
   }

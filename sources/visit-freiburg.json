@@ -2,7 +2,7 @@
  "source": "visit-freiburg",
  "nom": "Visit Freiburg",
  "pays": "DE",
- "lu_le": "2026-12-21",
+ "lu_le": "2026-12-22",
  "pages": [
   "https://visit.freiburg.de/fr/evenements/top-10-des-evenements"
  ],
@@ -10,7 +10,7 @@
  "events": [
   {
    "titre": "Marché de Noël de Freiburg",
-   "date_debut": "2026-12-21",
+   "date_debut": "2026-12-22",
    "date_fin": null,
    "horaires": "10:00",
    "lieu": "Vieille ville de Freiburg",
@@ -31,6 +31,45 @@
    "categorie": null,
    "prix": null,
    "url": "https://visit.freiburg.de/fr/circolo-2026-freiburgs-weihnachts-circus",
+   "description": null,
+   "pays": "DE"
+  },
+  {
+   "titre": "Orchestre baroque de Freiburg : Mozart. Les trois dernières symphonies",
+   "date_debut": "2027-01-17",
+   "date_fin": null,
+   "horaires": "19:00",
+   "lieu": "Konzerthaus Freiburg (Salle de concerts)",
+   "commune": "Freiburg im Breisgau",
+   "categorie": null,
+   "prix": null,
+   "url": "https://visit.freiburg.de/fr/freiburger-barockorchester-mozart-die-drei-letzten-sinfonien",
+   "description": null,
+   "pays": "DE"
+  },
+  {
+   "titre": "Anna Netrebko",
+   "date_debut": "2027-01-19",
+   "date_fin": null,
+   "horaires": "20:00",
+   "lieu": "Konzerthaus Freiburg (Salle de concerts)",
+   "commune": "Freiburg im Breisgau",
+   "categorie": null,
+   "prix": null,
+   "url": "https://visit.freiburg.de/fr/anna-netrebko",
+   "description": null,
+   "pays": "DE"
+  },
+  {
+   "titre": "Harald Lesch et les quatre saisons dans le changement climatique",
+   "date_debut": "2027-01-24",
+   "date_fin": null,
+   "horaires": "11:00",
+   "lieu": "Konzerthaus Freiburg (Salle de concerts)",
+   "commune": "Freiburg im Breisgau",
+   "categorie": null,
+   "prix": null,
+   "url": "https://visit.freiburg.de/fr/harald-lesch-und-die-vier-jahreszeiten-im-klimawandel",
    "description": null,
    "pays": "DE"
   },
@@ -70,7 +109,7 @@
    "categorie": null,
    "prix": null,
    "url": "https://visit.freiburg.de/fr/friburger-fasnet",
-   "description": "Lorsque le carnaval de Freiburg plonge la ville dans un océan de couleurs loufoques, l'ambiance est à la fête.",
+   "description": null,
    "pays": "DE"
   },
   {
@@ -83,7 +122,7 @@
    "categorie": null,
    "prix": null,
    "url": "https://visit.freiburg.de/fr/strassenfasnet",
-   "description": "Lorsque le carnaval de Freiburg plonge la ville dans un océan de couleurs loufoques, l'ambiance est à la fête.",
+   "description": null,
    "pays": "DE"
   },
   {
@@ -96,7 +135,7 @@
    "categorie": null,
    "prix": null,
    "url": "https://visit.freiburg.de/fr/grosser-fasnetmendigumzug",
-   "description": "Lorsque le carnaval de Freiburg plonge la ville dans un océan de couleurs loufoques, l'ambiance est à la fête.",
+   "description": null,
    "pays": "DE"
   },
   {
@@ -126,19 +165,6 @@
    "pays": "DE"
   },
   {
-   "titre": "caravan live",
-   "date_debut": "2027-09-30",
-   "date_fin": null,
-   "horaires": "10:00",
-   "lieu": "Foire commerciale de Freiburg",
-   "commune": "Freiburg im Breisgau",
-   "categorie": null,
-   "prix": null,
-   "url": "https://visit.freiburg.de/fr/caravan-live",
-   "description": null,
-   "pays": "DE"
-  },
-  {
    "titre": "MEIN FREIBURG MARATHON",
    "date_debut": "2027-04-04",
    "date_fin": null,
@@ -148,6 +174,19 @@
    "categorie": null,
    "prix": null,
    "url": "https://visit.freiburg.de/fr/mon-marathon-de-freiburg",
+   "description": null,
+   "pays": "DE"
+  },
+  {
+   "titre": "caravan live",
+   "date_debut": "2027-09-30",
+   "date_fin": null,
+   "horaires": "10:00",
+   "lieu": "Foire commerciale de Freiburg",
+   "commune": "Freiburg im Breisgau",
+   "categorie": null,
+   "prix": null,
+   "url": "https://visit.freiburg.de/fr/caravan-live",
    "description": null,
    "pays": "DE"
   },
