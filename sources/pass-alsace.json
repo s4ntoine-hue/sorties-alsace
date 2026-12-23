@@ -1,25 +1,12 @@
 {
  "source": "pass-alsace",
  "nom": "Pass'Alsace",
- "lu_le": "2026-12-22",
+ "lu_le": "2026-12-23",
  "pages": [
   "https://www.pass-alsace.com/agenda-des-evenements (pages 1 à 4)"
  ],
  "note": "12 événements Halloween déjà terminés (fin au 01/11/2026) écartés.",
  "events": [
-  {
-   "titre": "Visite guidée : Des jouets sous le sapin",
-   "date_debut": "2026-12-22",
-   "date_fin": null,
-   "horaires": "08:00",
-   "lieu": "Musée Du Jouet De Colmar",
-   "commune": "Colmar",
-   "categorie": "Visite guidée",
-   "prix": null,
-   "url": "https://www.pass-alsace.com/fr/evenement/1269-visite-guidee-des-jouets-sous-le-sapin",
-   "description": null,
-   "pays": "FR"
-  },
   {
    "titre": "Un froid de canard",
    "date_debut": "2026-12-02",
@@ -43,6 +30,32 @@
    "categorie": "En famille, Festivités de Noël",
    "prix": null,
    "url": "https://www.pass-alsace.com/fr/evenement/1307-la-legende-du-sapin",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "La forge en action !",
+   "date_debut": "2026-12-23",
+   "date_fin": null,
+   "horaires": "14:00",
+   "lieu": "Maison Rurale de l’Outre-Forêt",
+   "commune": "Kutzenhausen",
+   "categorie": "Festivités de Noël",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1333-la-forge-en-action",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "25 ans de gourmandises – 25 nuances de spécialités alsaciennes",
+   "date_debut": "2026-12-01",
+   "date_fin": "2026-12-24",
+   "horaires": null,
+   "lieu": "La Maison du Pain d’Alsace",
+   "commune": "Sélestat",
+   "categorie": "Festivités de Noël",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1299-25-ans-de-gourmandises-25-nuances-de-specialites-alsaciennes",
    "description": null,
    "pays": "FR"
   },
@@ -73,6 +86,19 @@
    "pays": "FR"
   },
   {
+   "titre": "Un Noël d’autrefois",
+   "date_debut": "2026-12-20",
+   "date_fin": "2026-12-27",
+   "horaires": null,
+   "lieu": "Maison Rurale de l’Outre-Forêt",
+   "commune": "Kutzenhausen",
+   "categorie": "Festivités de Noël",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1335-un-noel-d-autrefois",
+   "description": null,
+   "pays": "FR"
+  },
+  {
    "titre": "Découverte des légendes et contes d’Alsace en musique avec le Trio Jumble",
    "date_debut": "2026-12-27",
    "date_fin": null,
@@ -82,6 +108,32 @@
    "categorie": "Festivités de Noël",
    "prix": null,
    "url": "https://www.pass-alsace.com/fr/evenement/1297-decouverte-des-legendes-et-contes-d-alsace-en-musique-avec-le-trio-jumble",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Ateliers Sucettes de Noël",
+   "date_debut": "2026-12-29",
+   "date_fin": null,
+   "horaires": "14:00",
+   "lieu": "Le Musée du Verre",
+   "commune": "Meisenthal",
+   "categorie": "Festivités de Noël",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1339-ateliers-sucettes-de-noel",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Visite guidée \"L'Histoire à la lampe torche\"",
+   "date_debut": "2026-12-29",
+   "date_fin": null,
+   "horaires": "18:00",
+   "lieu": "Mémorial Alsace-Moselle",
+   "commune": "Schirmeck",
+   "categorie": "Mémoire, Visite guidée",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1343-visite-guidee-l-histoire-a-la-lampe-torche",
    "description": null,
    "pays": "FR"
   },
@@ -99,6 +151,19 @@
    "pays": "FR"
   },
   {
+   "titre": "Visite guidée jeune public \"Jean ou Hans, quelle histoire !\"",
+   "date_debut": "2026-12-30",
+   "date_fin": null,
+   "horaires": "11:00",
+   "lieu": "Mémorial Alsace-Moselle",
+   "commune": "Schirmeck",
+   "categorie": "Animation ponctuelle",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1344-visite-guidee-jeune-public-jean-ou-hans-quelle-histoire",
+   "description": null,
+   "pays": "FR"
+  },
+  {
    "titre": "Atelier - Un photophore de la paix",
    "date_debut": "2026-12-23",
    "date_fin": "2026-12-30",
@@ -108,6 +173,45 @@
    "categorie": "Pour les enfants",
    "prix": null,
    "url": "https://www.pass-alsace.com/fr/evenement/1304-atelier-un-photophore-de-la-paix",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Ateliers « Ambiance de paix »",
+   "date_debut": "2026-12-23",
+   "date_fin": "2026-12-30",
+   "horaires": null,
+   "lieu": "CENTRE SCHWEITZER – Dans les pas du Prix Nobel de la paix",
+   "commune": "Kaysersberg-Vignoble",
+   "categorie": "Pour les enfants",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1348-ateliers-ambiance-de-paix",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Flocon fractal",
+   "date_debut": "2026-12-26",
+   "date_fin": "2026-12-30",
+   "horaires": null,
+   "lieu": "Le Vaisseau",
+   "commune": "Strasbourg",
+   "categorie": "Pour les enfants",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1346-flocon-fractal",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Bretzel du Nouvel An",
+   "date_debut": "2026-12-30",
+   "date_fin": null,
+   "horaires": "14:00",
+   "lieu": "Maison Rurale de l’Outre-Forêt",
+   "commune": "Kutzenhausen",
+   "categorie": "Festivités de Noël",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1336-bretzel-du-nouvel-an",
    "description": null,
    "pays": "FR"
   },
@@ -134,6 +238,19 @@
    "categorie": "Festivités de Noël",
    "prix": null,
    "url": "https://www.pass-alsace.com/fr/evenement/1332-une-visite-atelier-pour-retrouver-les-jouets-caches-du-pere-noel",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Exposition « Un Noël conté »",
+   "date_debut": "2026-11-29",
+   "date_fin": "2026-12-31",
+   "horaires": null,
+   "lieu": "Maison Rurale de l’Outre-Forêt",
+   "commune": "Kutzenhausen",
+   "categorie": "Festivités de Noël",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1334-exposition-un-noel-conte",
    "description": null,
    "pays": "FR"
   },
@@ -177,6 +294,32 @@
    "pays": "FR"
   },
   {
+   "titre": "Film 3D: Passeport pour la Lune",
+   "date_debut": "2026-10-03",
+   "date_fin": "2027-01-02",
+   "horaires": null,
+   "lieu": "Le Vaisseau",
+   "commune": "Strasbourg",
+   "categorie": "Pour les enfants",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1345-film-3d-passeport-pour-la-lune",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Visites guidées pendant les vacances de Noël",
+   "date_debut": "2026-12-19",
+   "date_fin": "2027-01-03",
+   "horaires": null,
+   "lieu": "Musée Lalique",
+   "commune": "Wingen-sur-Moder",
+   "categorie": "Festivités de Noël",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1338-visites-guidees-pendant-les-vacances-de-noel",
+   "description": null,
+   "pays": "FR"
+  },
+  {
    "titre": "L’Écomusée d’Alsace fête Noël",
    "date_debut": "2026-12-04",
    "date_fin": "2027-01-03",
@@ -199,6 +342,32 @@
    "categorie": "Festivités de Noël",
    "prix": null,
    "url": "https://www.pass-alsace.com/fr/evenement/1321-l-arrivee-des-rois-mages",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Une galerie sur les traditions de Noël en Alsace",
+   "date_debut": "2026-11-28",
+   "date_fin": "2027-01-03",
+   "horaires": null,
+   "lieu": "Musée Lalique",
+   "commune": "Wingen-sur-Moder",
+   "categorie": "Festivités de Noël",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1337-une-galerie-sur-les-traditions-de-noel-en-alsace",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "En quête de friandises",
+   "date_debut": "2026-12-26",
+   "date_fin": "2027-01-03",
+   "horaires": null,
+   "lieu": "Le Musée du Verre",
+   "commune": "Meisenthal",
+   "categorie": "Festivités de Noël",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1340-en-quete-de-friandises",
    "description": null,
    "pays": "FR"
   },
@@ -229,6 +398,32 @@
    "pays": "FR"
   },
   {
+   "titre": "Chasse aux trésors de Noël: A la découverte de l'Eclat d'Andlau",
+   "date_debut": "2026-11-25",
+   "date_fin": "2027-01-06",
+   "horaires": null,
+   "lieu": "la Seigneurie",
+   "commune": "Andlau",
+   "categorie": "En famille",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1347-chasse-aux-tresors-de-noel-a-la-decouverte-de-l-eclat-d-andlau",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Saint-Louis, une histoire royale",
+   "date_debut": "2026-12-01",
+   "date_fin": "2027-03-21",
+   "horaires": null,
+   "lieu": "La Grande Place – Musée du Cristal de Saint-Louis",
+   "commune": "Saint-Louis-lès-Bitche",
+   "categorie": "Exposition temporaire",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1342-saint-louis-une-histoire-royale",
+   "description": null,
+   "pays": "FR"
+  },
+  {
    "titre": "Talents Contemporains 14e édition – Traversées",
    "date_debut": "2027-01-16",
    "date_fin": "2027-05-02",
@@ -251,6 +446,19 @@
    "categorie": "Autour des animaux, Exposition temporaire",
    "prix": null,
    "url": "https://www.pass-alsace.com/fr/evenement/1251-biodivercite-les-animaux-de-la-ville",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Exposition « La mémoire des routes » à La Grande Place, musée Saint-Louis,",
+   "date_debut": "2026-10-30",
+   "date_fin": "2027-05-23",
+   "horaires": null,
+   "lieu": "La Grande Place – Musée du Cristal de Saint-Louis",
+   "commune": "Saint-Louis-lès-Bitche",
+   "categorie": "Exposition temporaire",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1341-exposition-la-memoire-des-routes-a-la-grande-place-musee-saint-louis",
    "description": null,
    "pays": "FR"
   },
