@@ -2,24 +2,11 @@
  "source": "bs-ch-grands",
  "nom": "Bâle – grands événements",
  "pays": "CH",
- "lu_le": "2026-12-23",
+ "lu_le": "2026-12-24",
  "pages": [
   "https://www.bs.ch/fr/schwerpunkte/portrait/evenements-bale"
  ],
  "events": [
-  {
-   "titre": "Noël à Bâle",
-   "date_debut": "2026-11-26",
-   "date_fin": "2026-12-23",
-   "horaires": null,
-   "lieu": "Münsterplatz",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.bs.ch/fr/evenements/noel-bale",
-   "description": "Découvrez Bâle dans l’atmosphère magique de Noël, avec des marchés de Noël animés et de nombreux évènements de Noël.",
-   "pays": "CH"
-  },
   {
    "titre": "Palazzo Colombino und Cirque Noël de Bâle",
    "date_debut": "2026-11-20",
@@ -43,7 +30,7 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/fr/evenements/vogel-gryff",
-   "description": "Les trois sociétés d’honneur du Petit-Bâle célèbrent le «Vogel Gryff» avec un cortège et des danses traditionnelles.",
+   "description": "Les trois sociétés d'honneur du Petit-Bâle célèbrent le «Vogel Gryff» avec un cortège et des danses traditionnelles.",
    "pays": "CH"
   },
   {

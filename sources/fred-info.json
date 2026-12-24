@@ -2,7 +2,7 @@
  "source": "fred-info",
  "nom": "FRED (transfrontalier)",
  "pays": "DE",
- "lu_le": "2026-12-23",
+ "lu_le": "2026-12-24",
  "pages": [
   "https://fred.info/fr/evenements/"
  ],
@@ -13,7 +13,7 @@
    "date_debut": "2026-12-04",
    "date_fin": "2027-01-15",
    "horaires": "14:00 - 20:00",
-   "lieu": "39 quai des bateliers, 67000 Strasbourg",
+   "lieu": "39 quai des bateliers",
    "commune": "Strasbourg",
    "categorie": null,
    "prix": null,

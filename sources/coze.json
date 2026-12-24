@@ -1,15 +1,28 @@
 {
  "source": "coze",
  "nom": "Coze",
- "lu_le": "2026-12-23",
+ "lu_le": "2026-12-24",
  "pages": [
   "https://www.coze.fr/agenda/",
   "https://www.coze.fr/agenda/?paged=2"
  ],
  "events": [
   {
+   "titre": "VAULT-Club — House / Tech-house / Techno",
+   "date_debut": "2026-12-24",
+   "date_fin": null,
+   "horaires": "Journée",
+   "lieu": "VAULT",
+   "commune": "Mulhouse",
+   "categorie": "Concert",
+   "prix": "10 €",
+   "url": "https://www.coze.fr/agenda/vault-club-house-tech-house-techno/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
    "titre": "Visites guidées pendant les vacances de Noël",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "Journée",
    "lieu": "Musée Lalique",
@@ -22,7 +35,7 @@
   },
   {
    "titre": "Marché OFF",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "Journée",
    "lieu": null,
@@ -34,8 +47,21 @@
    "pays": "FR"
   },
   {
+   "titre": "L’Écomusée d’Alsace fête Noël",
+   "date_debut": "2026-12-24",
+   "date_fin": null,
+   "horaires": "10h00",
+   "lieu": "Écomusée d'Alsace",
+   "commune": "Ungersheim",
+   "categorie": "Autre",
+   "prix": "14 €",
+   "url": "https://www.coze.fr/agenda/lecomusee-dalsace-fete-noel/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
    "titre": "Marché de Noël au Cœur des Montagnes",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "10h00",
    "lieu": "Place du marché",
@@ -48,7 +74,7 @@
   },
   {
    "titre": "Les chalets du marché de Noël",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "10h00",
    "lieu": null,
@@ -61,7 +87,7 @@
   },
   {
    "titre": "Le marché de Noël des lutins",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "10h00",
    "lieu": null,
@@ -74,7 +100,7 @@
   },
   {
    "titre": "Marché de Noël de la Gastronomie et de l’Artisanat",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "10h00",
    "lieu": null,
@@ -86,34 +112,8 @@
    "pays": "FR"
   },
   {
-   "titre": "Marché de Noël authentique",
-   "date_debut": "2026-12-23",
-   "date_fin": null,
-   "horaires": "10h00",
-   "lieu": null,
-   "commune": "Eguisheim",
-   "categorie": "Marché de Noël",
-   "prix": "Gratuit",
-   "url": "https://www.coze.fr/agenda/marche-de-noel-authentique/",
-   "description": null,
-   "pays": "FR"
-  },
-  {
-   "titre": "Heure du conte",
-   "date_debut": "2026-12-23",
-   "date_fin": null,
-   "horaires": "10h30",
-   "lieu": "Médiathèque Simone Veil",
-   "commune": "Illkirch-Graffenstaden",
-   "categorie": "Famille",
-   "prix": "Gratuit",
-   "url": "https://www.coze.fr/agenda/heure-du-conte-11/",
-   "description": null,
-   "pays": "FR"
-  },
-  {
    "titre": "Soupe Étoilée 2026 – la 14e édition",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "10h30",
    "lieu": "Place Kléber",
@@ -125,8 +125,21 @@
    "pays": "FR"
   },
   {
+   "titre": "LA VIEILLE BOÎTE DE MONSIEUR WALTER",
+   "date_debut": "2026-12-24",
+   "date_fin": null,
+   "horaires": "11h00",
+   "lieu": "L'Espace K",
+   "commune": "Strasbourg",
+   "categorie": "Famille",
+   "prix": "14 €",
+   "url": "https://www.coze.fr/agenda/la-veille-boite-de-monsieur-walter/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
    "titre": "Marchés de Noël",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "11h00",
    "lieu": null,
@@ -139,7 +152,7 @@
   },
   {
    "titre": "Marché de Noël de Mulhouse",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "11h00",
    "lieu": "Place de la Réunion",
@@ -152,7 +165,7 @@
   },
   {
    "titre": "Marché de Noël – Place des Dominicains",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "11h00",
    "lieu": "Place des Dominicains",
@@ -165,7 +178,7 @@
   },
   {
    "titre": "Marché de Noël – Place de l’Ancienne Douane",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "11h00",
    "lieu": "Place de l'Ancienne Douane",
@@ -178,7 +191,7 @@
   },
   {
    "titre": "Marché de Noël du Coeur de Mulhouse",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "11h00",
    "lieu": "Place de la Concorde",
@@ -191,7 +204,7 @@
   },
   {
    "titre": "Le ciel autour de Noël",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "11h30",
    "lieu": "Planétarium",
@@ -204,7 +217,7 @@
   },
   {
    "titre": "Bts World Tour ‘Arirang’ In Kaohsiung & Jakarta – Live Viewing",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "11h45",
    "lieu": "Cinéma Vox",
@@ -217,7 +230,7 @@
   },
   {
    "titre": "Marché de Noël du Musée de l’Impression sur Etoffes",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "13h00",
    "lieu": "Musée de l'Impression sur Etoffes",
@@ -230,7 +243,7 @@
   },
   {
    "titre": "Lanterne Magique",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "14h00",
    "lieu": "Riverhin",
@@ -243,7 +256,7 @@
   },
   {
    "titre": "Exposition collective | NEO-ANALOG",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "14h00",
    "lieu": "Stimultania",
@@ -255,21 +268,8 @@
    "pays": "FR"
   },
   {
-   "titre": "Une photographe révélée",
-   "date_debut": "2026-12-23",
-   "date_fin": null,
-   "horaires": "14h00",
-   "lieu": "La Chambre",
-   "commune": "Strasbourg",
-   "categorie": "Expo",
-   "prix": "Gratuit",
-   "url": "https://www.coze.fr/agenda/une-photographe-revelee/",
-   "description": null,
-   "pays": "FR"
-  },
-  {
    "titre": "Marché de Noël de Thann : l’esprit heimelig",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": null,
    "horaires": "14h00",
    "lieu": null,
@@ -281,23 +281,23 @@
    "pays": "FR"
   },
   {
-   "titre": "L’Écomusée d’Alsace fête Noël",
-   "date_debut": "2026-12-23",
+   "titre": "Film Indien : King",
+   "date_debut": "2026-12-24",
    "date_fin": null,
-   "horaires": "14h30",
-   "lieu": "Écomusée d'Alsace",
-   "commune": "Ungersheim",
+   "horaires": "14h00",
+   "lieu": "Cinéma Vox",
+   "commune": "Strasbourg",
    "categorie": "Autre",
-   "prix": "14 €",
-   "url": "https://www.coze.fr/agenda/lecomusee-dalsace-fete-noel/",
+   "prix": null,
+   "url": "https://www.coze.fr/agenda/film-indien-king/",
    "description": null,
    "pays": "FR"
   },
   {
    "titre": "Biodivercité. Les animaux de la ville",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": "2026-12-31",
-   "horaires": "9h00 - 18h00",
+   "horaires": null,
    "lieu": "Musée Zoologique",
    "commune": "Strasbourg",
    "categorie": "Exposition",
@@ -308,9 +308,9 @@
   },
   {
    "titre": "ZOOM. VISAGES ET ŒUVRES DE LA COLLECTION WÜRTH",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": "2027-01-10",
-   "horaires": "10h00 - 17h00",
+   "horaires": null,
    "lieu": "Musée Würth",
    "commune": "Erstein",
    "categorie": "Exposition",
@@ -321,9 +321,9 @@
   },
   {
    "titre": "4026 – Des jouets éternels ?",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": "2027-01-04",
-   "horaires": "10h00 - 17h00",
+   "horaires": null,
    "lieu": "Musée du Jouet",
    "commune": "Colmar",
    "categorie": "Exposition",
@@ -334,9 +334,9 @@
   },
   {
    "titre": "Exposition temporaire : L’électricité s’affiche",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": "2027-05-08",
-   "horaires": "10h00 - 18h00",
+   "horaires": null,
    "lieu": "Musée EDF Electropolis",
    "commune": "Mulhouse",
    "categorie": "Exposition",
@@ -347,9 +347,9 @@
   },
   {
    "titre": "Fais péter les ouates",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": "2026-12-31",
-   "horaires": "10h00 - 18h00",
+   "horaires": null,
    "lieu": "Médiathèque Olympe de Gouges",
    "commune": "Strasbourg",
    "categorie": "Exposition",
@@ -360,8 +360,8 @@
   },
   {
    "titre": "Exposition Thanatos Illuminé",
-   "date_debut": "2026-12-23",
-   "date_fin": "2026-12-24",
+   "date_debut": "2026-12-24",
+   "date_fin": null,
    "horaires": "13h00 - 19h00",
    "lieu": "Galerie Wyrd",
    "commune": "Strasbourg",
@@ -373,9 +373,9 @@
   },
   {
    "titre": "Àla gloire de l’objet",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": "2027-01-20",
-   "horaires": "14h00 - 18h00",
+   "horaires": null,
    "lieu": "FRAC Alsace",
    "commune": "Sélestat",
    "categorie": "Exposition",
@@ -386,9 +386,9 @@
   },
   {
    "titre": "Toute l’Alsace aime la musique",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": "2026-12-30",
-   "horaires": "10h00 - 18h00",
+   "horaires": null,
    "lieu": "La Seigneurie",
    "commune": "Andlau",
    "categorie": "Exposition",
@@ -399,9 +399,9 @@
   },
   {
    "titre": "Martin Luther King – Droit à la liberté",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": "2027-01-17",
-   "horaires": "13h00 - 18h00",
+   "horaires": null,
    "lieu": "Bibliothèque Nationale et Universitaire (BNU)",
    "commune": "Strasbourg",
    "categorie": "Exposition",
@@ -412,9 +412,9 @@
   },
   {
    "titre": "Crabe Chorus",
-   "date_debut": "2026-12-23",
+   "date_debut": "2026-12-24",
    "date_fin": "2027-02-07",
-   "horaires": "14h00 - 18h00",
+   "horaires": null,
    "lieu": "CEAAC",
    "commune": "Strasbourg",
    "categorie": "Exposition",

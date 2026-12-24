@@ -2,11 +2,24 @@
  "source": "denkmal-bale",
  "nom": "Denkmal (concerts et soirées à Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-23",
+ "lu_le": "2026-12-24",
  "pages": [
   "https://denkmal.org/fr/basel/<AAAA-MM-JJ> (une page par jour : lire aujourd'hui + 6 jours)"
  ],
  "events": [
+  {
+   "titre": "Kaschemme 18 - 22h",
+   "date_debut": "2026-12-30",
+   "date_fin": null,
+   "horaires": "18 h à 22 h",
+   "lieu": null,
+   "commune": "Bâle",
+   "categorie": "electronic,charity",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2026-12-30/920498b0-840c-41d9-b258-6b6df8931c2f",
+   "description": null,
+   "pays": "CH"
+  },
   {
    "titre": "Tea & Candlelight Concert: Agamu Agora",
    "date_debut": "2026-12-29",
@@ -342,45 +355,6 @@
    "categorie": "hard techno,techno",
    "prix": null,
    "url": "https://denkmal.org/fr/basel/2026-12-24/3ad7ee5c-48c9-423f-a112-81ff1bf0583d",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Uptown DJ-Lab",
-   "date_debut": "2026-12-23",
-   "date_fin": null,
-   "horaires": "18:00-22:00",
-   "lieu": "Kaschemme",
-   "commune": "Bâle",
-   "categorie": "electronic, charity",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-23/a49a4fae-f796-4fb4-b47e-e99597b8ad37",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Lovalova Club: Flavah Nice, Jus2Blk",
-   "date_debut": "2026-12-23",
-   "date_fin": null,
-   "horaires": "22:00",
-   "lieu": "Schall und Rauch",
-   "commune": "Bâle",
-   "categorie": "hiphop, r'n'b",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-23/f01819c0-c874-41c8-a971-21758afe4e7a",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Instant Ravemas Xxl: Anaida, Hallenzo, Valena",
-   "date_debut": "2026-12-23",
-   "date_fin": null,
-   "horaires": "23:00",
-   "lieu": "Viertel Klub",
-   "commune": "Bâle",
-   "categorie": "house, techno",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-23/d6777aa2-43d3-48fd-b514-61f801fe6493",
    "description": null,
    "pays": "CH"
   }
