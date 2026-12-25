@@ -1,25 +1,12 @@
 {
  "source": "pass-alsace",
  "nom": "Pass'Alsace",
- "lu_le": "2026-12-24",
+ "lu_le": "2026-12-25",
  "pages": [
   "https://www.pass-alsace.com/agenda-des-evenements (pages 1 à 4)"
  ],
  "note": "12 événements Halloween déjà terminés (fin au 01/11/2026) écartés.",
  "events": [
-  {
-   "titre": "25 ans de gourmandises – 25 nuances de spécialités alsaciennes",
-   "date_debut": "2026-12-01",
-   "date_fin": "2026-12-24",
-   "horaires": null,
-   "lieu": "La Maison du Pain d’Alsace",
-   "commune": "Sélestat",
-   "categorie": "Festivités de Noël",
-   "prix": null,
-   "url": "https://www.pass-alsace.com/fr/evenement/1299-25-ans-de-gourmandises-25-nuances-de-specialites-alsaciennes",
-   "description": null,
-   "pays": "FR"
-  },
   {
    "titre": "Visite tout-petits | Le voyage de Platypus",
    "date_debut": "2026-12-27",
@@ -350,7 +337,7 @@
    "date_debut": "2026-11-25",
    "date_fin": "2027-01-06",
    "horaires": null,
-   "lieu": "la Seigneurie",
+   "lieu": "la Seigneurie Andlau",
    "commune": "Andlau",
    "categorie": "En famille",
    "prix": null,
