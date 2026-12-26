@@ -2,11 +2,63 @@
  "source": "denkmal-bale",
  "nom": "Denkmal (concerts et soirées à Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-25",
+ "lu_le": "2026-12-26",
  "pages": [
   "https://denkmal.org/fr/basel/<AAAA-MM-JJ> (une page par jour : lire aujourd'hui + 6 jours)"
  ],
  "events": [
+  {
+   "titre": "Schmendrik on (Tor)Tur",
+   "date_debut": "2027-01-01",
+   "date_fin": null,
+   "horaires": "17:00",
+   "lieu": "Freie Musikschule",
+   "commune": "Bâle",
+   "categorie": "klezmer",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2027-01-01/655c78af-073d-4f04-8ca6-e38fc3cfe480",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Klassik.kino: Der Nussknacker",
+   "date_debut": "2027-01-01",
+   "date_fin": null,
+   "horaires": "11:00",
+   "lieu": "Kult.Kino Atelier",
+   "commune": "Bâle",
+   "categorie": "klassik",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2027-01-01/00c63e90-907f-414b-a184-6ca1a7f6d564",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Kobosil, NHU, Marcism",
+   "date_debut": "2027-01-01",
+   "date_fin": null,
+   "horaires": "23:00",
+   "lieu": "Nordstern",
+   "commune": "Bâle",
+   "categorie": "techno",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2027-01-01/b18a6408-f6e4-4433-89a4-54f538caf5a8",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Neues Orchester Basel: Festliches Neujahrskonzert",
+   "date_debut": "2027-01-01",
+   "date_fin": null,
+   "horaires": "12:00",
+   "lieu": "Stadtcasino",
+   "commune": "Bâle",
+   "categorie": "klassik",
+   "prix": null,
+   "url": "https://denkmal.org/fr/basel/2027-01-01/05855015-1fb2-403b-99a9-f463e853b831",
+   "description": null,
+   "pays": "CH"
+  },
   {
    "titre": "Royal Silvester – A Queen Tribute",
    "date_debut": "2026-12-31",
@@ -459,58 +511,6 @@
    "categorie": "hiphop,trap",
    "prix": null,
    "url": "https://denkmal.org/fr/basel/2026-12-26/ca26038e-bd57-422a-b3bc-16710341d6ca",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Wadali Vibes – X-Mas Special: Max Rubadub, Bobby, Wizzy",
-   "date_debut": "2026-12-25",
-   "date_fin": null,
-   "horaires": "23:00 - 04:00",
-   "lieu": "Club Cello 23",
-   "commune": "Bâle",
-   "categorie": "dancehall, amapiano, reggae, afrobeats",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-25/83d7d880-de25-4e43-b742-f1f5b7e284e3",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Fantasy Night: Irrsinns jährliche Mottoparty",
-   "date_debut": "2026-12-25",
-   "date_fin": null,
-   "horaires": "20:00 - 03:00",
-   "lieu": "Irrsinn Bar",
-   "commune": "Bâle",
-   "categorie": "80s, rock, 70s, metal",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-25/94b010c9-3ae0-4d2c-818e-90c4f71291cf",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Show Me Love – Xmas Party: Roxy & Maxima",
-   "date_debut": "2026-12-25",
-   "date_fin": null,
-   "horaires": "23:00 - 04:00",
-   "lieu": "Parterre One",
-   "commune": "Bâle",
-   "categorie": "90s, 80s, pop",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-25/fbc170df-5f8f-463d-840f-11c925840901",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Heatwaves b2b Christmas Special: Vornelinks b2b Pino Adori, Renso b2b Rubinski, Twenny5, Galopp b2b Madkatz",
-   "date_debut": "2026-12-25",
-   "date_fin": null,
-   "horaires": "23:00",
-   "lieu": "Viertel Klub",
-   "commune": "Bâle",
-   "categorie": "house",
-   "prix": null,
-   "url": "https://denkmal.org/fr/basel/2026-12-25/e8e8dc6e-ff84-4d5b-b397-9c0f66929a4c",
    "description": null,
    "pays": "CH"
   }
