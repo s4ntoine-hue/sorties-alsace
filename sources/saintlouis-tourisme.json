@@ -2,7 +2,7 @@
  "source": "saintlouis-tourisme",
  "nom": "Saint-Louis Tourisme",
  "pays": "FR",
- "lu_le": "2026-12-26",
+ "lu_le": "2026-12-27",
  "pages": [
   "https://www.saintlouis-tourisme.fr/sortir/agenda/ (pages 1 à 3 sur environ 65)"
  ],
@@ -10,7 +10,7 @@
  "events": [
   {
    "titre": "Exposition « Aurora Király. Parcours de regards » – Fondation Fernet-Branca",
-   "date_debut": "2026-12-26",
+   "date_debut": "2026-12-27",
    "date_fin": "2026-12-29",
    "horaires": "12h00",
    "lieu": null,
@@ -22,35 +22,9 @@
    "pays": "FR"
   },
   {
-   "titre": "Exposition – Noël d’autrefois",
-   "date_debut": "2026-12-26",
-   "date_fin": null,
-   "horaires": "14h00",
-   "lieu": null,
-   "commune": "Kembs",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-noel-dautrefois/occ/1/",
-   "description": null,
-   "pays": "FR"
-  },
-  {
-   "titre": "Exposition – Noël d’autrefois",
-   "date_debut": "2026-12-30",
-   "date_fin": null,
-   "horaires": "14h00",
-   "lieu": null,
-   "commune": "Kembs",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-noel-dautrefois/",
-   "description": null,
-   "pays": "FR"
-  },
-  {
    "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Saint-Louis",
-   "date_debut": "2026-12-26",
-   "date_fin": "2026-12-30",
+   "date_debut": "2026-12-27",
+   "date_fin": "2027-01-01",
    "horaires": null,
    "lieu": null,
    "commune": "Saint-Louis",
@@ -62,8 +36,8 @@
   },
   {
    "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Huningue",
-   "date_debut": "2026-12-26",
-   "date_fin": "2026-12-30",
+   "date_debut": "2026-12-27",
+   "date_fin": "2026-12-31",
    "horaires": null,
    "lieu": null,
    "commune": "Huningue",
@@ -75,8 +49,8 @@
   },
   {
    "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Kembs",
-   "date_debut": "2026-12-26",
-   "date_fin": "2026-12-30",
+   "date_debut": "2026-12-27",
+   "date_fin": "2026-12-31",
    "horaires": null,
    "lieu": null,
    "commune": "Kembs",
@@ -88,8 +62,8 @@
   },
   {
    "titre": "Chasse aux trésors de Noël : à la découverte de l’Éclat de Sierentz",
-   "date_debut": "2026-12-26",
-   "date_fin": "2026-12-30",
+   "date_debut": "2026-12-27",
+   "date_fin": "2026-12-31",
    "horaires": null,
    "lieu": null,
    "commune": "Sierentz",
@@ -102,7 +76,7 @@
   {
    "titre": "Roller disco de Noël",
    "date_debut": "2026-12-28",
-   "date_fin": "2026-12-30",
+   "date_fin": "2026-12-31",
    "horaires": "14h00",
    "lieu": null,
    "commune": "Saint-Louis",
@@ -122,6 +96,19 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-3/",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Marché",
+   "date_debut": "2026-12-31",
+   "date_fin": null,
+   "horaires": "08h00",
+   "lieu": null,
+   "commune": "Saint-Louis",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-3/occ/1/",
    "description": null,
    "pays": "FR"
   },
@@ -170,19 +157,6 @@
    "date_fin": null,
    "horaires": "08h00",
    "lieu": null,
-   "commune": "Saint-Louis",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/marche-3/occ/1/",
-   "description": null,
-   "pays": "FR"
-  },
-  {
-   "titre": "Marché",
-   "date_debut": "2026-12-31",
-   "date_fin": null,
-   "horaires": "08h00",
-   "lieu": null,
    "commune": "Hégenheim",
    "categorie": null,
    "prix": null,
@@ -191,15 +165,15 @@
    "pays": "FR"
   },
   {
-   "titre": "Exposition – Noël d'autrefois",
-   "date_debut": "2026-12-26",
+   "titre": "Exposition – Noël d’autrefois",
+   "date_debut": "2026-12-30",
    "date_fin": null,
    "horaires": "14h00",
    "lieu": null,
    "commune": "Kembs",
    "categorie": null,
    "prix": null,
-   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-noel-dautrefois/occ/1/",
+   "url": "https://www.saintlouis-tourisme.fr/fete-manifestation/exposition-noel-dautrefois/",
    "description": null,
    "pays": "FR"
   }

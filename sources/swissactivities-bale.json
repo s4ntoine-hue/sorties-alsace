@@ -2,7 +2,7 @@
  "source": "swissactivities-bale",
  "nom": "Swiss Activities (Bâle)",
  "pays": "CH",
- "lu_le": "2026-12-26",
+ "lu_le": "2026-12-27",
  "pages": [
   "https://www.swissactivities.com/fr-fr/ville-de-b-le/evenements/ (20 premiers sur 939, bouton « Afficher plus » non lisible)"
  ],
@@ -10,7 +10,7 @@
  "events": [
   {
    "titre": "Der Allschwiler Kunst-Verein lädt ein: Ausstellung von Ruedi Marti",
-   "date_debut": "2026-12-26",
+   "date_debut": "2026-12-27",
    "date_fin": "2027-01-21",
    "horaires": "08:00–19:00",
    "lieu": "Alterszentrum Am Bachgraben",
@@ -22,21 +22,8 @@
    "pays": "CH"
   },
   {
-   "titre": "Vitrinenausstellung - Universitätsbibliothek",
-   "date_debut": "2026-12-26",
-   "date_fin": "2027-03-16",
-   "horaires": "08:00–20:00",
-   "lieu": "Universitätsbibliothek (UB)",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/vitrinenausstellung-universitatsbibliothek/",
-   "description": null,
-   "pays": "CH"
-  },
-  {
    "titre": "Weihnachtsgarten",
-   "date_debut": "2026-12-26",
+   "date_debut": "2026-12-27",
    "date_fin": "2027-01-06",
    "horaires": "08:00–18:00",
    "lieu": null,
@@ -48,21 +35,21 @@
    "pays": "CH"
   },
   {
-   "titre": "Sonderausstellung: Wildlife Photographer of the Year",
-   "date_debut": "2026-12-26",
+   "titre": "Fragile Masterpieces",
+   "date_debut": "2026-12-27",
    "date_fin": null,
    "horaires": "10:00–17:00",
-   "lieu": "Naturhistorisches Museum Basel",
+   "lieu": "Pharmaziemuseum Basel",
    "commune": "Bâle",
    "categorie": null,
    "prix": null,
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/sonderausstellung-wildlife-photographer-of-the-year/",
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/fragile-masterpieces/",
    "description": null,
    "pays": "CH"
   },
   {
    "titre": "À LA MAISON - EN VOYAGE - LA VIE À BORD",
-   "date_debut": "2026-12-26",
+   "date_debut": "2026-12-27",
    "date_fin": "2027-02-22",
    "horaires": "10:00–17:00",
    "lieu": "Hafenmuseum",
@@ -74,8 +61,21 @@
    "pays": "CH"
   },
   {
+   "titre": "Sonderausstellung: Wildlife Photographer of the Year",
+   "date_debut": "2026-12-27",
+   "date_fin": null,
+   "horaires": "10:00–17:00",
+   "lieu": "Naturhistorisches Museum Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/sonderausstellung-wildlife-photographer-of-the-year/",
+   "description": null,
+   "pays": "CH"
+  },
+  {
    "titre": "Vitrinenausstellung - Historisches Museum",
-   "date_debut": "2026-12-26",
+   "date_debut": "2026-12-27",
    "date_fin": "2027-04-19",
    "horaires": "10:00–17:00",
    "lieu": "Historisches Museum Basel: Barfüsserkirche",
@@ -88,8 +88,8 @@
   },
   {
    "titre": "GENOCIDE STILL COMES AS NO SURPRISE",
-   "date_debut": "2026-12-26",
-   "date_fin": "2026-12-27",
+   "date_debut": "2026-12-27",
+   "date_fin": null,
    "horaires": "10:00–17:00",
    "lieu": "Werkraum Warteck pp",
    "commune": "Bâle",
@@ -100,21 +100,8 @@
    "pays": "CH"
   },
   {
-   "titre": "Frank Stella et les synagogues en bois détruites Exposition temporaire",
-   "date_debut": "2026-12-26",
-   "date_fin": "2027-01-31",
-   "horaires": "11:00–17:00",
-   "lieu": "Jüdisches Museum der Schweiz",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/frank-stella-und-die-zerstorten-holzsynagogen/",
-   "description": null,
-   "pays": "CH"
-  },
-  {
    "titre": "«Nächstes Jahr in Krakau!» – Vernissage",
-   "date_debut": "2026-12-26",
+   "date_debut": "2026-12-27",
    "date_fin": "2027-01-31",
    "horaires": "11:00–17:00",
    "lieu": "Bellevue – Ort für Fotografie",
@@ -127,7 +114,7 @@
   },
   {
    "titre": "BelleVue «fern und doch so nah»",
-   "date_debut": "2026-12-26",
+   "date_debut": "2026-12-27",
    "date_fin": "2027-01-31",
    "horaires": "11:00–18:00",
    "lieu": "BelleVue - Ort für Fotografie",
@@ -140,7 +127,7 @@
   },
   {
    "titre": "Exposition «Barbara Yelin»",
-   "date_debut": "2026-12-26",
+   "date_debut": "2026-12-27",
    "date_fin": "2027-03-07",
    "horaires": "11:00–17:00",
    "lieu": "Cartoonmuseum Basel",
@@ -152,41 +139,67 @@
    "pays": "CH"
   },
   {
-   "titre": "Christoph Voy \"My Degeneration\"",
-   "date_debut": "2026-12-26",
-   "date_fin": "2027-01-09",
-   "horaires": "12:00–17:00",
-   "lieu": "Galerie Daeppen",
+   "titre": "Frank Stella et les synagogues en bois détruites",
+   "date_debut": "2026-12-27",
+   "date_fin": "2027-01-31",
+   "horaires": "11:00–17:00",
+   "lieu": "Jüdisches Museum der Schweiz",
    "commune": "Bâle",
-   "categorie": null,
-   "prix": "Entrée gratuite",
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/christoph-voy-my-degeneration/",
+   "categorie": "Exposition temporaire",
+   "prix": null,
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/frank-stella-und-die-zerstorten-holzsynagogen/",
    "description": null,
    "pays": "CH"
   },
   {
-   "titre": "Familienführung",
-   "date_debut": "2026-12-26",
+   "titre": "Babykonzerte Basel",
+   "date_debut": "2026-12-27",
+   "date_fin": null,
+   "horaires": "11:00–11:40",
+   "lieu": "Geburtshaus Matthea",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": "ab CHF 20",
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/babykonzerte-basel/",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Sonntagsführungen: Wildlife Photographer of the Year",
+   "date_debut": "2026-12-27",
+   "date_fin": null,
+   "horaires": "11:00–12:00",
+   "lieu": "Naturhistorisches Museum Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": "Führung im Eintritt Sonderausstellung inbegriffen",
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/sonntagsfuhrungen-wildlife-photographer-of-the-year/",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Führung – GOLD",
+   "date_debut": "2026-12-27",
+   "date_fin": null,
+   "horaires": "13:00–14:00",
+   "lieu": "Museum der Kulturen Basel",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": "Im Museumseintritt inbegriffen",
+   "url": "https://www.swissactivities.com/fr-ch/events/basel/fuhrung-gold-550073/",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Fascination Rapaces & chouettes expérience",
+   "date_debut": "2026-12-27",
    "date_fin": null,
    "horaires": "14:00",
-   "lieu": "Museum Tinguely Basel",
-   "commune": "Bâle",
+   "lieu": "Parkplatz Spitzwald",
+   "commune": "Allschwil",
    "categorie": null,
-   "prix": null,
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/familienfuhrung/",
-   "description": null,
-   "pays": "CH"
-  },
-  {
-   "titre": "Herbert & Mimi",
-   "date_debut": "2026-12-26",
-   "date_fin": null,
-   "horaires": "14:30–15:30",
-   "lieu": "Theater Arlecchino",
-   "commune": "Bâle",
-   "categorie": null,
-   "prix": null,
-   "url": "https://www.swissactivities.com/fr-ch/events/basel/herbert-mimi/",
+   "prix": "Stehplatz: CHF 60",
+   "url": "https://www.swissactivities.com/fr-ch/events/allschwil/faszination-greifvogel-eulen-erlebnis/",
    "description": null,
    "pays": "CH"
   }
