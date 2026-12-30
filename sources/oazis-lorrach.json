@@ -2,25 +2,12 @@
  "source": "oazis-lorrach",
  "nom": "Oazis (Lörrach)",
  "pays": "DE",
- "lu_le": "2026-12-29",
+ "lu_le": "2026-12-30",
  "pages": [
   "https://oazis.app/sorties/lorrach (330 à venir ; aussi /sorties/lorrach/<mois-annee>)"
  ],
  "note": "Les 25 premières entrées lues ; doublons internes regroupés.",
  "events": [
-  {
-   "titre": "Lörracher Weihnachtscircus - Nachmittagsvorstellung",
-   "date_debut": "2026-12-29",
-   "date_fin": null,
-   "horaires": "15:30",
-   "lieu": "Festplatz im Grütt",
-   "commune": "Lörrach",
-   "categorie": null,
-   "prix": "30,70 €",
-   "url": "https://oazis.app/sorties/lorrach",
-   "description": null,
-   "pays": "DE"
-  },
   {
    "titre": "Conni-Das Musical",
    "date_debut": "2026-12-30",
@@ -30,7 +17,7 @@
    "commune": "Lörrach",
    "categorie": null,
    "prix": "32 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -43,7 +30,7 @@
    "commune": "Lörrach",
    "categorie": null,
    "prix": "30,70 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -56,7 +43,7 @@
    "commune": "Lörrach",
    "categorie": null,
    "prix": "30,70 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -69,7 +56,7 @@
    "commune": "Lörrach",
    "categorie": null,
    "prix": "17,50 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -82,7 +69,7 @@
    "commune": "Lörrach",
    "categorie": null,
    "prix": "25,20 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -95,7 +82,7 @@
    "commune": "Lörrach",
    "categorie": null,
    "prix": "30,70 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -108,7 +95,7 @@
    "commune": "Lörrach",
    "categorie": null,
    "prix": "25,20 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -119,9 +106,9 @@
    "horaires": "11:00",
    "lieu": "Touristinformation Lörrach",
    "commune": "Lörrach",
-   "categorie": "Visite guidée / Patrimoine",
+   "categorie": "Visite guidée",
    "prix": null,
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -134,7 +121,7 @@
    "commune": "Lörrach",
    "categorie": null,
    "prix": "30,70 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -147,7 +134,7 @@
    "commune": "Lörrach",
    "categorie": null,
    "prix": "25,20 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -160,7 +147,7 @@
    "commune": "Lörrach",
    "categorie": null,
    "prix": "17,50 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -173,7 +160,7 @@
    "commune": "Lörrach",
    "categorie": "Cirque",
    "prix": "30,70 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -186,7 +173,7 @@
    "commune": "Lörrach",
    "categorie": "Cirque",
    "prix": "30,70 €",
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -199,20 +186,7 @@
    "commune": "Lörrach",
    "categorie": "Stand-up",
    "prix": null,
-   "url": "https://oazis.app/sorties/lorrach",
-   "description": null,
-   "pays": "DE"
-  },
-  {
-   "titre": "ZWISCHEN DEN RÄUMEN | Ausstellung | REGARDEZ Galerie",
-   "date_debut": "2027-01-08",
-   "date_fin": null,
-   "horaires": null,
-   "lieu": "REGARDEZ Galerie",
-   "commune": "Lörrach",
-   "categorie": "Expo",
-   "prix": null,
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -225,7 +199,7 @@
    "commune": "Lörrach",
    "categorie": "Visite guidée",
    "prix": null,
-   "url": "https://oazis.app/sorties/lorrach",
+   "url": null,
    "description": null,
    "pays": "DE"
   },
@@ -238,6 +212,19 @@
    "commune": "Lörrach",
    "categorie": "Stand-up Impro",
    "prix": "18 €",
+   "url": null,
+   "description": null,
+   "pays": "DE"
+  },
+  {
+   "titre": "ZWISCHEN DEN RÄUMEN | Ausstellung | REGARDEZ Galerie",
+   "date_debut": "2027-01-08",
+   "date_fin": null,
+   "horaires": null,
+   "lieu": "REGARDEZ Galerie",
+   "commune": "Lörrach",
+   "categorie": "Expo",
+   "prix": null,
    "url": "https://oazis.app/sorties/lorrach",
    "description": null,
    "pays": "DE"
