@@ -2,7 +2,7 @@
  "source": "bs-ch",
  "nom": "Canton de Bâle-Ville",
  "pays": "CH",
- "lu_le": "2026-12-31",
+ "lu_le": "2027-01-01",
  "pages": [
   "https://www.bs.ch/veranstaltungen (pages 1 et 2 sur 46)"
  ],
@@ -10,8 +10,8 @@
  "events": [
   {
    "titre": "Sonderausstellung «Van Gogh, Hodler und ein Cabriolet»",
-   "date_debut": "2026-09-19",
-   "date_fin": "2027-02-07",
+   "date_debut": "2027-01-01",
+   "date_fin": null,
    "horaires": "Ganztags",
    "lieu": "Kunstmuseum",
    "commune": "Bâle",
@@ -23,7 +23,7 @@
   },
   {
    "titre": "Basler Stadtmarkt",
-   "date_debut": "2026-12-31",
+   "date_debut": "2027-01-01",
    "date_fin": null,
    "horaires": "8:00 - 14:00 Uhr",
    "lieu": "Marktplatz",
@@ -31,6 +31,19 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/veranstaltungen/basler-stadtmarkt",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Longines CHI Classics Basel",
+   "date_debut": "2027-01-07",
+   "date_fin": null,
+   "horaires": "Ganztags",
+   "lieu": "St. Jakobshalle",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.bs.ch/veranstaltungen/longines-chi-classics-basel",
    "description": null,
    "pays": "CH"
   }
