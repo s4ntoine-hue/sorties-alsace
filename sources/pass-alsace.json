@@ -1,7 +1,7 @@
 {
  "source": "pass-alsace",
  "nom": "Pass'Alsace",
- "lu_le": "2027-01-01",
+ "lu_le": "2027-01-02",
  "pages": [
   "https://www.pass-alsace.com/agenda-des-evenements (pages 1 à 4)"
  ],
@@ -12,7 +12,7 @@
    "date_debut": "2026-10-03",
    "date_fin": "2027-01-02",
    "horaires": null,
-   "lieu": "Le Vaisseau",
+   "lieu": "Le Vaisseau Strasbourg",
    "commune": "Strasbourg",
    "categorie": "Pour les enfants",
    "prix": null,
@@ -95,6 +95,19 @@
    "categorie": "Festivités de Noël, Spectacle",
    "prix": null,
    "url": "https://www.pass-alsace.com/fr/evenement/1310-spectacle-son-et-lumiere-once-upon-a-night-dans-le-cloitre-du-musee-unterlinden",
+   "description": null,
+   "pays": "FR"
+  },
+  {
+   "titre": "Chasse aux trésors de Noël: A la découverte de l'Eclat d'Andlau",
+   "date_debut": "2026-11-25",
+   "date_fin": "2027-01-06",
+   "horaires": null,
+   "lieu": "la Seigneurie Andlau",
+   "commune": "Andlau",
+   "categorie": "En famille",
+   "prix": null,
+   "url": "https://www.pass-alsace.com/fr/evenement/1347-chasse-aux-tresors-de-noel-a-la-decouverte-de-l-eclat-d-andlau",
    "description": null,
    "pays": "FR"
   },

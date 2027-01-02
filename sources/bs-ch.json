@@ -2,7 +2,7 @@
  "source": "bs-ch",
  "nom": "Canton de Bâle-Ville",
  "pays": "CH",
- "lu_le": "2027-01-01",
+ "lu_le": "2027-01-02",
  "pages": [
   "https://www.bs.ch/veranstaltungen (pages 1 et 2 sur 46)"
  ],
@@ -10,7 +10,7 @@
  "events": [
   {
    "titre": "Sonderausstellung «Van Gogh, Hodler und ein Cabriolet»",
-   "date_debut": "2027-01-01",
+   "date_debut": "2027-01-02",
    "date_fin": null,
    "horaires": "Ganztags",
    "lieu": "Kunstmuseum",
@@ -22,8 +22,21 @@
    "pays": "CH"
   },
   {
+   "titre": "Neujahrsapéro 2027",
+   "date_debut": "2027-01-03",
+   "date_fin": null,
+   "horaires": "17:00 - 19:00 Uhr",
+   "lieu": "Gemeindehausplatz",
+   "commune": "Bettingen",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.bs.ch/veranstaltungen/neujahrsapero-2027",
+   "description": null,
+   "pays": "CH"
+  },
+  {
    "titre": "Basler Stadtmarkt",
-   "date_debut": "2027-01-01",
+   "date_debut": "2027-01-05",
    "date_fin": null,
    "horaires": "8:00 - 14:00 Uhr",
    "lieu": "Marktplatz",
@@ -44,6 +57,19 @@
    "categorie": null,
    "prix": null,
    "url": "https://www.bs.ch/veranstaltungen/longines-chi-classics-basel",
+   "description": null,
+   "pays": "CH"
+  },
+  {
+   "titre": "Eis-Disco",
+   "date_debut": "2027-01-09",
+   "date_fin": null,
+   "horaires": "19:00 - 23:00 Uhr",
+   "lieu": "Kunsteisbahn Margarethen",
+   "commune": "Bâle",
+   "categorie": null,
+   "prix": null,
+   "url": "https://www.bs.ch/veranstaltungen/eis-disco-5",
    "description": null,
    "pays": "CH"
   }
